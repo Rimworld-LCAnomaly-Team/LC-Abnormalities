@@ -194,7 +194,7 @@
     <Compile Include="NothingThere\Effect\Thing_MimicryChargeAura.cs" />
     <Compile Include="NothingThere\Effect\MimicryVfxUtility.cs" />
     <Compile Include="NothingThere\Effect\MimicryWeaponAnimHandler.cs" />
-    <Compile Include="NothingThere\Effect\Verb_CastAbilityTouch_MimicryGoodbye.cs" />
+    <Compile Include="NothingThere\Combat\Verb_CastAbilityTouch_MimicryGoodbye.cs" />
     <Compile Include="NothingThere\Job\JobGiver_NothingThereHunt.cs" />
     <Compile Include="NothingThere\Job\ThinkNode_ConditionalNothingThereForm.cs" />
     <Compile Include="NothingThere\Job\ThinkNode_ConditionalNothingThereSkillLock.cs" />
