@@ -8,23 +8,6 @@ using Verse.Sound;
 
 namespace LCAbnormalities.WeCanChangeAnything
 {
-    /// <summary>T-09-85 我们可以改变一切组件属性。</summary>
-    public class CompProperties_WeCanChangeAnything : CompProperties_AbnormalityTool
-    {
-        public float stage1Damage = 5f;
-        public float stage2Damage = 9f;
-        public float stage3Damage = 14f;
-        public int stage2StartSeconds = 10;
-        public int stage3StartSeconds = 25;
-        public int deathBurstBoxes = 10;
-        public float lethalExecuteHealthThreshold = 0.2f;
-
-        public CompProperties_WeCanChangeAnything()
-        {
-            compClass = typeof(CompWeCanChangeAnything);
-        }
-    }
-
     /// <summary>
     /// T-09-85 我们可以改变一切核心逻辑：
     /// 使用者步入铁处女腔室后承受随时间递增的物理挤压，同时源源不断转化并吐出脑啡肽箱（EnkephalinBox）；
@@ -398,37 +381,6 @@ namespace LCAbnormalities.WeCanChangeAnything
             {
                 UpdateAnimation(force: true);
             }
-        }
-    }
-
-    [DefOf]
-    public static class IronMaidenSoundDefOf
-    {
-        public static SoundDef LC_IronMaiden_Start;
-        public static SoundDef LC_IronMaiden_Generate;
-        public static SoundDef LC_IronMaiden_End;
-
-        static IronMaidenSoundDefOf()
-        {
-            DefOfHelper.EnsureInitializedInCtor(typeof(IronMaidenSoundDefOf));
-        }
-    }
-
-    [DefOf]
-    public static class WeCanChangeAnythingAnimDefOf
-    {
-        public static AnimationDef WeCanChangeAnything_Default_First;
-        public static AnimationDef WeCanChangeAnything_Default_After;
-        public static AnimationDef WeCanChangeAnything_Start_First;
-        public static AnimationDef WeCanChangeAnything_Start_After;
-        public static AnimationDef WeCanChangeAnything_Generate_01;
-        public static AnimationDef WeCanChangeAnything_Generate_02;
-        public static AnimationDef WeCanChangeAnything_Generate_03;
-        public static AnimationDef WeCanChangeAnything_End;
-
-        static WeCanChangeAnythingAnimDefOf()
-        {
-            DefOfHelper.EnsureInitializedInCtor(typeof(WeCanChangeAnythingAnimDefOf));
         }
     }
 }

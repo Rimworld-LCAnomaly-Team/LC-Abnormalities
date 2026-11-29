@@ -10,31 +10,6 @@ using Verse.Sound;
 
 namespace LCAbnormalities.OldBeliefAndPromise
 {
-    public enum OldBeliefVisualPhase
-    {
-        Idle = 0,
-        Doing = 1,
-        Success = 2,
-        Fail = 3
-    }
-
-    /// <summary>T-09-97 古老的信念与承诺组件属性。</summary>
-    public class CompProperties_OldBeliefAndPromise : CompProperties_AbnormalityTool
-    {
-        public float tier1Multiplier = 1.25f;
-        public float tier2Multiplier = 1.40f;
-        public float tier1BetrayalChance = 0.20f;
-        public float tier2BetrayalChance = 0.45f;
-        public float betrayalWhiteDamage = 22f;
-        public float protectedEgoBacklashWhite = 32f;
-        public float protectedEgoBacklashBlack = 18f;
-
-        public CompProperties_OldBeliefAndPromise()
-        {
-            compClass = typeof(CompOldBeliefAndPromise);
-        }
-    }
-
     /// <summary>
     /// T-09-97 古老的信念与承诺核心逻辑与解包多部件悬吊钟摆动画：
     /// 单次交互可将使用者当前手持主武器永久强化（+25% -> +40% 伤害倍率，支持 E.G.O 与常规武器），
@@ -588,21 +563,6 @@ namespace LCAbnormalities.OldBeliefAndPromise
             Scribe_Values.Look(ref totalBlessings, "oldBeliefTotalBlessings", 0);
             Scribe_Values.Look(ref totalBetrayals, "oldBeliefTotalBetrayals", 0);
             Scribe_Values.Look(ref lastOutcomeBetrayal, "oldBeliefLastBetrayal", false);
-        }
-    }
-
-    [DefOf]
-    public static class PromiseSoundDefOf
-    {
-        public static SoundDef LC_Promise_Doing;
-        public static SoundDef LC_Promise_Success;
-        public static SoundDef LC_Promise_Fail;
-        public static SoundDef LC_Promise_Marble;
-        public static SoundDef LC_Promise_Result;
-
-        static PromiseSoundDefOf()
-        {
-            DefOfHelper.EnsureInitializedInCtor(typeof(PromiseSoundDefOf));
         }
     }
 }

@@ -5,34 +5,6 @@ using Verse;
 namespace LCAbnormalities.SnowQueen
 {
     /// <summary>
-    /// F-01-37 冰雪女皇多部件 Spine 骨骼渲染节点属性。
-    /// </summary>
-    public class PawnRenderNodeProperties_SnowQueenPart : PawnRenderNodeProperties
-    {
-        public bool isRoot;
-        public bool isEmptyPivot;
-        public float formScale = 2.15f;
-
-        public bool NoGraphic => isRoot || isEmptyPivot;
-
-        public PawnRenderNodeProperties_SnowQueenPart()
-        {
-            nodeClass = typeof(PawnRenderNode_SnowQueenPart);
-            workerClass = typeof(PawnRenderNodeWorker_SnowQueenPart);
-            pawnType = RenderNodePawnType.Any;
-        }
-
-        public override void ResolveReferences()
-        {
-            base.ResolveReferences();
-            if (NoGraphic)
-            {
-                useGraphic = false;
-            }
-        }
-    }
-
-    /// <summary>
     /// 冰雪女皇 Spine 部件渲染节点：使用 1x1 标准化单位网格确保烘焙 UV 枢轴与关键帧旋转严格对齐。
     /// </summary>
     public class PawnRenderNode_SnowQueenPart : PawnRenderNode
@@ -102,32 +74,6 @@ namespace LCAbnormalities.SnowQueen
             {
                 yield return g;
             }
-        }
-    }
-
-    /// <summary>
-    /// 冰雪女皇 Spine 渲染节点工作者：固定南向贴图采样并仅对根节点施加整体形态缩放。
-    /// </summary>
-    public class PawnRenderNodeWorker_SnowQueenPart : PawnRenderNodeWorker
-    {
-        protected override Material GetMaterial(PawnRenderNode node, PawnDrawParms parms)
-        {
-            parms.facing = Rot4.South;
-            return base.GetMaterial(node, parms);
-        }
-
-        public override Vector3 ScaleFor(PawnRenderNode node, PawnDrawParms parms)
-        {
-            Vector3 scale = base.ScaleFor(node, parms);
-            PawnRenderNodeProperties_SnowQueenPart partProps = (node as PawnRenderNode_SnowQueenPart)?.PartProps
-                ?? (node.Props as PawnRenderNodeProperties_SnowQueenPart);
-            if (partProps != null && partProps.isRoot && !Mathf.Approximately(partProps.formScale, 1f))
-            {
-                scale.x *= partProps.formScale;
-                scale.z *= partProps.formScale;
-            }
-
-            return scale;
         }
     }
 }

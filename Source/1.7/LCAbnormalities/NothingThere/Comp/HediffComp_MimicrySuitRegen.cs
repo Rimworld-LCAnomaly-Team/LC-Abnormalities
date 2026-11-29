@@ -4,17 +4,6 @@ using Verse;
 
 namespace NothingThere.Comp
 {
-    public class HediffCompProperties_MimicrySuitRegen : HediffCompProperties
-    {
-        public int intervalTicks = 180;
-        public float healAmount = 1.2f;
-
-        public HediffCompProperties_MimicrySuitRegen()
-        {
-            compClass = typeof(HediffComp_MimicrySuitRegen);
-        }
-    }
-
     /// <summary>拟态护甲周期性细胞再生恢复效果。</summary>
     public class HediffComp_MimicrySuitRegen : HediffComp
     {

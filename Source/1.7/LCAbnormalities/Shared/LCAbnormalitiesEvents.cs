@@ -8,36 +8,6 @@ using Verse;
 
 namespace LCAbnormalities.Shared
 {
-    /// <summary>允许通过静态路由器接收任意异想体研究开始事件的状态接口。</summary>
-    public interface ILCPawnStudyStartListener
-    {
-        void OnStudyStarted(Pawn studier, CompAbnormality abnormality);
-    }
-
-    /// <summary>允许通过静态路由器接收任意异想体研究完成事件的状态接口。</summary>
-    public interface ILCPawnStudyCompleteListener
-    {
-        void OnStudyCompleted(Pawn studier, CompAbnormality abnormality, LC_StudyResult result);
-    }
-
-    /// <summary>允许通过静态路由器接收宿主造成有效伤害事件的状态接口。</summary>
-    public interface ILCPawnCombatDamageListener
-    {
-        void OnDealtDamage(Pawn attacker, Thing target, DamageInfo dinfo, float dealt);
-    }
-
-    /// <summary>允许收容于平台内的异想体组件接收同地图其他异想体出逃事件。</summary>
-    public interface ILCMapAbnormalityEscapeListener
-    {
-        void NotifyOtherAbnormalityEscaped(CompAbnormality escapedComp);
-    }
-
-    /// <summary>允许收容于平台内的异想体组件接收同地图人类死亡事件。</summary>
-    public interface ILCMapHumanlikeDeathListener
-    {
-        void NotifyHumanlikeDied(Pawn victim, Map map);
-    }
-
     /// <summary>
     /// 集中订阅 Core 的全局轻量静态事件并派发至持有对应 Hediff 或收容平台内组件的单位，避免每实例订阅导致的生命周期泄漏。
     /// </summary>

@@ -8,30 +8,6 @@ using Verse.Sound;
 
 namespace LCAbnormalities.HeartOfAspiration
 {
-    [DefOf]
-    public static class HeartOfAspirationDefOf
-    {
-        public static SoundDef LC_HeartOfAspiration_Beat;
-        public static SoundDef LC_HeartOfAspiration_Equip;
-
-        static HeartOfAspirationDefOf()
-        {
-            DefOfHelper.EnsureInitializedInCtor(typeof(HeartOfAspirationDefOf));
-        }
-    }
-
-    public class CompProperties_HeartOfAspiration : CompProperties_AbnormalityTool
-    {
-        public int restlessSeconds = 45;
-        public int berserkSeconds = 60;
-        public int heartbeatIntervalSeconds = 5;
-
-        public CompProperties_HeartOfAspiration()
-        {
-            compClass = typeof(CompHeartOfAspiration);
-        }
-    }
-
     /// <summary>
     /// T-09-77 渴望之心（可佩戴工具型）：
     /// 收容时在静滞容器内悬浮并按 Lub-Dub 心率跳动；佩戴后心率加倍并在佩戴者身周呈现活体心脏与猩红心律脉冲；
@@ -439,35 +415,6 @@ namespace LCAbnormalities.HeartOfAspiration
             {
                 LinkEquipHediff(ActiveEquipper);
             }
-        }
-    }
-
-    public class HediffCompProperties_HeartOfAspiration : HediffCompProperties
-    {
-        public HediffCompProperties_HeartOfAspiration()
-        {
-            compClass = typeof(HediffComp_HeartOfAspiration);
-        }
-    }
-
-    public class HediffComp_HeartOfAspiration : HediffComp, ILCPawnCombatDamageListener
-    {
-        public Thing toolThing;
-
-        public void OnDealtDamage(Pawn attacker, Thing target, DamageInfo dinfo, float dealt)
-        {
-            if (attacker != Pawn || dealt <= 0f)
-            {
-                return;
-            }
-
-            (toolThing as ThingWithComps)?.TryGetComp<CompHeartOfAspiration>()?.NotifyCombatDamageDealt(attacker, target, dealt);
-        }
-
-        public override void CompExposeData()
-        {
-            base.CompExposeData();
-            Scribe_References.Look(ref toolThing, "heartToolThing");
         }
     }
 }

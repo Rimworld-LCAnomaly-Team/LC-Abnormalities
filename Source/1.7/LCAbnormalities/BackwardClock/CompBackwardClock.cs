@@ -12,33 +12,6 @@ using Verse.Sound;
 
 namespace LCAbnormalities.BackwardClock
 {
-    [DefOf]
-    public static class BackwardClockDefOf
-    {
-        public static SoundDef LC_BackwardClock_On;
-        public static SoundDef LC_BackwardClock_Put;
-        public static SoundDef LC_BackwardClock_Work;
-        public static SoundDef LC_BackwardClock_SkillStart;
-        public static SoundDef LC_BackwardClock_SkillFinish;
-
-        static BackwardClockDefOf()
-        {
-            DefOfHelper.EnsureInitializedInCtor(typeof(BackwardClockDefOf));
-        }
-    }
-
-    public class CompProperties_BackwardClock : CompProperties_AbnormalityTool
-    {
-        public int maxCharges = 4;
-        public int minChargeEmployeeLevel = 3;
-        public int minActivateEmployeeLevel = 5;
-
-        public CompProperties_BackwardClock()
-        {
-            compClass = typeof(CompBackwardClock);
-        }
-    }
-
     /// <summary>
     /// D-09-104 逆流时钟核心逻辑（WAW 单次充能/牺牲型工具）：
     /// 充能 0→4 需 III 级及以上员工逐次拨动表盘；满充能（4/4）后仅 V 级员工可发动时光倒流，

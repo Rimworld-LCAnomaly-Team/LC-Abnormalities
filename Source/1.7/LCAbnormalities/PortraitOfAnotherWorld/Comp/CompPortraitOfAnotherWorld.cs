@@ -14,20 +14,6 @@ using PortraitHediffDefOf = PortraitOfAnotherWorld.Def.HediffDefOf;
 
 namespace PortraitOfAnotherWorld.Comp
 {
-    public class CompProperties_PortraitOfAnotherWorld : CompProperties_AbnormalityTool
-    {
-        public float defaultTransferMultiplier = 1.15f;
-        public float switchShockDamage = 10f;
-        public float unbindShockDamage = 12f;
-        public float substituteDeathWhiteShock = 20f;
-        public float bondCollapseBlackDamage = 35f;
-
-        public CompProperties_PortraitOfAnotherWorld()
-        {
-            compClass = typeof(CompPortraitOfAnotherWorld);
-        }
-    }
-
     /// <summary>
     /// O-09-91 异界肖像核心逻辑：绑定受庇护者与随机替死替身，拦截转嫁伤害，并在替身死亡时染血换替身或反噬。
     /// </summary>

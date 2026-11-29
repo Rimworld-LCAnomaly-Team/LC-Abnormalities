@@ -11,29 +11,6 @@ using Verse.Sound;
 
 namespace LCAbnormalities.FleshIdol
 {
-    /// <summary>T-09-79 血肉偶像组件属性。</summary>
-    public class CompProperties_FleshIdol : CompProperties_AbnormalityTool
-    {
-        public int minSafeSeconds = 20;
-        public int maxSafeSeconds = 80;
-        public int explosionSeconds = 90;
-        public int healPulseIntervalSeconds = 3;
-        public float healAmountPerPulse = 4.5f;
-        public float mentalHealPerPulse = 0.18f;
-        public float earlyStopBlackDamage = 45f;
-        public float earlyStopWhiteDamage = 30f;
-        public float explosionMapWhiteDamage = 35f;
-        public float explosionMapBlackDamage = 20f;
-        public float explosionUserWhiteDamage = 120f;
-        public float explosionUserBlackDamage = 80f;
-        public int postExplosionCooldownTicks = 15000;
-
-        public CompProperties_FleshIdol()
-        {
-            compClass = typeof(CompFleshIdol);
-        }
-    }
-
     /// <summary>
     /// T-09-79 血肉偶像核心逻辑与活体蠕动/神迹/灾变视觉演出：
     /// 持续祈祷满 20 秒且在 80 秒内停止可为全殖民地周期性回复生命与精神值；
@@ -543,19 +520,6 @@ namespace LCAbnormalities.FleshIdol
             Scribe_Values.Look(ref healPulsesTriggered, "fleshIdolHealPulses", 0);
             Scribe_Values.Look(ref detonationsTriggered, "fleshIdolDetonations", 0);
             Scribe_Values.Look(ref explosionCooldownUntilTick, "fleshIdolCooldownUntilTick", -999999);
-        }
-    }
-
-    [DefOf]
-    public static class FleshIdolSoundDefOf
-    {
-        public static SoundDef LC_FleshIdol_Heal;
-        public static SoundDef LC_FleshIdol_Explode;
-        public static SoundDef LC_FleshIdol_Choir;
-
-        static FleshIdolSoundDefOf()
-        {
-            DefOfHelper.EnsureInitializedInCtor(typeof(FleshIdolSoundDefOf));
         }
     }
 }

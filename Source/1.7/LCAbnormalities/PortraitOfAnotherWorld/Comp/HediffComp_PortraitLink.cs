@@ -5,16 +5,6 @@ using Verse;
 
 namespace PortraitOfAnotherWorld.Comp
 {
-    public class HediffCompProperties_PortraitLink : HediffCompProperties
-    {
-        public bool isProtected;
-
-        public HediffCompProperties_PortraitLink()
-        {
-            compClass = typeof(HediffComp_PortraitLink);
-        }
-    }
-
     /// <summary>
     /// 异界肖像绑定状态组件：受保护者触发 PreApplyDamage 转嫁，替死替身死亡时通知肖像染血或反噬。
     /// </summary>
