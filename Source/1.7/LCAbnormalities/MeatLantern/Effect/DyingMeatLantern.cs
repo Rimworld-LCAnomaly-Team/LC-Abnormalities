@@ -17,6 +17,7 @@ namespace MeatLantern.Effect
             {
                 //传递生物特征
                 bioSignature = comp.biosignature;
+                suppressEgg = comp.suppressEggOnDeath;
             }
 
             if (Map != null && Position.InBounds(Map))
@@ -58,7 +59,7 @@ namespace MeatLantern.Effect
             }
 
             //生成肉食提灯的蛋，销毁自己
-            if (base.MapHeld != null && base.PositionHeld.InBounds(base.MapHeld))
+            if (!suppressEgg && base.MapHeld != null && base.PositionHeld.InBounds(base.MapHeld))
             {
                 Thing thing = ThingMaker.MakeThing(Def.ThingDefOf.MeatLanternEgg);
                 LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(thing, bioSignature);

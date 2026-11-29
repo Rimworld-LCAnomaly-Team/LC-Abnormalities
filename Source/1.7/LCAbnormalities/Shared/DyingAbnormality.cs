@@ -18,6 +18,7 @@ namespace LCAbnormalities.Shared
             if (comp != null)
             {
                 bioSignature = comp.biosignature;
+                suppressEgg = comp.suppressEggOnDeath;
             }
 
             EggReturnExtension ext = def.GetModExtension<EggReturnExtension>();
@@ -45,7 +46,7 @@ namespace LCAbnormalities.Shared
                 FilthMaker.TryMakeFilth(PositionHeld, Map, RimWorld.ThingDefOf.Filth_Blood);
             }
 
-            if (ext?.eggDef != null && MapHeld != null && PositionHeld.InBounds(MapHeld))
+            if (!suppressEgg && ext?.eggDef != null && MapHeld != null && PositionHeld.InBounds(MapHeld))
             {
                 Thing egg = ThingMaker.MakeThing(ext.eggDef);
                 AbnormalityUtility.TransferSignature(egg, bioSignature);

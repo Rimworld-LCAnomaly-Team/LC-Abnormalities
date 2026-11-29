@@ -52,6 +52,17 @@ namespace MeatLantern.Comp
 
         public override void Notify_Killed(Map prevMap, DamageInfo? dinfo = null)
         {
+            if (suppressEggOnDeath)
+            {
+                Map targetMap = prevMap ?? parent?.MapHeld;
+                IntVec3 targetPos = parent?.PositionHeld ?? IntVec3.Invalid;
+                if (targetMap != null && targetPos.InBounds(targetMap))
+                {
+                    AbnormalityUtility.Burst(targetPos, targetMap, 1.4f);
+                }
+                return;
+            }
+
             MeatLanternUtility.OnMeatLanternDeath((Pawn)parent, prevMap);
         }
 

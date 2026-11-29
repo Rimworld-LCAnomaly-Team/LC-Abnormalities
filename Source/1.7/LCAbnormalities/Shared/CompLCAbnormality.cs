@@ -54,6 +54,15 @@ namespace LCAbnormalities.Shared
         {
             Map targetMap = prevMap ?? parent?.MapHeld;
             IntVec3 targetPos = parent?.PositionHeld ?? IntVec3.Invalid;
+            if (suppressEggOnDeath)
+            {
+                if (targetMap != null && targetPos.InBounds(targetMap))
+                {
+                    AbnormalityUtility.Burst(targetPos, targetMap, 1.4f);
+                }
+                return;
+            }
+
             if (Props.dyingFxDef == null || targetMap == null || !targetPos.InBounds(targetMap))
             {
                 return;

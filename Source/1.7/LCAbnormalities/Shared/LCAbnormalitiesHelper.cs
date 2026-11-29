@@ -145,6 +145,17 @@ namespace LCAbnormalities.Shared
 
             Map map = entity.MapHeld;
             IntVec3 pos = entity.PositionHeld;
+            bool skipEgg = entity.TryGetComp<CompAbnormality>()?.suppressEggOnDeath == true;
+            if (skipEgg)
+            {
+                if (map != null && pos.InBounds(map))
+                {
+                    AbnormalityUtility.Burst(pos, map, 1.4f);
+                }
+                entity.Destroy(DestroyMode.Vanish);
+                return;
+            }
+
             if (eggDef != null && map != null && pos.InBounds(map))
             {
                 Thing egg = ThingMaker.MakeThing(eggDef);
