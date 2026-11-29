@@ -287,18 +287,15 @@ namespace LCAbnormalities.WeCanChangeAnything
             }
 
             float targetScale = partProps.formScale;
-            if (!parms.Portrait && PawnRenderNode_WeCanChangeAnythingPart.IsHeldOnPlatform(parms.pawn))
+            if (parms.Portrait && partProps.portraitScale > 0f)
+            {
+                targetScale = partProps.portraitScale;
+            }
+            else if (!parms.Portrait && PawnRenderNode_WeCanChangeAnythingPart.IsHeldOnPlatform(parms.pawn))
             {
                 if (partProps.containedScale > 0f)
                 {
                     targetScale = partProps.containedScale;
-                }
-
-                LCAnomalyCore.Comp.CompAbnormalityHoldingPlatformTarget targetComp =
-                    parms.pawn?.TryGetComp<LCAnomalyCore.Comp.CompAbnormalityHoldingPlatformTarget>();
-                if (targetComp != null && targetComp.Props.heldDrawScale > 0f && !Mathf.Approximately(targetComp.Props.heldDrawScale, 1f))
-                {
-                    targetScale *= targetComp.Props.heldDrawScale;
                 }
             }
 

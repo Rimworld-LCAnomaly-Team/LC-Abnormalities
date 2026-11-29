@@ -16,12 +16,12 @@
         <bodyGraphicData>
           <texPath>Things/Pawn/JudgementBird/JudgementBird</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>2.2</drawSize>
+          <drawSize>3.0</drawSize>
         </bodyGraphicData>
         <silhouetteGraphicData>
           <texPath>UI/CodexEntries/JudgementBird</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>1.8</drawSize>
+          <drawSize>2.6</drawSize>
         </silhouetteGraphicData>
       </li>
     </lifeStages>

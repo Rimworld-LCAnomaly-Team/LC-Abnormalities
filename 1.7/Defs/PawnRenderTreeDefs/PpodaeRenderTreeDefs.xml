@@ -13,8 +13,8 @@
           <role>Root</role>
           <useGraphic>false</useGraphic>
           <containedScale>1.45</containedScale>
-          <frenzyScale>2.10</frenzyScale>
-          <portraitScale>1.55</portraitScale>
+          <frenzyScale>3.30</frenzyScale>
+          <portraitScale>1.65</portraitScale>
           <containedOffset>(0, 0, -0.04)</containedOffset>
           <children>
             <li Class="LCAbnormalities.Ppodae.PawnRenderNodeProperties_PpodaePart">

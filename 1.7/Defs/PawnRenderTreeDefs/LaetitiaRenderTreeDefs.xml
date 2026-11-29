@@ -12,6 +12,7 @@
           <tagDef>Body</tagDef>
           <useRottenColor>true</useRottenColor>
           <nodeClass>PawnRenderNode_AnimalPart</nodeClass>
+          <drawSize>0.62,0.62</drawSize>
           <children>
             <!-- LegLeft -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">

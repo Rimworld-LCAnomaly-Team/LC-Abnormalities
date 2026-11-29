@@ -26,8 +26,8 @@ namespace LCAbnormalities.Schadenfreude
             : "Things/Pawn/Schadenfreude/Schadenfreude";
 
         public override Vector2 CurrentBodyDrawSize => SchadenComp != null && SchadenComp.IsWatchedActive
-            ? new Vector2(2.3f, 2.3f)
-            : new Vector2(1.75f, 1.75f);
+            ? new Vector2(3.35f, 3.35f)
+            : new Vector2(3.20f, 3.20f);
 
         public void PlayTransformAnimation()
         {

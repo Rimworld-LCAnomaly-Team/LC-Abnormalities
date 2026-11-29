@@ -16,7 +16,7 @@
         <bodyGraphicData>
           <texPath>Things/Pawn/LittleRedRidingHoodedMercenary/LittleRedRidingHoodedMercenary</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>1.9</drawSize>
+          <drawSize>2.1</drawSize>
         </bodyGraphicData>
         <silhouetteGraphicData>
           <texPath>UI/CodexEntries/LittleRedRidingHoodedMercenary</texPath>

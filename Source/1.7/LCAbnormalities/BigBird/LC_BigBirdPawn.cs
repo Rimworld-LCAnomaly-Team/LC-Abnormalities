@@ -28,7 +28,7 @@ namespace LCAbnormalities.BigBird
                 ? "Things/Pawn/BigBird/BigBird_Bite"
                 : "Things/Pawn/BigBird/BigBird";
 
-        public override Vector2 CurrentBodyDrawSize => new Vector2(2.85f, 2.85f);
+        public override Vector2 CurrentBodyDrawSize => new Vector2(3.55f, 3.55f);
 
         public void FaceCellHorizontal(IntVec3 cell)
         {

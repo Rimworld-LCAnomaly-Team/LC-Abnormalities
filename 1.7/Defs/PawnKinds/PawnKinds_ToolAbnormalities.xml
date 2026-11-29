@@ -60,7 +60,7 @@
         <bodyGraphicData>
           <texPath>Things/Building/WeCanChangeAnything/WeCanChangeAnything</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>2.2</drawSize>
+          <drawSize>2.5</drawSize>
         </bodyGraphicData>
         <silhouetteGraphicData>
           <texPath>UI/CodexEntries/WeCanChangeAnything_MenuIcon</texPath>
@@ -160,12 +160,12 @@
         <bodyGraphicData>
           <texPath>Things/Building/BackwardClock/BackwardClock</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>2.0</drawSize>
+          <drawSize>2.85</drawSize>
         </bodyGraphicData>
         <silhouetteGraphicData>
           <texPath>UI/CodexEntries/BackwardClock_MenuIcon</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>1.6</drawSize>
+          <drawSize>2.0</drawSize>
         </silhouetteGraphicData>
       </li>
     </lifeStages>

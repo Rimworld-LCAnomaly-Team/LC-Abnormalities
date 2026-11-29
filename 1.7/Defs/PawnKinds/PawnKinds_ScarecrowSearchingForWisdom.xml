@@ -16,12 +16,12 @@
         <bodyGraphicData>
           <texPath>Things/Pawn/ScarecrowSearchingForWisdom/ScarecrowSearchingForWisdom</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>1.85</drawSize>
+          <drawSize>3.35</drawSize>
         </bodyGraphicData>
         <silhouetteGraphicData>
           <texPath>UI/CodexEntries/ScarecrowSearchingForWisdom</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>1.7</drawSize>
+          <drawSize>2.10</drawSize>
         </silhouetteGraphicData>
       </li>
     </lifeStages>

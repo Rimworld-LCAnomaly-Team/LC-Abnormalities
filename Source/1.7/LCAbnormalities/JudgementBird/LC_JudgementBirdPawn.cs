@@ -30,7 +30,7 @@ namespace LCAbnormalities.JudgementBird
                 ? "Things/Pawn/JudgementBird/JudgementBird_Judging"
                 : "Things/Pawn/JudgementBird/JudgementBird";
 
-        public override Vector2 CurrentBodyDrawSize => new Vector2(2.55f, 2.55f);
+        public override Vector2 CurrentBodyDrawSize => new Vector2(3.40f, 3.40f);
 
         public void FaceToward(IntVec3 targetCell)
         {

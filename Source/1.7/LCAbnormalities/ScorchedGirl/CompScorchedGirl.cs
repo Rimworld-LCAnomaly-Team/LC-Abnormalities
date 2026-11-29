@@ -139,7 +139,7 @@ namespace LCAbnormalities.ScorchedGirl
             int interval = (QliphothCountCurrent <= 1 || IsBeingStudiedNow) ? 42 : 110;
             if (parent.IsHashIntervalTick(interval))
             {
-                Vector3 sparkPos = parent.DrawPos + new Vector3(-0.32f, 0f, 0.14f);
+                Vector3 sparkPos = parent.DrawPos + new Vector3(-0.27f, 0f, 0.12f);
                 ScorchedGirlVfx.SpawnEmberSpark(sparkPos, parent.MapHeld, QliphothCountCurrent <= 1 ? 0.65f : 0.45f);
             }
         }
@@ -201,8 +201,8 @@ namespace LCAbnormalities.ScorchedGirl
             // 沿途从火柴头飘洒燃烧火星与热辉光
             if (parent.IsHashIntervalTick(10) && parent.Map != null)
             {
-                float side = (pawn as LC_ScorchedGirlPawn)?.IsFacingLeft == true ? 0.34f : -0.34f;
-                ScorchedGirlVfx.SpawnEmberSpark(parent.DrawPos + new Vector3(side, 0f, 0.14f), parent.Map, Rand.Range(0.55f, 0.85f));
+                float side = (pawn as LC_ScorchedGirlPawn)?.IsFacingLeft == true ? 0.29f : -0.29f;
+                ScorchedGirlVfx.SpawnEmberSpark(parent.DrawPos + new Vector3(side, 0f, 0.12f), parent.Map, Rand.Range(0.55f, 0.85f));
             }
 
             fuseTicksLeft--;

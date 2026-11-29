@@ -16,7 +16,7 @@
         <bodyGraphicData>
           <texPath>Things/Pawn/AllAroundHelper/AllAroundHelper</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>1.8</drawSize>
+          <drawSize>1.45</drawSize>
         </bodyGraphicData>
         <silhouetteGraphicData>
           <texPath>UI/CodexEntries/AllAroundHelper</texPath>

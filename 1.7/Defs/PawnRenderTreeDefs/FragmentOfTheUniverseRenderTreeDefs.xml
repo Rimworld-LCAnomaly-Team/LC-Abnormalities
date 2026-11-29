@@ -11,9 +11,9 @@
           <debugLabel>Cosmos_Root</debugLabel>
           <tagDef>Cosmos_Root</tagDef>
           <role>Root</role>
-          <containedScale>1.75</containedScale>
-          <breachedScale>2.05</breachedScale>
-          <portraitScale>1.85</portraitScale>
+          <containedScale>3.35</containedScale>
+          <breachedScale>3.65</breachedScale>
+          <portraitScale>2.60</portraitScale>
           <containedOffset>(0, 0, -0.05)</containedOffset>
           <useGraphic>false</useGraphic>
           <children>

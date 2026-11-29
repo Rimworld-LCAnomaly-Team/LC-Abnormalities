@@ -14,8 +14,8 @@
           <tagDef>VoidDream_SheepRoot</tagDef>
           <role>SheepRoot</role>
           <useGraphic>false</useGraphic>
-          <formScale>1.85</formScale>
-          <containedScale>1.65</containedScale>
+          <formScale>2.60</formScale>
+          <containedScale>2.40</containedScale>
           <containedOffset>(0, 0, -0.02)</containedOffset>
           <flipOnWest>true</flipOnWest>
           <children>
@@ -126,8 +126,8 @@
           <tagDef>VoidDream_RoosterRoot</tagDef>
           <role>RoosterRoot</role>
           <useGraphic>false</useGraphic>
-          <formScale>2.55</formScale>
-          <containedScale>2.00</containedScale>
+          <formScale>2.65</formScale>
+          <containedScale>2.25</containedScale>
           <flipOnWest>true</flipOnWest>
           <children>
 
@@ -325,7 +325,7 @@
             <li>Things/Pawn/VoidDream/Parts/Left/Transform_Cloud4</li>
             <li>Things/Pawn/VoidDream/Parts/Left/Transform_Cloud5</li>
           </alternateTexPathsLeft>
-          <formScale>2.55</formScale>
+          <formScale>2.65</formScale>
           <useTransparentShader>true</useTransparentShader>
           <baseLayer>18.0</baseLayer>
         </li>

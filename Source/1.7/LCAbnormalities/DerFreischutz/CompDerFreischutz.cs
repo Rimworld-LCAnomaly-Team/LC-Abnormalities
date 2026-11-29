@@ -295,10 +295,10 @@ namespace LCAbnormalities.DerFreischutz
                 ? roughDelta / roughDist
                 : (aimingLeft ? Vector3.left : Vector3.right);
 
-            // Align muzzle portal right at the outstretched rifle barrel tip (UV ~0.98, 0.61 at formScale 2.2)
+            // Align muzzle portal right at the outstretched rifle barrel tip (UV ~0.98, 0.61 at formScale 2.75)
             float signX = aimingLeft ? -1f : 1f;
-            Vector3 rifleTip = center + new Vector3(signX * 1.05f, 0f, 0.24f);
-            Vector3 muzzlePos = Vector3.Lerp(rifleTip, center + roughDir * 1.10f, 0.35f);
+            Vector3 rifleTip = center + new Vector3(signX * 1.31f, 0f, 0.30f);
+            Vector3 muzzlePos = Vector3.Lerp(rifleTip, center + roughDir * 1.35f, 0.35f);
 
             // Keep muzzle strictly behind very close targets so the shot never reverses direction
             if (roughDist < 1.35f)

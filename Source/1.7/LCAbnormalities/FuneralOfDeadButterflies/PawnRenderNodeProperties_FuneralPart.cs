@@ -9,7 +9,8 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
     public class PawnRenderNodeProperties_FuneralPart : PawnRenderNodeProperties
     {
         public FuneralRenderRole role = FuneralRenderRole.FrontPart;
-        public float formScale = 2.05f;
+        public float formScale = 2.35f;
+        public float portraitScale = -1f;
         public bool flipOnWest = true;
         public string texPathLeft;
 

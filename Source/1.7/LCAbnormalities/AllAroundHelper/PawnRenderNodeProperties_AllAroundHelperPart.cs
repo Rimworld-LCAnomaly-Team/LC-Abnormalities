@@ -9,8 +9,8 @@ namespace LCAbnormalities.AllAroundHelper
     public class PawnRenderNodeProperties_AllAroundHelperPart : PawnRenderNodeProperties
     {
         public AllAroundHelperRenderRole role = AllAroundHelperRenderRole.Body;
-        public float formScale = 1.95f;
-        public float containedScale = 1.75f;
+        public float formScale = 2.55f;
+        public float containedScale = 2.35f;
         public Vector3 containedOffset = Vector3.zero;
         public bool useTransparentShader = false;
         public List<string> alternateTexPaths;

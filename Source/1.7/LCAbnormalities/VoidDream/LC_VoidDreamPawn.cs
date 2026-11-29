@@ -28,8 +28,8 @@ namespace LCAbnormalities.VoidDream
 
         public override Vector2 CurrentBodyDrawSize =>
             DreamComp?.ShowRoosterRig == true
-                ? new Vector2(2.4f, 2.4f)
-                : new Vector2(1.75f, 1.75f);
+                ? new Vector2(2.65f, 2.65f)
+                : new Vector2(2.40f, 2.40f);
 
         public void FaceCellHorizontal(IntVec3 cell)
         {

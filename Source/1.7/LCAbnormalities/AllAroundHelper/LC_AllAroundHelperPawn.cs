@@ -22,7 +22,7 @@ namespace LCAbnormalities.AllAroundHelper
                 ? "Things/Pawn/AllAroundHelper/AllAroundHelper_Sawing"
                 : "Things/Pawn/AllAroundHelper/AllAroundHelper";
 
-        public override Vector2 CurrentBodyDrawSize => new Vector2(1.95f, 1.95f);
+        public override Vector2 CurrentBodyDrawSize => new Vector2(2.55f, 2.55f);
 
         public void PlayChargeAnimation()
         {

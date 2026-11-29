@@ -10,8 +10,8 @@ namespace LCAbnormalities.Ppodae
         public string role = "Ppodae_Puppy_Body";
         public string formGroup = "Puppy";
         public float containedScale = 1.45f;
-        public float frenzyScale = 2.10f;
-        public float portraitScale = 1.55f;
+        public float frenzyScale = 3.30f;
+        public float portraitScale = 1.65f;
         public Vector3 containedOffset = Vector3.zero;
         public bool useTransparentShader = false;
         public List<string> alternateTexPaths;

@@ -16,12 +16,12 @@
         <bodyGraphicData>
           <texPath>Things/Pawn/WarmHeartedWoodsman/WarmHeartedWoodsman</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>1.85</drawSize>
+          <drawSize>5.60</drawSize>
         </bodyGraphicData>
         <silhouetteGraphicData>
           <texPath>UI/CodexEntries/WarmHeartedWoodsman</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>1.7</drawSize>
+          <drawSize>2.30</drawSize>
         </silhouetteGraphicData>
       </li>
     </lifeStages>

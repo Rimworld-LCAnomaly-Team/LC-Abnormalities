@@ -25,7 +25,7 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
                 ? "Things/Pawn/FuneralOfDeadButterflies/FuneralOfDeadButterflies_Open"
                 : "Things/Pawn/FuneralOfDeadButterflies/FuneralOfDeadButterflies";
 
-        public override Vector2 CurrentBodyDrawSize => new Vector2(2.05f, 2.05f);
+        public override Vector2 CurrentBodyDrawSize => new Vector2(2.35f, 2.35f);
 
         public void FaceCellHorizontal(IntVec3 cell)
         {

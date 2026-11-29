@@ -13,8 +13,8 @@
           <tagDef>LittleRed_Root</tagDef>
           <role>Root</role>
           <useGraphic>false</useGraphic>
-          <formScale>2.25</formScale>
-          <containedScale>2.05</containedScale>
+          <formScale>2.45</formScale>
+          <containedScale>2.30</containedScale>
           <children>
             <!-- Pelvis root translation carrier (bone + bone2) -->
             <li Class="LCAbnormalities.LittleRedRidingHoodedMercenary.PawnRenderNodeProperties_LittleRedPart">

@@ -16,7 +16,7 @@
         <bodyGraphicData>
           <texPath>Things/Pawn/FuneralOfDeadButterflies/FuneralOfDeadButterflies</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>2.0</drawSize>
+          <drawSize>2.35</drawSize>
         </bodyGraphicData>
         <silhouetteGraphicData>
           <texPath>UI/CodexEntries/FuneralOfDeadButterflies</texPath>

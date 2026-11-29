@@ -14,8 +14,9 @@
           <tagDef>WeCanChangeAnything_Root</tagDef>
           <role>Root</role>
           <useGraphic>false</useGraphic>
-          <formScale>2.2</formScale>
-          <containedScale>2.2</containedScale>
+          <formScale>2.50</formScale>
+          <containedScale>2.50</containedScale>
+          <portraitScale>2.10</portraitScale>
           <children>
 
             <!-- Base-pivoted shaking chassis (parent of interior, doors, hinges, blood seams, pixel eyes & heart) -->

@@ -8,9 +8,9 @@ namespace LCAbnormalities.FragmentOfTheUniverse
     public class PawnRenderNodeProperties_FragmentOfTheUniversePart : PawnRenderNodeProperties
     {
         public string role = "Cosmos_Body";
-        public float containedScale = 1.75f;
-        public float breachedScale = 2.05f;
-        public float portraitScale = 1.85f;
+        public float containedScale = 3.35f;
+        public float breachedScale = 3.65f;
+        public float portraitScale = 2.60f;
         public Vector3 containedOffset = Vector3.zero;
         public bool useTransparentShader = false;
         public List<string> alternateTexPaths;

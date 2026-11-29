@@ -12,7 +12,7 @@
           <tagDef>WellCheers_Root</tagDef>
           <role>Root</role>
           <useGraphic>false</useGraphic>
-          <formScale>2.05</formScale>
+          <formScale>2.25</formScale>
           <children>
             <!-- Central vending machine body (dynamically swaps Purple / Red / Blue) -->
             <li Class="LCAbnormalities.WellCheers.PawnRenderNodeProperties_WellCheersPart">

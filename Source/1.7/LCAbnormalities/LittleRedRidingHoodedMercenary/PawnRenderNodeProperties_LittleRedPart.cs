@@ -9,8 +9,8 @@ namespace LCAbnormalities.LittleRedRidingHoodedMercenary
     public class PawnRenderNodeProperties_LittleRedPart : PawnRenderNodeProperties
     {
         public LittleRedRenderRole role = LittleRedRenderRole.Limb;
-        public float formScale = 2.25f;
-        public float containedScale = 2.05f;
+        public float formScale = 2.45f;
+        public float containedScale = 2.30f;
         public string texPathLeft;
         public string enragedTexPath;
         public string enragedTexPathLeft;

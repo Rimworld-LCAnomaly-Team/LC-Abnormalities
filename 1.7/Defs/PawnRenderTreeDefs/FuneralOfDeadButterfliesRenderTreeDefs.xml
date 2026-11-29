@@ -14,7 +14,8 @@
           <tagDef>Funeral_FrontRoot</tagDef>
           <role>FrontRoot</role>
           <useGraphic>false</useGraphic>
-          <formScale>2.05</formScale>
+          <formScale>2.35</formScale>
+          <portraitScale>2.10</portraitScale>
           <flipOnWest>false</flipOnWest>
           <children>
             <li Class="LCAbnormalities.FuneralOfDeadButterflies.PawnRenderNodeProperties_FuneralPart">
@@ -116,7 +117,8 @@
           <tagDef>Funeral_SideRoot</tagDef>
           <role>SideRoot</role>
           <useGraphic>false</useGraphic>
-          <formScale>2.05</formScale>
+          <formScale>2.35</formScale>
+          <portraitScale>2.10</portraitScale>
           <flipOnWest>true</flipOnWest>
           <children>
             <li Class="LCAbnormalities.FuneralOfDeadButterflies.PawnRenderNodeProperties_FuneralPart">
@@ -210,7 +212,8 @@
           <tagDef>Funeral_OpenRoot</tagDef>
           <role>OpenRoot</role>
           <useGraphic>false</useGraphic>
-          <formScale>2.05</formScale>
+          <formScale>2.35</formScale>
+          <portraitScale>2.10</portraitScale>
           <flipOnWest>true</flipOnWest>
           <children>
             <li Class="LCAbnormalities.FuneralOfDeadButterflies.PawnRenderNodeProperties_FuneralPart">

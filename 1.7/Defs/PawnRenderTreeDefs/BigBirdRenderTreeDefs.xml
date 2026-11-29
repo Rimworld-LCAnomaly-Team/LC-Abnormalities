@@ -14,8 +14,9 @@
           <tagDef>BigBird_Root</tagDef>
           <role>Root</role>
           <useGraphic>false</useGraphic>
-          <formScale>2.85</formScale>
-          <containedScale>2.35</containedScale>
+          <formScale>3.55</formScale>
+          <containedScale>3.05</containedScale>
+          <portraitScale>2.35</portraitScale>
           <containedOffset>(0, 0, -0.08)</containedOffset>
           <flipOnWest>true</flipOnWest>
           <children>

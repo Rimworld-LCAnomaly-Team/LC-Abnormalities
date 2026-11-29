@@ -16,7 +16,7 @@
         <bodyGraphicData>
           <texPath>Things/Pawn/WellCheers/WellCheers</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>1.8</drawSize>
+          <drawSize>2.15</drawSize>
         </bodyGraphicData>
         <silhouetteGraphicData>
           <texPath>UI/CodexEntries/WellCheers</texPath>

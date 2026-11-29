@@ -20,7 +20,7 @@ namespace LCAbnormalities.ScorchedGirl
                 ? "Things/Pawn/ScorchedGirl/ScorchedGirl_Ignited"
                 : "Things/Pawn/ScorchedGirl/ScorchedGirl";
 
-        public override Vector2 CurrentBodyDrawSize => new Vector2(1.9f, 1.9f);
+        public override Vector2 CurrentBodyDrawSize => new Vector2(1.75f, 1.75f);
 
         public void FaceCellHorizontal(IntVec3 cell)
         {

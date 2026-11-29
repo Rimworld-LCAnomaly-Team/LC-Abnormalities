@@ -24,7 +24,7 @@
         <bodyGraphicData>
           <texPath>Things/Pawn/LaetitiaMonster/Attachments/body</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>4</drawSize>
+          <drawSize>3.75</drawSize>
         </bodyGraphicData>
       </li>
     </lifeStages>

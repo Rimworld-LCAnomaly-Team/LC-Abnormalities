@@ -13,7 +13,8 @@
           <tagDef>DerFreischutz_Root</tagDef>
           <isRoot>true</isRoot>
           <useGraphic>false</useGraphic>
-          <formScale>2.2</formScale>
+          <formScale>2.75</formScale>
+          <portraitScale>2.35</portraitScale>
           <children>
             <!-- bone (l reg) -->
             <li Class="LCAbnormalities.DerFreischutz.PawnRenderNodeProperties_DerFreischutzPart">

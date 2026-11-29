@@ -13,7 +13,7 @@
           <tagDef>ScorchedGirl_Root</tagDef>
           <role>Root</role>
           <useGraphic>false</useGraphic>
-          <formScale>2.05</formScale>
+          <formScale>1.75</formScale>
           <flipOnWest>true</flipOnWest>
           <children>
 

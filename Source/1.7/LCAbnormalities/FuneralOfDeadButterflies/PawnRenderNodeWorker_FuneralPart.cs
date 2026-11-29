@@ -116,10 +116,16 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
         {
             Vector3 scale = base.ScaleFor(node, parms);
             PawnRenderNodeProperties_FuneralPart partProps = (node as PawnRenderNode_FuneralPart)?.PartProps;
-            if (partProps != null && partProps.IsRigRoot && !Mathf.Approximately(partProps.formScale, 1f))
+            if (partProps != null && partProps.IsRigRoot)
             {
-                scale.x *= partProps.formScale;
-                scale.z *= partProps.formScale;
+                float targetScale = (parms.Portrait && partProps.portraitScale > 0f)
+                    ? partProps.portraitScale
+                    : partProps.formScale;
+                if (!Mathf.Approximately(targetScale, 1f))
+                {
+                    scale.x *= targetScale;
+                    scale.z *= targetScale;
+                }
             }
             return scale;
         }

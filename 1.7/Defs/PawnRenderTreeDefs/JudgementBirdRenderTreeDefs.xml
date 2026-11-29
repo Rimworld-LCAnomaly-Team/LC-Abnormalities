@@ -13,7 +13,8 @@
           <tagDef>JudgementBird_Root</tagDef>
           <isRoot>true</isRoot>
           <useGraphic>false</useGraphic>
-          <formScale>2.55</formScale>
+          <formScale>3.40</formScale>
+          <portraitScale>2.25</portraitScale>
           <children>
             <!-- Pelvis & articulated spindly legs (bone10 -> bone11..16) -->
             <li Class="LCAbnormalities.JudgementBird.PawnRenderNodeProperties_JudgementBirdPart">

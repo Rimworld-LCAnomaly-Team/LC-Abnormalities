@@ -9,7 +9,8 @@ namespace LCAbnormalities.DerFreischutz
     public class PawnRenderNodeProperties_DerFreischutzPart : PawnRenderNodeProperties
     {
         public bool isRoot = false;
-        public float formScale = 2.2f;
+        public float formScale = 2.75f;
+        public float portraitScale = -1f;
         public string texPathLeft;
 
         public PawnRenderNodeProperties_DerFreischutzPart()

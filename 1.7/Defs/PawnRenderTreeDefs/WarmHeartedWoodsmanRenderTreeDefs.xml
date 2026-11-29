@@ -12,9 +12,9 @@
           <tagDef>Woodsman_Root</tagDef>
           <role>Root</role>
           <useGraphic>false</useGraphic>
-          <containedScale>2.05</containedScale>
-          <breachedScale>2.35</breachedScale>
-          <portraitScale>2.15</portraitScale>
+          <containedScale>5.60</containedScale>
+          <breachedScale>6.20</breachedScale>
+          <portraitScale>3.20</portraitScale>
           <containedOffset>(0, 0, -0.05)</containedOffset>
           <children>
             <li Class="LCAbnormalities.WarmHeartedWoodsman.PawnRenderNodeProperties_WarmHeartedWoodsmanPart">

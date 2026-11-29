@@ -8,9 +8,9 @@ namespace LCAbnormalities.WarmHeartedWoodsman
     public class PawnRenderNodeProperties_WarmHeartedWoodsmanPart : PawnRenderNodeProperties
     {
         public string role = "Woodsman_Torso";
-        public float containedScale = 2.05f;
-        public float breachedScale = 2.35f;
-        public float portraitScale = 2.15f;
+        public float containedScale = 5.60f;
+        public float breachedScale = 6.20f;
+        public float portraitScale = 3.20f;
         public Vector3 containedOffset = Vector3.zero;
         public bool useTransparentShader = false;
         public List<string> alternateTexPaths;

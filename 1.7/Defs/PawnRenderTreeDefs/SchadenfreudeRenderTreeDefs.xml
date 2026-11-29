@@ -14,9 +14,9 @@
           <tagDef>Schadenfreude_Root</tagDef>
           <role>Root</role>
           <useGraphic>false</useGraphic>
-          <activeScale>2.55</activeScale>
-          <boxScale>2.20</boxScale>
-          <containedScale>2.25</containedScale>
+          <activeScale>3.35</activeScale>
+          <boxScale>3.20</boxScale>
+          <containedScale>3.20</containedScale>
           <containedOffset>(0, 0, -0.05)</containedOffset>
           <children>
 

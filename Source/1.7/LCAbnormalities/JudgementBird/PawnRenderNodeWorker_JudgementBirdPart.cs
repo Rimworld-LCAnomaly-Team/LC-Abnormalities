@@ -98,10 +98,16 @@ namespace LCAbnormalities.JudgementBird
         {
             Vector3 scale = base.ScaleFor(node, parms);
             PawnRenderNodeProperties_JudgementBirdPart partProps = (node as PawnRenderNode_JudgementBirdPart)?.PartProps;
-            if (partProps != null && partProps.isRoot && !Mathf.Approximately(partProps.formScale, 1f))
+            if (partProps != null && partProps.isRoot)
             {
-                scale.x *= partProps.formScale;
-                scale.z *= partProps.formScale;
+                float targetScale = (parms.Portrait && partProps.portraitScale > 0f)
+                    ? partProps.portraitScale
+                    : partProps.formScale;
+                if (!Mathf.Approximately(targetScale, 1f))
+                {
+                    scale.x *= targetScale;
+                    scale.z *= targetScale;
+                }
             }
 
             return scale;

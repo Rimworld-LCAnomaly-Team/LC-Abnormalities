@@ -16,12 +16,12 @@
         <bodyGraphicData>
           <texPath>Things/Pawn/BigBird/BigBird</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>2.4</drawSize>
+          <drawSize>3.05</drawSize>
         </bodyGraphicData>
         <silhouetteGraphicData>
           <texPath>UI/CodexEntries/BigBird</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>1.9</drawSize>
+          <drawSize>2.6</drawSize>
         </silhouetteGraphicData>
       </li>
     </lifeStages>

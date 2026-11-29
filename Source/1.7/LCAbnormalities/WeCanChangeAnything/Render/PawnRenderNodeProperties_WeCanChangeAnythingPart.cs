@@ -9,8 +9,9 @@ namespace LCAbnormalities.WeCanChangeAnything
     public class PawnRenderNodeProperties_WeCanChangeAnythingPart : PawnRenderNodeProperties
     {
         public WeCanChangeAnythingRenderRole role = WeCanChangeAnythingRenderRole.Body;
-        public float formScale = 2.2f;
-        public float containedScale = 2.2f;
+        public float formScale = 2.50f;
+        public float containedScale = 2.50f;
+        public float portraitScale = -1f;
         public Vector3 containedOffset = Vector3.zero;
         public bool useTransparentShader = false;
 

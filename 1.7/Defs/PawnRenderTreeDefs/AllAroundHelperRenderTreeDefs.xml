@@ -14,9 +14,9 @@
           <tagDef>AllAroundHelper_Root</tagDef>
           <role>Root</role>
           <useGraphic>false</useGraphic>
-          <formScale>1.95</formScale>
-          <containedScale>1.75</containedScale>
-          <containedOffset>(0, 0, -0.06)</containedOffset>
+          <formScale>2.55</formScale>
+          <containedScale>2.35</containedScale>
+          <containedOffset>(0, 0, 0.04)</containedOffset>
           <children>
 
             <!-- High-RPM 8-blade rotary saw pinwheel (visible during Lv3_Spin & late Lv3_Attack_On) -->

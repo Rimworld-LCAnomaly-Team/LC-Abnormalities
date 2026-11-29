@@ -124,7 +124,11 @@ namespace LCAbnormalities.BigBird
             if (partProps.IsGroupRoot)
             {
                 float targetScale = partProps.formScale;
-                if (!parms.Portrait
+                if (parms.Portrait && partProps.portraitScale > 0f)
+                {
+                    targetScale = partProps.portraitScale;
+                }
+                else if (!parms.Portrait
                     && PawnRenderNode_BigBirdPart.IsHeldOnPlatform(parms.pawn)
                     && partProps.containedScale > 0f)
                 {

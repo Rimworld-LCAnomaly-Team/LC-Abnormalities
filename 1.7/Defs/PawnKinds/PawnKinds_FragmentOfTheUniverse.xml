@@ -16,12 +16,12 @@
         <bodyGraphicData>
           <texPath>Things/Pawn/FragmentOfTheUniverse/FragmentOfTheUniverse</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>1.65</drawSize>
+          <drawSize>3.35</drawSize>
         </bodyGraphicData>
         <silhouetteGraphicData>
           <texPath>UI/CodexEntries/FragmentOfTheUniverse</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>1.55</drawSize>
+          <drawSize>1.85</drawSize>
         </silhouetteGraphicData>
       </li>
     </lifeStages>

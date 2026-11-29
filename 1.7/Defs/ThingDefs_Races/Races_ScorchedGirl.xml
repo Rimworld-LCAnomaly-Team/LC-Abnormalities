@@ -84,7 +84,7 @@
       <li Class="LCAnomalyCore.Comp.CompProperties_AbnormalityHoldingPlatformTarget">
         <lookForTargetOnEscape>true</lookForTargetOnEscape>
         <hasAnimation>true</hasAnimation>
-        <heldDrawScale>0.92</heldDrawScale>
+        <heldDrawScale>0.95</heldDrawScale>
         <heldDrawOffset>(0, 0, -0.02)</heldDrawOffset>
       </li>
       <li Class="LCAbnormalities.Shared.CompProperties_Studiable_LCBonus">

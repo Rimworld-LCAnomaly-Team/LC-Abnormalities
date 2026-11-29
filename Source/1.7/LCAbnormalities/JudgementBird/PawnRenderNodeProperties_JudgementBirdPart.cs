@@ -9,7 +9,8 @@ namespace LCAbnormalities.JudgementBird
     public class PawnRenderNodeProperties_JudgementBirdPart : PawnRenderNodeProperties
     {
         public bool isRoot = false;
-        public float formScale = 2.55f;
+        public float formScale = 3.40f;
+        public float portraitScale = -1f;
         public string texPathLeft;
         public bool onlyDuringBigScale = false;
         public bool hideDuringBigScale = false;

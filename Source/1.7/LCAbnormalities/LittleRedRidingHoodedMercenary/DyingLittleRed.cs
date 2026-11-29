@@ -57,7 +57,7 @@ namespace LCAbnormalities.LittleRedRidingHoodedMercenary
             }
 
             float alt = AltitudeLayer.Pawn.AltitudeFor();
-            float sz = Mathf.Lerp(2.15f, 1.90f, fadeT);
+            float sz = Mathf.Lerp(2.40f, 2.10f, fadeT);
             fadeProps ??= new MaterialPropertyBlock();
             fadeProps.SetColor(LittleRedMaterials.PropColor, new Color(1f, Mathf.Lerp(1f, 0.35f, fadeT), Mathf.Lerp(1f, 0.35f, fadeT), alpha));
 

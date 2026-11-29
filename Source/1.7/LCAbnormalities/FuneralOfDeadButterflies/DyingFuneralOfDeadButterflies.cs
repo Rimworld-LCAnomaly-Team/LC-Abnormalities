@@ -79,7 +79,7 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
 
             float baseY = AltitudeLayer.Pawn.AltitudeFor();
             Vector3 center = drawLoc;
-            float drawSize = 2.15f;
+            float drawSize = 2.45f;
             float fadeOut = t > 0.88f ? Mathf.Lerp(1f, 0f, (t - 0.88f) / 0.12f) : 1f;
 
             // 1. 棺材底座背板（在身体后方）

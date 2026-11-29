@@ -11,6 +11,7 @@ namespace LCAbnormalities.BigBird
         public BigBirdRenderRole role = BigBirdRenderRole.Body;
         public float formScale = 1f;
         public float containedScale = 1f;
+        public float portraitScale = -1f;
         public Vector3 containedOffset = Vector3.zero;
         public bool flipOnWest = true;
         public bool useTransparentShader = false;
