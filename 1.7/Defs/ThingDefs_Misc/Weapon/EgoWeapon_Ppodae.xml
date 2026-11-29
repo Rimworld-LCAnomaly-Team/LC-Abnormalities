@@ -10,7 +10,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/EgoWeapon_Ppodae</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(1.5, 1.5)</drawSize>
+      <drawSize>(0.68, 0.68)</drawSize>
     </graphicData>
     <statBases>
       <Mass>1.8</Mass>

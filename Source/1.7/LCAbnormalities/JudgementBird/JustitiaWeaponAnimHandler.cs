@@ -21,7 +21,7 @@ namespace LCAbnormalities.JudgementBird
         public const string ClipVerdictCharge = "Justitia_VerdictCharge";
         public const string ClipVerdictFlurry = "Justitia_VerdictFlurry";
 
-        private static readonly Vector2 BladeDrawSize = new Vector2(2.05f, 2.05f);
+        private static readonly Vector2 BladeDrawSize = new Vector2(1.68f, 1.68f);
         private static readonly Color PaleGhostTint = new Color(0.60f, 0.94f, 1.0f, 0.85f);
         private static readonly Color GoldGhostTint = new Color(1.0f, 0.90f, 0.56f, 0.80f);
 

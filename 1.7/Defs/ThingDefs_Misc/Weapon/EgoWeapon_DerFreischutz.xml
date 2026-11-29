@@ -11,7 +11,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/EgoWeapon_DerFreischutz</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2.2, 2.2)</drawSize>
+      <drawSize>(2.05, 2.05)</drawSize>
     </graphicData>
     <soundInteract>LC_DerFreischutz_Reload</soundInteract>
     <statBases>

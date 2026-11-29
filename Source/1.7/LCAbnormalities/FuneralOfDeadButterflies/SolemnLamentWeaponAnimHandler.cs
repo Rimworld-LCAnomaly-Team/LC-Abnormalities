@@ -22,7 +22,7 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
         public const string ClipSkillWarmup = "SolemnLament_SkillWarmup";
         public const string ClipSkillRequiem = "SolemnLament_SkillRequiem";
 
-        private static readonly Vector2 PistolsDrawSize = new Vector2(1.35f, 1.35f);
+        private static readonly Vector2 PistolsDrawSize = new Vector2(1.02f, 1.02f);
 
         // === Range Shot (20 ticks): alternating twin-pistol kick -> calm aim recovery ===
         private static readonly BodyKeyframe[] RangeShotBody =

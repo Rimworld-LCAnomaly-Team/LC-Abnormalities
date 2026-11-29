@@ -24,7 +24,7 @@ namespace Laetitia.Effect
         public const string ClipSkillWarmup = "Laetitia_SkillWarmup";
         public const string ClipSkillGift = "Laetitia_SkillGift";
 
-        private static readonly Vector2 RifleDrawSize = new Vector2(1.95f, 1.95f);
+        private static readonly Vector2 RifleDrawSize = new Vector2(1.48f, 1.48f);
         private static readonly Color MagentaGhostTint = new Color(0.96f, 0.30f, 0.65f, 0.80f);
 
         // === Range Shot (28 ticks): crisp carbine recoil tilt -> graceful recover ===

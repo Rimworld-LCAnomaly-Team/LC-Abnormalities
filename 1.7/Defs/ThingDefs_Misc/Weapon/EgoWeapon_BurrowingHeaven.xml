@@ -15,7 +15,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/EgoWeapon_BurrowingHeaven</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2.3, 2.3)</drawSize>
+      <drawSize>(1.92, 1.92)</drawSize>
     </graphicData>
     <statBases>
       <Mass>2.5</Mass>

@@ -23,7 +23,7 @@ namespace LCAbnormalities.VoidDream
         public const string ClipSkillWarmup = "VoidDream_SkillWarmup";
         public const string ClipSkillLullaby = "VoidDream_SkillLullaby";
 
-        private static readonly Vector2 HornDrawSize = new Vector2(1.55f, 1.55f);
+        private static readonly Vector2 HornDrawSize = new Vector2(0.72f, 0.72f);
         private static readonly Color LilacGhostTint = new Color(0.76f, 0.54f, 1.0f, 0.85f);
 
         // === Range Shot (24 ticks): gentle dreamy kickback -> calm floaty aim recovery ===

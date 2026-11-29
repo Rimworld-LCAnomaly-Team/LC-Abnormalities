@@ -22,7 +22,7 @@ namespace LCAbnormalities.PunishingBird
         public const string ClipSkillWarmup = "Beak_SkillWarmup";
         public const string ClipSkillBarrage = "Beak_SkillBarrage";
 
-        private static readonly Vector2 PistolDrawSize = new Vector2(1.55f, 1.55f);
+        private static readonly Vector2 PistolDrawSize = new Vector2(0.70f, 0.70f);
 
         // === Range Shot (22 ticks): snappy recoil kick-up -> quick snap back to bead ===
         private static readonly BodyKeyframe[] RangeShotBody =

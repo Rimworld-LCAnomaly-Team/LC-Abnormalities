@@ -19,7 +19,7 @@ namespace MeatLantern.Effect
         public const string ClipSkillWarmup = "MeatLantern_SkillWarmup";
         public const string ClipSkillChomp = "MeatLantern_SkillChomp";
 
-        private static readonly Vector2 LanternDrawSize = new Vector2(1.85f, 1.85f);
+        private static readonly Vector2 LanternDrawSize = new Vector2(1.55f, 1.55f);
         private static readonly Color MawGhostTint = new Color(0.92f, 0.14f, 0.18f, 0.85f);
 
         // === Normal Chomp (54 ticks): heave heavy meat-maw up -> crushing bite slam -> recover ===

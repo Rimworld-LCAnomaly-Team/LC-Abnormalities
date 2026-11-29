@@ -22,7 +22,7 @@ namespace LCAbnormalities.ScarecrowSearchingForWisdom
         public const string ClipSkillWarmup = "Harvest_SkillWarmup";
         public const string ClipSkillDrain = "Harvest_SkillDrain";
 
-        private static readonly Vector2 RakeDrawSize = new Vector2(2.15f, 2.15f);
+        private static readonly Vector2 RakeDrawSize = new Vector2(1.58f, 1.58f);
         private static readonly Color VioletGhostTint = new Color(0.84f, 0.28f, 0.92f, 0.85f);
 
         // === Normal Rake (54 ticks): pull rake high/back -> snapping forward claw rake -> recover ===

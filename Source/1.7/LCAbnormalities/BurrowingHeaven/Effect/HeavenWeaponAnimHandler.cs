@@ -24,7 +24,7 @@ namespace BurrowingHeaven.Effect
         public const string ClipSkillWarmup = "Heaven_SkillWarmup";
         public const string ClipSkillSkewer = "Heaven_SkillSkewer";
 
-        private static readonly Vector2 SpearDrawSize = new Vector2(2.15f, 2.15f);
+        private static readonly Vector2 SpearDrawSize = new Vector2(1.92f, 1.92f);
         private static readonly Color CrimsonAfterimageTint = new Color(0.92f, 0.16f, 0.22f, 0.85f);
 
         // === Normal Thrust (54 ticks): windup pullback -> lightning spear lunge -> crisp recovery ===

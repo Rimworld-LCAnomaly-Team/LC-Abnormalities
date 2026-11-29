@@ -23,7 +23,7 @@ namespace LCAbnormalities.WellCheers
         public const string ClipSkillWarmup = "Soda_SkillWarmup";
         public const string ClipSkillSplash = "Soda_SkillSplash";
 
-        private static readonly Vector2 SodaDrawSize = new Vector2(1.55f, 1.55f);
+        private static readonly Vector2 SodaDrawSize = new Vector2(0.68f, 0.68f);
         private static readonly Color FizzGhostTint = new Color(0.24f, 0.88f, 0.96f, 0.85f);
 
         // === Range Shot (22 ticks): snappy fizzy kickback -> crisp aim recovery ===

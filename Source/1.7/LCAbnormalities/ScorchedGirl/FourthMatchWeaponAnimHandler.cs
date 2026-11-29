@@ -22,7 +22,7 @@ namespace LCAbnormalities.ScorchedGirl
         public const string ClipSkillWarmup = "FourthMatch_SkillWarmup";
         public const string ClipSkillIgnition = "FourthMatch_SkillIgnition";
 
-        private static readonly Vector2 CannonDrawSize = new Vector2(1.85f, 1.85f);
+        private static readonly Vector2 CannonDrawSize = new Vector2(1.40f, 1.40f);
         private static readonly Color EmberGhostTint = new Color(1.0f, 0.44f, 0.12f, 0.85f);
 
         // === Range Shot (28 ticks): braced heavy match-cannon kick -> slow smoke recovery ===

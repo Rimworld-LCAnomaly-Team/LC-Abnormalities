@@ -12,7 +12,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/EgoWeapon_Lantern</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2, 2)</drawSize>
+      <drawSize>(1.55, 1.55)</drawSize>
     </graphicData>
     <statBases>
       <Mass>2</Mass>

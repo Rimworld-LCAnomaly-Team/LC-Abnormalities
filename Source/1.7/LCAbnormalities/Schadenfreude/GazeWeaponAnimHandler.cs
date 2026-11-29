@@ -23,7 +23,7 @@ namespace LCAbnormalities.Schadenfreude
         public const string ClipSkillWarmup = "Gaze_SkillWarmup";
         public const string ClipSkillStorm = "Gaze_SkillStorm";
 
-        private static readonly Vector2 SawDrawSize = new Vector2(1.95f, 1.95f);
+        private static readonly Vector2 SawDrawSize = new Vector2(1.60f, 1.60f);
         private static readonly Color CrimsonSawGhostTint = new Color(0.95f, 0.14f, 0.22f, 0.85f);
 
         // === Normal Grind (58 ticks): pullback rev -> high-RPM forward buzzsaw carve -> retract ===

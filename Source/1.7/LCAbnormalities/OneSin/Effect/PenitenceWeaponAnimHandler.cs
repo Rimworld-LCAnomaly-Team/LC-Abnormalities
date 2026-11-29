@@ -22,7 +22,7 @@ namespace OneSin.Effect
         public const string ClipSkillWarmup = "Penitence_SkillWarmup";
         public const string ClipSkillAbsolution = "Penitence_SkillAbsolution";
 
-        private static readonly Vector2 MaceDrawSize = new Vector2(1.85f, 1.85f);
+        private static readonly Vector2 MaceDrawSize = new Vector2(1.25f, 1.25f);
         private static readonly Color HolyGhostTint = new Color(0.98f, 0.94f, 0.72f, 0.85f);
 
         // === Normal Swing (52 ticks): solemn crown lift -> clean radiant mace slam -> recover ===

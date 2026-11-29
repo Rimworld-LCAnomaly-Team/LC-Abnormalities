@@ -24,7 +24,7 @@ namespace LCAbnormalities.DerFreischutz
         public const string ClipSkillWarmup = "MagicBullet_SkillWarmup";
         public const string ClipSkillSalvo = "MagicBullet_SkillSalvo";
 
-        private static readonly Vector2 RifleDrawSize = new Vector2(2.15f, 2.15f);
+        private static readonly Vector2 RifleDrawSize = new Vector2(2.05f, 2.05f);
         private static readonly Color ArcaneGhostTint = new Color(0.28f, 0.58f, 1.0f, 0.80f);
 
         // === Range Warmup (normalized 0..1): shoulder rifle firmly and steady aim ===

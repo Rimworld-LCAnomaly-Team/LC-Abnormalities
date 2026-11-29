@@ -23,7 +23,7 @@ namespace LCAbnormalities.BigBird
         public const string ClipSkillWarmup = "Lamp_SkillWarmup";
         public const string ClipSkillSlam = "Lamp_SkillSlam";
 
-        private static readonly Vector2 HammerDrawSize = new Vector2(2.05f, 2.05f);
+        private static readonly Vector2 HammerDrawSize = new Vector2(1.58f, 1.58f);
         private static readonly Color AmberGhostTint = new Color(1.0f, 0.80f, 0.24f, 0.85f);
 
         // === Normal Smash (64 ticks): overhead hoist -> heavy lantern crush -> recovery ===

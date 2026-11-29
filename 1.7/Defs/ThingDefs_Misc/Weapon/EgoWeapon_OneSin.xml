@@ -9,7 +9,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/EgoWeapon_OneSin</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2, 2)</drawSize>
+      <drawSize>(1.25, 1.25)</drawSize>
     </graphicData>
     <statBases>
       <Mass>2</Mass>

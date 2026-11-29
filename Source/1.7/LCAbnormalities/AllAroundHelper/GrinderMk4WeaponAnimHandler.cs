@@ -22,7 +22,7 @@ namespace LCAbnormalities.AllAroundHelper
         public const string ClipSkillWarmup = "GrinderMk4_SkillWarmup";
         public const string ClipSkillRush = "GrinderMk4_SkillRush";
 
-        private static readonly Vector2 SawDrawSize = new Vector2(2.05f, 2.05f);
+        private static readonly Vector2 SawDrawSize = new Vector2(1.62f, 1.62f);
         private static readonly Color CrimsonSawGhostTint = new Color(0.98f, 0.22f, 0.24f, 0.85f);
 
         // === Normal Saw (54 ticks): windup pullback -> ferocious forward saw carve -> retract ===

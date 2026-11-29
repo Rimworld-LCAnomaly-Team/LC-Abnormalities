@@ -22,7 +22,7 @@ namespace LCAbnormalities.WarmHeartedWoodsman
         public const string ClipSkillWarmup = "Logging_SkillWarmup";
         public const string ClipSkillCleave = "Logging_SkillCleave";
 
-        private static readonly Vector2 AxeDrawSize = new Vector2(2.15f, 2.15f);
+        private static readonly Vector2 AxeDrawSize = new Vector2(1.55f, 1.55f);
         private static readonly Color EmberGhostTint = new Color(1.0f, 0.34f, 0.16f, 0.85f);
 
         // === Normal Chop (62 ticks): heavy overhead hoist -> crushing downward axe chop -> recover ===

@@ -11,7 +11,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/EgoWeapon_FuneralOfDeadButterflies</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(1.0, 1.0)</drawSize>
+      <drawSize>(1.00, 1.00)</drawSize>
     </graphicData>
     <uiIconScale>1.25</uiIconScale>
     <soundInteract>LC_SolemnLament_Interact</soundInteract>

@@ -9,7 +9,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/EgoWeapon_FairyFestival</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(1.8, 1.8)</drawSize>
+      <drawSize>(1.20, 1.20)</drawSize>
     </graphicData>
     <statBases>
       <Mass>1.8</Mass>

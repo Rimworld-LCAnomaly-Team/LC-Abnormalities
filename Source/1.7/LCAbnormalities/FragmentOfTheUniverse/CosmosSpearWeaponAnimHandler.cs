@@ -21,7 +21,7 @@ namespace LCAbnormalities.FragmentOfTheUniverse
         public const string ClipSkillWarmup = "CosmosSpear_SkillWarmup";
         public const string ClipSkillEcho = "CosmosSpear_SkillEcho";
 
-        private static readonly Vector2 SpearDrawSize = new Vector2(2.20f, 2.20f);
+        private static readonly Vector2 SpearDrawSize = new Vector2(1.58f, 1.58f);
         private static readonly Color StarlightGhostTint = new Color(0.66f, 0.24f, 0.98f, 0.85f);
 
         // === Normal Thrust (52 ticks): crisp pull-back -> gleaming starlight lance thrust -> sweep recover ===

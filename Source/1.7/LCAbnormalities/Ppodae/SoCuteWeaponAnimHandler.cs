@@ -21,7 +21,7 @@ namespace LCAbnormalities.Ppodae
         public const string ClipSkillWarmup = "SoCute_SkillWarmup";
         public const string ClipSkillMaul = "SoCute_SkillMaul";
 
-        private static readonly Vector2 PawDrawSize = new Vector2(1.55f, 1.55f);
+        private static readonly Vector2 PawDrawSize = new Vector2(0.64f, 0.64f);
         private static readonly Color CrimsonGhostTint = new Color(0.95f, 0.16f, 0.22f, 0.85f);
 
         // === Normal Claw (46 ticks): quick raise -> ferocious downward beast swipe -> recover ===

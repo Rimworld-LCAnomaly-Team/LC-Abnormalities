@@ -13,7 +13,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/EgoWeapon_JudgementBird</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2.2, 2.2)</drawSize>
+      <drawSize>(1.70, 1.70)</drawSize>
     </graphicData>
     <statBases>
       <Mass>3.4</Mass>

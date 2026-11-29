@@ -22,7 +22,7 @@ namespace LCAbnormalities.FairyFestival
         public const string ClipSkillWarmup = "Wingbeat_SkillWarmup";
         public const string ClipSkillFeast = "Wingbeat_SkillFeast";
 
-        private static readonly Vector2 WingDrawSize = new Vector2(1.70f, 1.70f);
+        private static readonly Vector2 WingDrawSize = new Vector2(1.20f, 1.20f);
         private static readonly Color RoseGhostTint = new Color(0.95f, 0.34f, 0.56f, 0.85f);
 
         // === Normal Slash (48 ticks): nimble twin-wing sweep -> crisp follow-through -> recover ===

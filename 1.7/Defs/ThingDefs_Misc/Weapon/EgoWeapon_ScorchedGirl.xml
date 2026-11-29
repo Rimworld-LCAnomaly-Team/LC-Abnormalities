@@ -8,7 +8,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/EgoWeapon_ScorchedGirl</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2.0, 2.0)</drawSize>
+      <drawSize>(1.40, 1.40)</drawSize>
     </graphicData>
     <soundInteract>Interact_Rifle</soundInteract>
     <statBases>

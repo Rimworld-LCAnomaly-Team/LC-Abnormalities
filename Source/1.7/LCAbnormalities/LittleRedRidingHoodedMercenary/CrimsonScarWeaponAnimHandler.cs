@@ -26,8 +26,8 @@ namespace LCAbnormalities.LittleRedRidingHoodedMercenary
         private static readonly Material GunMat;
         private static readonly Material SickleMat;
 
-        private static readonly Vector2 GunDrawSize = new Vector2(0.86f, 0.86f);
-        private static readonly Vector2 SickleDrawSize = new Vector2(0.92f, 0.92f);
+        private static readonly Vector2 GunDrawSize = new Vector2(0.80f, 0.80f);
+        private static readonly Vector2 SickleDrawSize = new Vector2(0.86f, 0.86f);
 
         private static readonly Color CrimsonGhostTint = new Color(1.0f, 0.24f, 0.26f, 0.85f);
 

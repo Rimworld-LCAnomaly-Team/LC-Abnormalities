@@ -11,7 +11,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/EgoWeapon_PunishingBird</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(1.6, 1.6)</drawSize>
+      <drawSize>(0.70, 0.70)</drawSize>
     </graphicData>
     <soundInteract>Interact_Autopistol</soundInteract>
     <statBases>

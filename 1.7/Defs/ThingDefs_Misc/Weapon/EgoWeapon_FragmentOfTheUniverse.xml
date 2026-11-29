@@ -10,7 +10,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/EgoWeapon_FragmentOfTheUniverse</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2.2, 2.2)</drawSize>
+      <drawSize>(1.60, 1.60)</drawSize>
     </graphicData>
     <statBases>
       <Mass>2.0</Mass>

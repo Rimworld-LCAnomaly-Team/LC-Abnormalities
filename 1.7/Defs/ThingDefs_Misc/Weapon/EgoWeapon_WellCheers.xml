@@ -11,7 +11,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/EgoWeapon_WellCheers</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(0.78, 0.78)</drawSize>
+      <drawSize>(0.68, 0.68)</drawSize>
     </graphicData>
     <uiIconScale>1.30</uiIconScale>
     <soundInteract>Interact_Autopistol</soundInteract>

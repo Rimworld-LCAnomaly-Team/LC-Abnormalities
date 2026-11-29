@@ -22,7 +22,7 @@ namespace LCAbnormalities.SnowQueen
         public const string ClipSkillWarmup = "FrostSplinter_SkillWarmup";
         public const string ClipSkillPierce = "FrostSplinter_SkillPierce";
 
-        private static readonly Vector2 LanceDrawSize = new Vector2(2.10f, 2.10f);
+        private static readonly Vector2 LanceDrawSize = new Vector2(1.60f, 1.60f);
         private static readonly Color IceAfterimageTint = new Color(0.62f, 0.94f, 1.0f, 0.85f);
 
         // === Normal Thrust (54 ticks): pull back glacial lance -> razor forward lunge -> recover ===

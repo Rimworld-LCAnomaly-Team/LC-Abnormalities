@@ -20,7 +20,7 @@ namespace NothingThere.Effect
         public const string ClipGoodbyeWindup = "Mimicry_GoodbyeWindup";
         public const string ClipGoodbyeSlam = "Mimicry_GoodbyeSlam";
 
-        private static readonly Vector2 BladeDrawSize = new Vector2(2.15f, 2.15f);
+        private static readonly Vector2 BladeDrawSize = new Vector2(1.65f, 1.65f);
         private static readonly Color CrimsonGhostTint = new Color(0.98f, 0.14f, 0.18f, 0.85f);
 
         // === Normal Cleave (54 ticks, Attack_02): fast diagonal overhead-to-ground chop ===

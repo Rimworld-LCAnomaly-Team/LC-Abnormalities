@@ -13,7 +13,7 @@
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponMelee/EgoWeapon_Schadenfreude</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2.1, 2.1)</drawSize>
+      <drawSize>(1.62, 1.62)</drawSize>
     </graphicData>
     <statBases>
       <Mass>3.0</Mass>
