@@ -24,6 +24,13 @@ namespace LCAbnormalities.Shared
 
         public virtual bool ShouldFlipWest => true;
 
+        // 室内漫步只驱动表现，不进入出逃状态。沿纵轴走或停下时保留上一次水平朝向。
+        internal bool IsWanderingInRoom => CurJobDef == RimWorld.JobDefOf.GotoWander
+            && pather?.Moving == true && IsContainedInRoom
+            && LCComp?.HoldingPlaformTargetComp?.BoundTerminal?.IsStudySessionActive == false;
+
+        internal bool RoomFacingWest { get; private set; }
+
         protected override void Tick()
         {
             CompAbnormalityHoldingPlatformTarget holdTarget = GetComp<CompAbnormalityHoldingPlatformTarget>();
@@ -31,6 +38,14 @@ namespace LCAbnormalities.Shared
             {
                 TickHolded();
                 base.Tick();
+                if (!Spawned || holdTarget.BoundTerminal?.IsStudySessionActive != false)
+                {
+                    RoomFacingWest = false;
+                }
+                else if (IsWanderingInRoom && pather.nextCell.IsValid && pather.nextCell.x != Position.x)
+                {
+                    RoomFacingWest = pather.nextCell.x < Position.x;
+                }
                 return;
             }
 

@@ -64,6 +64,10 @@ namespace LCAbnormalities.ScorchedGirl
                     ? ScorchedGirlDefOf.ScorchedGirl_Walk
                     : ScorchedGirlDefOf.ScorchedGirl_Work;
             }
+            else if (IsWanderingInRoom)
+            {
+                desired = ScorchedGirlDefOf.ScorchedGirl_Walk;
+            }
             else if (comp != null && (comp.IsBeingStudiedNow || comp.QliphothCountCurrent <= 1))
             {
                 desired = ScorchedGirlDefOf.ScorchedGirl_Work;

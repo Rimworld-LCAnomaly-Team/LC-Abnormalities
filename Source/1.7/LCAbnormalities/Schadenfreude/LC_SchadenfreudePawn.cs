@@ -15,7 +15,7 @@ using Verse.AI;
 namespace LCAbnormalities.Schadenfreude
 {
     /// <summary>幸灾乐祸实体 Pawn：驱动全套解包 Spine 多部件骨骼动画、形态切换及动态四色抗性切换。</summary>
-    public class LC_SchadenfreudePawn : LC_StandardEntityPawn, ILCFourColorDynamicResistance
+    public class LC_SchadenfreudePawn : LC_StandardEntityPawn, ILCFourColorDynamicResistance, ILCMeleeAnimation
     {
         public CompSchadenfreude SchadenComp => EntityComp as CompSchadenfreude;
 
@@ -69,6 +69,13 @@ namespace LCAbnormalities.Schadenfreude
             }
         }
 
+        public bool TryPlayMeleeAnimation(Thing target)
+        {
+            if (IsHeldOnPlatform || LCComp?.Escaped != true || !SchadenComp.IsWatchedActive) return false;
+            if (SchadenComp.IsTransforming || SchadenComp.IsSawAttacking || SchadenComp.IsSawRetracting || SchadenComp.IsDrillAttacking) return true;
+            return TryPlayMeleePose(SchadenfreudeDefOf.Schadenfreude_DrillAttack);
+        }
+
         public void UpdateAnimation(bool force = false)
         {
             if (Drawer?.renderer == null)
@@ -108,6 +115,10 @@ namespace LCAbnormalities.Schadenfreude
             else if (comp.IsDrillAttacking)
             {
                 desired = SchadenfreudeDefOf.Schadenfreude_DrillAttack;
+            }
+            else if (IsPlayingMeleePose)
+            {
+                return;
             }
             else if (pather != null && pather.Moving)
             {

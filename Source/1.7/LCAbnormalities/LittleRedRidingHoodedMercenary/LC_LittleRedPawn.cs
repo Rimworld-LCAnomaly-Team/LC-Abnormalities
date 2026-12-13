@@ -13,7 +13,7 @@ using Verse.AI;
 
 namespace LCAbnormalities.LittleRedRidingHoodedMercenary
 {
-    public class LC_LittleRedPawn : LC_StandardEntityPawn
+    public class LC_LittleRedPawn : LC_StandardEntityPawn, ILCMeleeAnimation
     {
         private bool facingLeft;
 
@@ -67,6 +67,14 @@ namespace LCAbnormalities.LittleRedRidingHoodedMercenary
             }
         }
 
+        public bool TryPlayMeleeAnimation(Thing target)
+        {
+            if (IsHeldOnPlatform || LCComp?.Escaped != true) return false;
+            if (RedComp.CurrentAction != LittleRedActionState.None) return true;
+            UpdateFacingFromMotionOrTarget(target as Pawn);
+            return TryPlayMeleePose(LittleRedDefOf.LittleRed_AttackAxe);
+        }
+
         public void UpdateAnimation(bool force = false)
         {
             if (Drawer?.renderer == null)
@@ -107,6 +115,10 @@ namespace LCAbnormalities.LittleRedRidingHoodedMercenary
                         desired = LittleRedDefOf.LittleRed_CombatIdle;
                         break;
                 }
+            }
+            else if (IsPlayingMeleePose)
+            {
+                return;
             }
             else
             {

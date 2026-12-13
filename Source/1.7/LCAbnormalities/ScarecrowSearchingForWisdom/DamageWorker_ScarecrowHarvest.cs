@@ -19,7 +19,7 @@ namespace LCAbnormalities.ScarecrowSearchingForWisdom
             if (comp != null)
             {
                 dinfo.SetAmount(Rand.Range(comp.PropsScarecrow.attackMinDmg, comp.PropsScarecrow.attackMaxDmg));
-                comp.TriggerAttack(victim as Pawn);
+                comp.PlayHitEffects();
             }
 
             DamageResult res = base.Apply(dinfo, victim);

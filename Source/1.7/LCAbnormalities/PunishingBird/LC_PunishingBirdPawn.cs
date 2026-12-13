@@ -12,7 +12,7 @@ using Verse.AI;
 
 namespace LCAbnormalities.PunishingBird
 {
-    public class LC_PunishingBirdPawn : LC_StandardEntityPawn, ILCFourColorDynamicResistance
+    public class LC_PunishingBirdPawn : LC_StandardEntityPawn, ILCFourColorDynamicResistance, ILCMeleeAnimation
     {
         private bool facingWest = false;
 
@@ -64,6 +64,16 @@ namespace LCAbnormalities.PunishingBird
             }
         }
 
+        public bool TryPlayMeleeAnimation(Thing target)
+        {
+            if (IsHeldOnPlatform || LCComp?.Escaped != true) return false;
+            if (BirdComp.IsPecking || BirdComp.IsPerformingMawAttack) return true;
+            FaceCellHorizontal(target.Position);
+            return TryPlayMeleePose(BirdComp.IsEnraged
+                ? PunishingBirdDefOf.PunishingBird_EnragedAttack
+                : PunishingBirdDefOf.PunishingBird_Peck);
+        }
+
         public void UpdateAnimation(bool force = false)
         {
             if (Drawer?.renderer == null)
@@ -88,6 +98,10 @@ namespace LCAbnormalities.PunishingBird
                 {
                     desired = PunishingBirdDefOf.PunishingBird_Idle;
                 }
+            }
+            else if (IsPlayingMeleePose && !comp.IsPecking && !comp.IsPerformingMawAttack)
+            {
+                return;
             }
             else if (comp != null && comp.IsEnraged)
             {

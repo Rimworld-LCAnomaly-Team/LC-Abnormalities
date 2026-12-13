@@ -56,8 +56,13 @@ namespace NothingThere.Render
                 return null;
             }
 
-            // 始终使用未预翻转的南向平面网格，左向改由独立左向贴图与枢轴/角度镜像实现
-            return meshSet.MeshAt(Rot4.South);
+            // 拟态材质本身有四向。只有失去拟态对象后使用的单张犬形贴图需要翻转网格。
+            Mesh mesh = meshSet.MeshAt(Rot4.South);
+            if (PartProps?.role == NothingThereRenderRole.DisguiseBody && !parms.Portrait
+                && parms.facing == Rot4.West && parms.pawn is LC_NothingTherePawn pawn
+                && pawn.SelfEntityComp is { CurrentForm: NothingThereForm.Form1_Disguised, CachedDisguiseMaterial: null })
+                return MeshPool.GridPlaneFlip(mesh);
+            return mesh;
         }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)
@@ -118,11 +123,6 @@ namespace NothingThere.Render
             }
 
             string tex = partProps.texPath;
-            if (tex.NullOrEmpty() && partProps.role == NothingThereRenderRole.DisguiseBody)
-            {
-                tex = "Things/Pawn/NothingThere/NothingThere_Form1";
-            }
-
             if (tex.NullOrEmpty())
             {
                 return null;

@@ -2,6 +2,7 @@ using LCAbnormalities.Shared;
 using LCAnomalyCore.Buildings;
 using LCAnomalyCore.Comp.Pawns;
 using LCAnomalyCore.DamageWorker;
+using LCAnomalyCore.Interface;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -15,7 +16,7 @@ namespace LCAbnormalities.WarmHeartedWoodsman
     /// 2. 计数器归 0 时并不直接出逃，而是进入等待心脏陷阱（heartTrapArmed = true），下一次进入收容室工作的员工会被铁闸处决并将心脏塞入熔炉后破封逃脱；
     /// 3. 出逃后使用重斧造成高额红伤，并在受伤时寻找周围人类尸体“进食心脏”，每次回复约 95 点生命值。
     /// </summary>
-    public class CompWarmHeartedWoodsman : CompLCAbnormality
+    public class CompWarmHeartedWoodsman : CompLCAbnormality, ILCMeleeAnimation
     {
         private bool heartTrapArmed;
         private bool hasFreshHeart;
@@ -171,16 +172,25 @@ namespace LCAbnormalities.WarmHeartedWoodsman
             (parent as LC_WarmHeartedWoodsmanPawn)?.UpdateAnimation(force: true);
         }
 
-        public void TriggerAxeChop(Pawn victim)
+        internal AnimationDef MeleeClip => UseFrenzyChopAnim ? WarmHeartedWoodsmanDefOf.Woodsman_Attack_Frenzy : WarmHeartedWoodsmanDefOf.Woodsman_Attack_Chop;
+
+        public bool TryPlayMeleeAnimation(Thing target)
         {
-            chopTicksLeft = PropsWoodsman.chopAnimTicks;
+            if (!Escaped || parent is not LC_WarmHeartedWoodsmanPawn pawn || pawn.IsHeldOnPlatform) return false;
+            if (IsEatingHeart) return true;
             alternateFrenzyAnim = !alternateFrenzyAnim;
+            chopTicksLeft = PropsWoodsman.chopAnimTicks;
+            pawn.UpdateAnimation(force: true);
+            return MeleeClip != null && pawn.Drawer?.renderer?.CurAnimation == MeleeClip;
+        }
+
+        internal void PlayHitEffects()
+        {
             LCAbnormalitiesHelper.PlaySoundAt(WarmHeartedWoodsmanDefOf.LC_Woodsman_Atk, parent);
             if (parent is Pawn self && self.Spawned && self.Map != null)
             {
                 WarmHeartedWoodsmanVfxUtility.SpawnFurnaceAura(self.Map, self.DrawPos, 2.2f, 22);
             }
-            (parent as LC_WarmHeartedWoodsmanPawn)?.UpdateAnimation(force: true);
         }
 
         public bool ShouldSeekCorpseToEat(out Corpse bestCorpse)
@@ -236,7 +246,7 @@ namespace LCAbnormalities.WarmHeartedWoodsman
         {
             base.TickBreached();
             if (awakenTicksLeft > 0) awakenTicksLeft--;
-            if (chopTicksLeft > 0) chopTicksLeft--;
+            if (chopTicksLeft > 0) TickMeleeAnimation(ref chopTicksLeft, PropsWoodsman.chopAnimTicks, MeleeClip);
             if (eatHeartTicksLeft > 0) eatHeartTicksLeft--;
         }
 

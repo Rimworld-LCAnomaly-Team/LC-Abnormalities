@@ -8,6 +8,7 @@ using LCAnomalyCore.Defs;
 using LCAnomalyCore.Util;
 using NothingThere.Things;
 using NothingThere.Util;
+using LCAnomalyCore.Interface;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -19,7 +20,7 @@ namespace NothingThere.Comp
     /// <summary>
     /// O-06-20 一无所有核心逻辑组件：包含研究概率/秒杀窃皮机制、逆卡巴拉熔毁与三阶段出逃形态切换战斗。
     /// </summary>
-    public class CompNothingThere : CompAbnormality
+    public class CompNothingThere : CompAbnormality, ILCMeleeAnimation
     {
         private static readonly string[] Form1VoiceKeys =
         {
@@ -51,8 +52,9 @@ namespace NothingThere.Comp
         private int specialCheckCooldown = 150;
         private int lastDamagedTick = -99999;
 
-        private Material disguiseMaterial = null;
-        private RenderTexture disguiseRenderTexture = null;
+        private readonly Material[] disguiseMaterials = new Material[4];
+        private readonly Material[] invisibleDisguiseMaterials = new Material[4];
+        private readonly RenderTexture[] disguiseTextures = new RenderTexture[4];
         private Pawn disguiseMaterialPawn = null;
 
         public new CompProperties_NothingThere Props => (CompProperties_NothingThere)props;
@@ -64,7 +66,25 @@ namespace NothingThere.Comp
         public bool HasDisguise => disguiseInfo != null && disguiseInfo.hasDisguise;
 
         /// <summary>只读获取已烘焙完成的伪装立绘材质（线程安全，供 ParallelPreDraw 阶段直接读取）。</summary>
-        public Material CachedDisguiseMaterial => disguiseMaterial;
+        public Material CachedDisguiseMaterial => CachedDisguiseMaterialFor(Rot4.South);
+
+        internal Material CachedDisguiseMaterialFor(Rot4 facing, bool invisible = false)
+        {
+            if (!HasDisguise || disguiseMaterialPawn == null || disguiseMaterialPawn != disguiseInfo.victimPawn)
+                return null;
+            var materials = invisible ? invisibleDisguiseMaterials : disguiseMaterials;
+            return materials[facing.IsValid ? facing.AsInt : Rot4.South.AsInt];
+        }
+
+        private bool DisguiseReady()
+        {
+            if (disguiseMaterialPawn == null || disguiseMaterialPawn != disguiseInfo?.victimPawn) return false;
+            for (int i = 0; i < disguiseTextures.Length; i++)
+                if (disguiseMaterials[i] == null || invisibleDisguiseMaterials[i] == null
+                    || disguiseTextures[i] == null || !disguiseTextures[i].IsCreated())
+                    return false;
+            return true;
+        }
 
         public DisguiseInfo DisguiseInfo => disguiseInfo;
 
@@ -378,7 +398,7 @@ namespace NothingThere.Comp
                 studyingGraceTicks--;
             }
 
-            if (HasDisguise && (disguiseMaterial == null || disguiseRenderTexture == null || !disguiseRenderTexture.IsCreated()) && UnityData.IsInMainThread)
+            if (HasDisguise && UnityData.IsInMainThread && !DisguiseReady())
             {
                 EnsureDisguiseMaterialInitialized();
             }
@@ -565,9 +585,38 @@ namespace NothingThere.Comp
             }
         }
 
+        public bool TryPlayMeleeAnimation(Thing target)
+        {
+            if (!Escaped || SelfPawn == null || SelfPawn.IsHeldInContainment) return false;
+            if (IsPerformingGoodbye || IsThrowingBoneSpike) return true;
+
+            bool dog = currentForm == NothingThereForm.Form1_Disguised && !HasDisguise;
+            if (!dog && currentForm != NothingThereForm.Form3_TrueForm) return false;
+            // 同一轮的范围技可能已经起手，保留正在播放的挥击，避免重复切换犬形左右爪。
+            if (attackAnimTicks > 0) return true;
+            SelfPawn.FaceCellHorizontal(target.Position);
+            if (dog)
+            {
+                PlayDogSwipe();
+            }
+            else
+            {
+                attackAnimTicks = 48;
+                SelfPawn.PlayMeleeAnimation();
+            }
+            return true;
+        }
+
+        private void PlayDogSwipe()
+        {
+            attackAnimTicks = 37;
+            useDogAttackVariant2 = !useDogAttackVariant2;
+            SelfPawn.PlayDogAttackAnimation(useDogAttackVariant2);
+        }
+
         private void TickForm1()
         {
-            if (HasDisguise && (disguiseMaterial == null || disguiseRenderTexture == null || !disguiseRenderTexture.IsCreated()) && UnityData.IsInMainThread)
+            if (HasDisguise && UnityData.IsInMainThread && !DisguiseReady())
             {
                 EnsureDisguiseMaterialInitialized();
             }
@@ -593,11 +642,9 @@ namespace NothingThere.Comp
                 {
                     cleaveCooldown = 95;
                     SelfPawn?.FaceCellHorizontal(target.Position);
-                    if (!HasDisguise)
+                    if (!HasDisguise && attackAnimTicks <= 0)
                     {
-                        attackAnimTicks = 37;
-                        useDogAttackVariant2 = !useDogAttackVariant2;
-                        SelfPawn?.PlayDogAttackAnimation(useDogAttackVariant2);
+                        PlayDogSwipe();
                     }
 
                     DamageDef slashDef = Def.DamageDefOf.LC_NothingThere_RedSlash ?? LCAnomalyCore.Defs.DamageDefOf.LC_RedDamage;
@@ -796,9 +843,12 @@ namespace NothingThere.Comp
         private void ExecuteHeavyCleave(Pawn target)
         {
             cleaveCooldown = Props.cleaveCooldownTicks;
-            attackAnimTicks = 48;
             SelfPawn?.FaceCellHorizontal(target.Position);
-            SelfPawn?.PlayMeleeAnimation();
+            if (attackAnimTicks <= 0)
+            {
+                attackAnimTicks = 48;
+                SelfPawn?.PlayMeleeAnimation();
+            }
             DamageDef slashDef = Def.DamageDefOf.LC_NothingThere_RedSlash ?? LCAnomalyCore.Defs.DamageDefOf.LC_RedDamage;
             ApplyAreaDamage(Props.cleaveRadius, slashDef, Props.cleaveDamageRange, 0.55f);
             specialAttackChance = Mathf.Min(1f, specialAttackChance + Props.specialChanceStep);
@@ -1021,63 +1071,42 @@ namespace NothingThere.Comp
         /// <summary>兼容旧调用入口：在主线程安全地确保独立伪装立绘材质已烘焙。</summary>
         public Material GetOrCreateDisguiseMaterial() => EnsureDisguiseMaterialInitialized();
 
-        /// <summary>为一阶段伪装形态在主线程一次性烘焙独立的 256×256 静态立绘纹理与材质，彻底避免与受害者尸体并行绘制产生线程冲突。</summary>
+        /// <summary>捕获拟态时一次性烘焙四个方向，绘制线程只读材质，不再访问受害者的渲染树。</summary>
         public Material EnsureDisguiseMaterialInitialized()
         {
-            if (!HasDisguise || disguiseInfo?.victimPawn == null)
-            {
-                return null;
-            }
-
-            Pawn target = disguiseInfo.victimPawn;
-            if (!UnityData.IsInMainThread)
-            {
-                return disguiseMaterial;
-            }
-
-            if (disguiseMaterial != null
-                && disguiseMaterialPawn == target
-                && disguiseRenderTexture != null
-                && disguiseRenderTexture.IsCreated())
-            {
-                return disguiseMaterial;
-            }
-
-            if (Find.PawnCacheRenderer == null || Find.PawnCacheCamera == null)
-            {
-                return disguiseMaterial;
-            }
+            if (!HasDisguise || disguiseInfo.victimPawn == null) return null;
+            if (!UnityData.IsInMainThread || DisguiseReady()) return CachedDisguiseMaterial;
+            if (Find.PawnCacheRenderer == null || Find.PawnCacheCamera == null) return null;
 
             DestroyDisguiseMaterial();
+            Pawn target = disguiseInfo.victimPawn;
             try
             {
-                disguiseRenderTexture = new RenderTexture(256, 256, 24)
-                {
-                    name = "LC_NothingThereDisguise",
-                    useMipMap = false,
-                    filterMode = FilterMode.Bilinear
-                };
-                disguiseRenderTexture.Create();
-
                 bool renderHead = target.health?.hediffSet?.HasHead ?? true;
-                Find.PawnCacheRenderer.RenderPawn(
-                    target,
-                    disguiseRenderTexture,
-                    cameraOffset: Vector3.zero,
-                    cameraZoom: 1.0f,
-                    angle: 0f,
-                    rotation: Rot4.South,
-                    renderHead: renderHead,
-                    renderHeadgear: true,
-                    renderClothes: true,
-                    portrait: true);
+                // 原版隐身池永久持有传入的材质。仅共享静态模板，临时拟态纹理由本组件管理。
+                var invisibleTemplate = InvisibilityMatPool.GetInvisibleMat(BaseContent.WhiteMat);
+                foreach (Rot4 facing in Rot4.AllRotations)
+                {
+                    int i = facing.AsInt;
+                    var texture = disguiseTextures[i] = new RenderTexture(256, 256, 24)
+                    {
+                        name = $"LC_NothingThereDisguise_{i}",
+                        useMipMap = false,
+                        filterMode = FilterMode.Bilinear
+                    };
+                    texture.Create();
+                    Find.PawnCacheRenderer.RenderPawn(target, texture, Vector3.zero, 1f, 0f, facing,
+                        renderHead: renderHead, renderHeadgear: true, renderClothes: true, portrait: true);
 
-                disguiseMaterial = new Material(ShaderDatabase.Transparent);
-                disguiseMaterial.mainTexture = disguiseRenderTexture;
-                disguiseMaterial.color = new Color(0.98f, 0.92f, 0.92f, 1f);
+                    var material = disguiseMaterials[i] = new Material(ShaderDatabase.Transparent);
+                    material.mainTexture = texture;
+                    material.color = new Color(0.98f, 0.92f, 0.92f, 1f);
+                    var invisible = invisibleDisguiseMaterials[i] = new Material(invisibleTemplate);
+                    invisible.mainTexture = texture;
+                }
                 disguiseMaterialPawn = target;
-                InvisibilityMatPool.GetInvisibleMat(disguiseMaterial);
-                return disguiseMaterial;
+                if (SelfPawn?.Drawer?.renderer?.renderTree?.rootNode is { } root) root.requestRecache = true;
+                return CachedDisguiseMaterial;
             }
             catch (System.Exception ex)
             {
@@ -1089,18 +1118,26 @@ namespace NothingThere.Comp
 
         private void DestroyDisguiseMaterial()
         {
-            if (disguiseMaterial != null)
-            {
-                Object.Destroy(disguiseMaterial);
-                disguiseMaterial = null;
-            }
-            if (disguiseRenderTexture != null)
-            {
-                disguiseRenderTexture.Release();
-                Object.Destroy(disguiseRenderTexture);
-                disguiseRenderTexture = null;
-            }
             disguiseMaterialPawn = null;
+            for (int i = 0; i < disguiseMaterials.Length; i++)
+            {
+                if (invisibleDisguiseMaterials[i] != null)
+                {
+                    Object.Destroy(invisibleDisguiseMaterials[i]);
+                    invisibleDisguiseMaterials[i] = null;
+                }
+                if (disguiseMaterials[i] != null)
+                {
+                    Object.Destroy(disguiseMaterials[i]);
+                    disguiseMaterials[i] = null;
+                }
+                if (disguiseTextures[i] != null)
+                {
+                    disguiseTextures[i].Release();
+                    Object.Destroy(disguiseTextures[i]);
+                    disguiseTextures[i] = null;
+                }
+            }
         }
 
         private void HealAllInjuries()

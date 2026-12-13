@@ -56,7 +56,7 @@
         <ifProvideWarningPoints>true</ifProvideWarningPoints>
         <customWarningPoints>-1</customWarningPoints>
         <allowRoamingOutsideContainment>true</allowRoamingOutsideContainment>
-        <canWanderInContainmentRoom>false</canWanderInContainmentRoom>
+        <canWanderInContainmentRoom>true</canWanderInContainmentRoom>
         <soundWorking>LC_JudgementBird_WorkLoop</soundWorking>
         <dyingFxDef>DyingJudgementBird</dyingFxDef>
         <workDamageDef>LC_PaleDamage</workDamageDef>

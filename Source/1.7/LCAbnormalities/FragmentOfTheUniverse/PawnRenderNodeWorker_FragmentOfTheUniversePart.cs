@@ -54,7 +54,7 @@ namespace LCAbnormalities.FragmentOfTheUniverse
             {
                 offset += p.containedOffset;
             }
-            else if (PawnRenderNode_FragmentOfTheUniversePart.ShouldFlipHorizontal(parms))
+            if (PawnRenderNode_FragmentOfTheUniversePart.ShouldFlipHorizontal(parms))
             {
                 offset.x = -offset.x;
                 pivot.x = -pivot.x;

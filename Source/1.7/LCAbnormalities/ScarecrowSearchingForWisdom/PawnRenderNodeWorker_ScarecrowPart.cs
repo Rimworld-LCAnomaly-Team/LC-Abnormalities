@@ -71,7 +71,7 @@ namespace LCAbnormalities.ScarecrowSearchingForWisdom
             {
                 offset += p.containedOffset;
             }
-            else if (PawnRenderNode_ScarecrowPart.ShouldFlipHorizontal(parms))
+            if (PawnRenderNode_ScarecrowPart.ShouldFlipHorizontal(parms))
             {
                 offset.x = -offset.x;
                 pivot.x = -pivot.x;

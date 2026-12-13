@@ -21,7 +21,7 @@ namespace LCAbnormalities.JudgementBird
 
         public bool IsHeldOnPlatform => IsHeldInContainment;
 
-        public bool IsFacingLeft => facingWest && JudgeComp?.Escaped == true;
+        public bool IsFacingLeft => IsHeldOnPlatform ? RoomFacingWest : facingWest && JudgeComp?.Escaped == true;
 
         public bool IsBigScaleVisible => JudgeComp?.IsBigScaleVisible == true;
 
@@ -130,9 +130,11 @@ namespace LCAbnormalities.JudgementBird
 
             if (IsHeldOnPlatform || (comp != null && !comp.Escaped))
             {
-                desired = (comp != null && comp.IsBeingStudiedNow)
-                    ? JudgementBirdDefOf.JudgementBird_Seeing
-                    : JudgementBirdDefOf.JudgementBird_Standing;
+                desired = IsWanderingInRoom
+                    ? JudgementBirdDefOf.JudgementBird_Walk
+                    : comp?.IsBeingStudiedNow == true
+                        ? JudgementBirdDefOf.JudgementBird_Seeing
+                        : JudgementBirdDefOf.JudgementBird_Standing;
             }
             else if (comp != null && comp.IsJudging)
             {

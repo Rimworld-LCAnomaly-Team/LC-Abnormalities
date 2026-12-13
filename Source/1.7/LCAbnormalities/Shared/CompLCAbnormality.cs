@@ -14,6 +14,18 @@ namespace LCAbnormalities.Shared
     {
         public new CompProperties_LCAbnormality Props => (CompProperties_LCAbnormality)props;
 
+        // 保持原有攻击占用时间，把整段关键帧映射到该窗口。切到技能或处决时不改动新动画的时钟。
+        protected void TickMeleeAnimation(ref int ticksLeft, int window, AnimationDef clip)
+        {
+            ticksLeft--;
+            if (ticksLeft <= 0 || window <= 1 || clip == null) return;
+            PawnRenderTree tree = (parent as Pawn)?.Drawer?.renderer?.renderTree;
+            if (tree?.currentAnimation != clip || clip.durationTicks <= 1 || clip.durationTicks == window) return;
+            int elapsed = Mathf.Clamp(window - ticksLeft, 0, window - 1);
+            int frame = Mathf.RoundToInt((clip.durationTicks - 1f) * elapsed / (window - 1));
+            tree.animationStartTick = GenTicks.TicksGame - frame;
+        }
+
         public override void Notify_Holded()
         {
             base.Notify_Holded();

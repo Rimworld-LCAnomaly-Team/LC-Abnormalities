@@ -31,7 +31,7 @@ namespace LCAbnormalities.AllAroundHelper
             CompAllAroundHelper comp = PawnRenderNode_AllAroundHelperPart.GetHelperComp(parms.pawn);
             bool breached = !parms.Portrait && comp != null && comp.Escaped;
             bool isAgitatedLv2 = !parms.Portrait && !breached && comp != null && comp.QliphothCountCurrent <= 1;
-            bool isSpinning = breached && comp.IsDashing;
+            bool isSpinning = breached && comp.IsSpinning;
             bool isHighCharge = breached && comp.IsCharging && comp.ChargeProgress >= 0.68f;
 
             switch (partProps.role)
@@ -115,7 +115,7 @@ namespace LCAbnormalities.AllAroundHelper
             if (partProps != null && partProps.role == AllAroundHelperRenderRole.SawRotor && !parms.Portrait)
             {
                 CompAllAroundHelper comp = PawnRenderNode_AllAroundHelperPart.GetHelperComp(parms.pawn);
-                float degPerTick = (comp != null && comp.IsDashing) ? 34f : 18f;
+                float degPerTick = (comp != null && comp.IsSpinning) ? 34f : 18f;
                 float spinAngle = ((Find.TickManager?.TicksGame ?? 0) * degPerTick) % 360f;
                 return Quaternion.AngleAxis(spinAngle, Vector3.up);
             }
@@ -161,7 +161,7 @@ namespace LCAbnormalities.AllAroundHelper
             else if (partProps.role == AllAroundHelperRenderRole.SawRotor && !parms.Portrait)
             {
                 CompAllAroundHelper comp = PawnRenderNode_AllAroundHelperPart.GetHelperComp(parms.pawn);
-                float rotorScale = (comp != null && comp.IsDashing)
+                float rotorScale = (comp != null && comp.IsSpinning)
                     ? 1.16f
                     : Mathf.Lerp(0.65f, 1.05f, comp != null ? Mathf.InverseLerp(0.68f, 1.0f, comp.ChargeProgress) : 0.5f);
                 scale.x *= rotorScale;

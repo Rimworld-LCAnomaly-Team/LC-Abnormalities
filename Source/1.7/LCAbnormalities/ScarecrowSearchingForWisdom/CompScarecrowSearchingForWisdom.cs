@@ -3,6 +3,7 @@ using LCAbnormalities.Shared;
 using LCAnomalyCore.Buildings;
 using LCAnomalyCore.Comp.Pawns;
 using LCAnomalyCore.DamageWorker;
+using LCAnomalyCore.Interface;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -16,7 +17,7 @@ namespace LCAbnormalities.ScarecrowSearchingForWisdom
     /// 2. 出逃后摘下草帽追杀最后作业者及高慎重目标，造成 14~20 点黑伤；
     /// 3. 击杀人类后伸出血染稻草长舌吸食脑浆（Scarecrow_Drink，210 ticks）：期间完全免疫所有伤害（absorbed=true），并分 7 次各回复 22 点生命值。
     /// </summary>
-    public class CompScarecrowSearchingForWisdom : CompLCAbnormality
+    public class CompScarecrowSearchingForWisdom : CompLCAbnormality, ILCMeleeAnimation
     {
         private Pawn lastStudier;
         private int attackTicksLeft;
@@ -101,12 +102,21 @@ namespace LCAbnormalities.ScarecrowSearchingForWisdom
             (parent as LC_ScarecrowPawn)?.UpdateAnimation(force: true);
         }
 
-        public void TriggerAttack(Pawn victim)
+        internal AnimationDef MeleeClip => UseAttack2Anim ? ScarecrowDefOf.Scarecrow_Attack2 : ScarecrowDefOf.Scarecrow_Attack1;
+
+        public bool TryPlayMeleeAnimation(Thing target)
         {
-            attackTicksLeft = PropsScarecrow.attackAnimTicks;
+            if (!Escaped || parent is not LC_ScarecrowPawn pawn || pawn.IsHeldOnPlatform) return false;
+            if (IsDrainingBrain) return true;
             alternateAttack2 = !alternateAttack2;
+            attackTicksLeft = PropsScarecrow.attackAnimTicks;
+            pawn.UpdateAnimation(force: true);
+            return MeleeClip != null && pawn.Drawer?.renderer?.CurAnimation == MeleeClip;
+        }
+
+        internal void PlayHitEffects()
+        {
             LCAbnormalitiesHelper.PlaySoundAt(ScarecrowDefOf.LC_Scarecrow_Atk, parent);
-            (parent as LC_ScarecrowPawn)?.UpdateAnimation(force: true);
         }
 
         public void StartBrainDrain(Pawn slainVictim)
@@ -176,7 +186,7 @@ namespace LCAbnormalities.ScarecrowSearchingForWisdom
         public override void TickBreached()
         {
             base.TickBreached();
-            if (attackTicksLeft > 0) attackTicksLeft--;
+            if (attackTicksLeft > 0) TickMeleeAnimation(ref attackTicksLeft, PropsScarecrow.attackAnimTicks, MeleeClip);
             if (drainTicksLeft > 0)
             {
                 drainTicksLeft--;

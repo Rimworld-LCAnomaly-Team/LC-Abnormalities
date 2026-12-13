@@ -140,7 +140,7 @@ namespace LCAbnormalities.AllAroundHelper
                     {
                         return partProps.alternateTexPaths[1];
                     }
-                    if (comp.IsSawingActive && partProps.alternateTexPaths.Count > 0)
+                    if ((comp.IsCharging || comp.IsSpinning) && partProps.alternateTexPaths.Count > 0)
                     {
                         return partProps.alternateTexPaths[0];
                     }

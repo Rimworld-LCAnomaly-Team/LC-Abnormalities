@@ -30,9 +30,7 @@ namespace LCAbnormalities.WarmHeartedWoodsman
             }
             else if (comp != null && comp.IsChopping)
             {
-                desired = comp.UseFrenzyChopAnim
-                    ? WarmHeartedWoodsmanDefOf.Woodsman_Attack_Frenzy
-                    : WarmHeartedWoodsmanDefOf.Woodsman_Attack_Chop;
+                desired = comp.MeleeClip;
             }
             else if (comp != null && comp.IsAwakening)
             {

@@ -23,7 +23,7 @@ namespace LCAbnormalities.ScarecrowSearchingForWisdom
             AnimationDef desired;
             if (IsHeldOnPlatform || (comp != null && !comp.Escaped))
             {
-                desired = ScarecrowDefOf.Scarecrow_Contained_Idle;
+                desired = IsWanderingInRoom ? ScarecrowDefOf.Scarecrow_Walk : ScarecrowDefOf.Scarecrow_Contained_Idle;
             }
             else if (comp != null && comp.IsDrainingBrain)
             {
@@ -31,7 +31,7 @@ namespace LCAbnormalities.ScarecrowSearchingForWisdom
             }
             else if (comp != null && comp.IsAttacking)
             {
-                desired = comp.UseAttack2Anim ? ScarecrowDefOf.Scarecrow_Attack2 : ScarecrowDefOf.Scarecrow_Attack1;
+                desired = comp.MeleeClip;
             }
             else if (pather != null && pather.Moving)
             {

@@ -31,7 +31,7 @@ namespace LCAbnormalities.Ppodae
             }
             else if (comp != null && comp.IsFrenzyAttacking)
             {
-                desired = PpodaeDefOf.Ppodae_Frenzy_Attack;
+                desired = comp.MeleeClip;
             }
             else if (pather != null && pather.Moving)
             {

@@ -26,10 +26,13 @@ namespace LCAbnormalities.ScarecrowSearchingForWisdom
             return (pawn as LC_ScarecrowPawn)?.ScarecrowComp ?? pawn?.TryGetComp<CompScarecrowSearchingForWisdom>();
         }
 
-        // Scarecrow Spine artwork faces West (-X), so mirror horizontally on East
+        // 稻草人挥击与吸取动画原帧朝右。西向时同步镜像网格、位移、枢轴和角度。
         public static bool ShouldFlipHorizontal(PawnDrawParms parms)
         {
-            return !parms.Portrait && !IsHeldOnPlatform(parms.pawn) && parms.facing == Rot4.East;
+            if (parms.Portrait) return false;
+            return parms.pawn is LC_ScarecrowPawn { IsHeldOnPlatform: true } held
+                ? held.RoomFacingWest
+                : parms.facing == Rot4.West;
         }
 
         public override bool FlipGraphic(PawnDrawParms parms) => ShouldFlipHorizontal(parms);

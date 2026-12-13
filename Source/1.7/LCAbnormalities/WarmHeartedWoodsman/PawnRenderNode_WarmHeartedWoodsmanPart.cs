@@ -26,10 +26,10 @@ namespace LCAbnormalities.WarmHeartedWoodsman
             return (pawn as LC_WarmHeartedWoodsmanPawn)?.WoodsmanComp ?? pawn?.TryGetComp<CompWarmHeartedWoodsman>();
         }
 
-        // Woodsman Spine artwork faces West (-X), so mirror horizontally on East
+        // 樵夫的斧刃和劈砍落点在原帧右侧，向西时镜像整套动作。
         public static bool ShouldFlipHorizontal(PawnDrawParms parms)
         {
-            return !parms.Portrait && !IsHeldOnPlatform(parms.pawn) && parms.facing == Rot4.East;
+            return !parms.Portrait && !IsHeldOnPlatform(parms.pawn) && parms.facing == Rot4.West;
         }
 
         public override bool FlipGraphic(PawnDrawParms parms) => ShouldFlipHorizontal(parms);

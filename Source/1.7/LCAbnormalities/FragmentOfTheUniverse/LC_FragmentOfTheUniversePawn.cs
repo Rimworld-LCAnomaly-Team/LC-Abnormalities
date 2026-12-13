@@ -28,7 +28,7 @@ namespace LCAbnormalities.FragmentOfTheUniverse
             AnimationDef desired;
             if (IsHeldOnPlatform || (comp != null && !comp.Escaped))
             {
-                desired = FragmentOfTheUniverseDefOf.Cosmos_Contained_Idle;
+                desired = IsWanderingInRoom ? FragmentOfTheUniverseDefOf.Cosmos_Walk : FragmentOfTheUniverseDefOf.Cosmos_Contained_Idle;
             }
             else if (comp != null && comp.IsTransforming)
             {
@@ -44,7 +44,7 @@ namespace LCAbnormalities.FragmentOfTheUniverse
             }
             else if (comp != null && comp.IsAttacking)
             {
-                desired = FragmentOfTheUniverseDefOf.Cosmos_Attack;
+                desired = comp.MeleeClip;
             }
             else if (pather != null && pather.Moving)
             {

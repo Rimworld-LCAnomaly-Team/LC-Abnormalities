@@ -22,7 +22,7 @@ namespace LCAbnormalities.Ppodae
             if (comp != null)
             {
                 dinfo.SetAmount(Rand.Range(comp.PropsPpodae.frenzyAttackMinDmg, comp.PropsPpodae.frenzyAttackMaxDmg));
-                comp.TriggerFrenzyAttack(victim as Pawn);
+                comp.PlayHitEffects(victim as Pawn);
             }
 
             DamageResult res = base.Apply(dinfo, victim);

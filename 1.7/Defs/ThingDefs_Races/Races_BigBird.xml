@@ -57,7 +57,7 @@
         <customWarningPoints>-1</customWarningPoints>
         <soundWorking>LC_BigBird_WorkLoop</soundWorking>
         <allowRoamingOutsideContainment>true</allowRoamingOutsideContainment>
-        <canWanderInContainmentRoom>false</canWanderInContainmentRoom>
+        <canWanderInContainmentRoom>true</canWanderInContainmentRoom>
         <dyingFxDef>DyingBigBird</dyingFxDef>
         <workDamageDef>LC_BlackDamage</workDamageDef>
         <workDamageRange>2~6</workDamageRange>

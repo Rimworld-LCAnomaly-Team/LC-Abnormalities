@@ -29,6 +29,11 @@ namespace LCAbnormalities.ScorchedGirl
                 return false;
             }
 
+            if (!parms.Portrait && parms.pawn is LC_ScorchedGirlPawn { IsContainedInRoom: true } held)
+            {
+                return held.RoomFacingWest;
+            }
+
             if (parms.facing == Rot4.West)
             {
                 return true;

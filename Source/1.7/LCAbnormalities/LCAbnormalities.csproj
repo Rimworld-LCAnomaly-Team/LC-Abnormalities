@@ -215,6 +215,7 @@
     <Compile Include="Shared\ILCDynamicSpritePawn.cs" />
     <Compile Include="Shared\PawnRenderNodeProperties_DynamicEntity.cs" />
     <Compile Include="Shared\PawnRenderNode_DynamicEntity.cs" />
+    <Compile Include="Shared\PawnRenderNode_FrontFacingPart.cs" />
     <Compile Include="Shared\PawnRenderNodeWorker_DynamicEntity.cs" />
     <Compile Include="Shared\EggReturnExtension.cs" />
     <Compile Include="Shared\DyingAbnormality.cs" />

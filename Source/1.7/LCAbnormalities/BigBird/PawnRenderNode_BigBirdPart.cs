@@ -38,9 +38,14 @@ namespace LCAbnormalities.BigBird
                 return false;
             }
 
-            if (parms.Portrait || IsHeldOnPlatform(parms.pawn))
+            if (parms.Portrait)
             {
                 return false;
+            }
+
+            if (parms.pawn is LC_BigBirdPawn { IsHeldOnPlatform: true } held)
+            {
+                return held.RoomFacingWest;
             }
 
             if (parms.facing == Rot4.West)

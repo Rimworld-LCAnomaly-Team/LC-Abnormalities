@@ -18,7 +18,7 @@ namespace LCAbnormalities.Ppodae
     /// 2. 工作结果为差时计数器 -1，结果为优不恢复计数器；
     /// 3. 计数器归 0 出逃后狂暴化为纹身恶犬（R 1.2 / W 0.8 / B 1.0 / P 2.0）猛烈扑击人类；一旦击杀任意人类目标即心满意足地自行化卵返回收容状态。
     /// </summary>
-    public class CompPpodae : CompLCAbnormality
+    public class CompPpodae : CompLCAbnormality, ILCMeleeAnimation
     {
         private bool checkedCurrentStudy;
         private bool skipInterruptedStudy;
@@ -161,16 +161,24 @@ namespace LCAbnormalities.Ppodae
             (parent as LC_PpodaePawn)?.UpdateAnimation(force: true);
         }
 
-        public void TriggerFrenzyAttack(Pawn victim)
+        internal AnimationDef MeleeClip => PpodaeDefOf.Ppodae_Frenzy_Attack;
+
+        public bool TryPlayMeleeAnimation(Thing target)
         {
+            if (!Escaped || parent is not LC_PpodaePawn pawn || pawn.IsHeldOnPlatform) return false;
             attackTicksLeft = PropsPpodae.attackAnimTicks;
+            pawn.UpdateAnimation(force: true);
+            return MeleeClip != null && pawn.Drawer?.renderer?.CurAnimation == MeleeClip;
+        }
+
+        internal void PlayHitEffects(Pawn victim)
+        {
             LCAbnormalitiesHelper.PlaySoundAt(PpodaeDefOf.LC_Ppodae_Atk, parent);
             if (parent is Pawn self && self.Spawned && self.Map != null && victim != null)
             {
                 Vector3 hitPos = victim.Spawned ? victim.DrawPos : victim.PositionHeld.ToVector3Shifted();
                 PpodaeVfxUtility.SpawnSlamBurst(self.Map, Vector3.Lerp(self.DrawPos, hitPos, 0.55f), 2.3f, 18);
             }
-            (parent as LC_PpodaePawn)?.UpdateAnimation(force: true);
         }
 
         public void Notify_SlainHumanlike(Pawn victim)
@@ -215,7 +223,7 @@ namespace LCAbnormalities.Ppodae
         public override void TickBreached()
         {
             base.TickBreached();
-            if (attackTicksLeft > 0) attackTicksLeft--;
+            if (attackTicksLeft > 0) TickMeleeAnimation(ref attackTicksLeft, PropsPpodae.attackAnimTicks, MeleeClip);
             if (returnToEggDelayTicks > 0)
             {
                 returnToEggDelayTicks--;

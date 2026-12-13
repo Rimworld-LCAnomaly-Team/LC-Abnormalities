@@ -75,15 +75,11 @@ namespace NothingThere.Render
                     && (comp.CurrentForm == NothingThereForm.Contained || comp.CurrentForm == NothingThereForm.Form1_Disguised)
                     && comp.HasDisguise)
                 {
-                    Material disguiseMat = comp.CachedDisguiseMaterial;
-                    if (disguiseMat != null)
-                    {
-                        if (!parms.Portrait && parms.flags.FlagSet(PawnRenderFlags.Invisible))
-                        {
-                            return InvisibilityMatPool.GetInvisibleMat(disguiseMat);
-                        }
-                        return disguiseMat;
-                    }
+                    Rot4 facing = !parms.Portrait && comp.CurrentForm == NothingThereForm.Form1_Disguised
+                        ? parms.facing : Rot4.South;
+                    bool invisible = !parms.Portrait && parms.flags.FlagSet(PawnRenderFlags.Invisible);
+                    Material disguiseMat = comp.CachedDisguiseMaterialFor(facing, invisible);
+                    if (disguiseMat != null) return disguiseMat;
                 }
             }
 

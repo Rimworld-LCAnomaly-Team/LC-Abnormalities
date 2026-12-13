@@ -26,10 +26,13 @@ namespace LCAbnormalities.FragmentOfTheUniverse
             return (pawn as LC_FragmentOfTheUniversePawn)?.CosmosComp ?? pawn?.TryGetComp<CompFragmentOfTheUniverse>();
         }
 
-        // Cosmos attacks toward West (-X), so mirror horizontally on East
+        // 宇宙碎片的突刺原帧朝右，向西时镜像整套动作。
         public static bool ShouldFlipHorizontal(PawnDrawParms parms)
         {
-            return !parms.Portrait && !IsHeldOnPlatform(parms.pawn) && parms.facing == Rot4.East;
+            if (parms.Portrait) return false;
+            return parms.pawn is LC_FragmentOfTheUniversePawn { IsHeldOnPlatform: true } held
+                ? held.RoomFacingWest
+                : parms.facing == Rot4.West;
         }
 
         public override bool FlipGraphic(PawnDrawParms parms) => ShouldFlipHorizontal(parms);

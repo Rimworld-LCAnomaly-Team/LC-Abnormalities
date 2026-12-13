@@ -164,7 +164,8 @@
               <debugLabel>DisguiseBody</debugLabel>
               <tagDef>NothingThere_DisguiseBody</tagDef>
               <role>DisguiseBody</role>
-              <texPath>Things/Pawn/NothingThere/NothingThere_Form1</texPath>
+              <!-- 取不到拟态对象时沿用犬形，正常绘制由动态材质接管。 -->
+              <texPath>Things/Pawn/NothingThere/NothingThere_Contained</texPath>
               <baseLayer>10</baseLayer>
               <flipOnWest>false</flipOnWest>
             </li>

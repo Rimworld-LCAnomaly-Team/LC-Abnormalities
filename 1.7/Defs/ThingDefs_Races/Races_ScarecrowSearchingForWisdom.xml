@@ -58,7 +58,7 @@
         <customWarningPoints>-1</customWarningPoints>
         <soundWorking>LC_Scarecrow_WorkLoop</soundWorking>
         <allowRoamingOutsideContainment>true</allowRoamingOutsideContainment>
-        <canWanderInContainmentRoom>false</canWanderInContainmentRoom>
+        <canWanderInContainmentRoom>true</canWanderInContainmentRoom>
         <dyingFxDef>DyingScarecrowSearchingForWisdom</dyingFxDef>
         <workDamageDef>LC_WhiteDamage</workDamageDef>
         <workDamageRange>2~6</workDamageRange>

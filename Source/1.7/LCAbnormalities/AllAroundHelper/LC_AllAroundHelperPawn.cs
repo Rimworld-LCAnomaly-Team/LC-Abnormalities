@@ -4,6 +4,7 @@ using LCAnomalyCore.Buildings;
 using LCAnomalyCore.Comp.Pawns;
 using LCAnomalyCore.DamageWorker;
 using LCAnomalyCore.Util;
+using LCAnomalyCore.Interface;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -11,9 +12,11 @@ using Verse.AI;
 
 namespace LCAbnormalities.AllAroundHelper
 {
-    public class LC_AllAroundHelperPawn : LC_StandardEntityPawn
+    public class LC_AllAroundHelperPawn : LC_StandardEntityPawn, ILCMeleeAnimation
     {
         public CompAllAroundHelper HelperComp => EntityComp as CompAllAroundHelper;
+
+        internal bool IsMeleeSpinning => IsPlayingMeleePose;
 
         public bool IsHeldOnPlatform => IsHeldInContainment;
 
@@ -46,6 +49,13 @@ namespace LCAbnormalities.AllAroundHelper
             {
                 Drawer.renderer.SetAnimation(AllAroundHelperDefOf.AllAroundHelper_Shutdown);
             }
+        }
+
+        public bool TryPlayMeleeAnimation(Thing target)
+        {
+            if (IsHeldOnPlatform || LCComp?.Escaped != true) return false;
+            if (HelperComp.IsSawingActive || HelperComp.IsShuttingDown) return true;
+            return TryPlayMeleePose(AllAroundHelperDefOf.AllAroundHelper_Spin);
         }
 
         public void UpdateAnimation(bool force = false)
@@ -84,6 +94,10 @@ namespace LCAbnormalities.AllAroundHelper
             else if (comp != null && comp.IsShuttingDown)
             {
                 desired = AllAroundHelperDefOf.AllAroundHelper_Shutdown;
+            }
+            else if (IsPlayingMeleePose)
+            {
+                return;
             }
             else
             {

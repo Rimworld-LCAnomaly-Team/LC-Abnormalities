@@ -1,13 +1,14 @@
 using Laetitia.Comp;
 using Laetitia.Effect;
 using LCAnomalyCore.Comp;
+using LCAnomalyCore.Interface;
 using RimWorld;
 using Verse;
 using Verse.Sound;
 
 namespace Laetitia.Things
 {
-    public class LC_LaetitiaMonsterPawn : LC_EntityBasePawn
+    public class LC_LaetitiaMonsterPawn : LC_EntityBasePawn, ILCMeleeAnimation
     {
         private bool isMoving => pather.Moving;
 
@@ -145,6 +146,10 @@ namespace Laetitia.Things
                     CurTarget = null;
                 }
             }
+            else if (IsPlayingMeleePose)
+            {
+                return;
+            }
             else if (isMoving)
             {
                 SetAnimationIfNeeded(Def.AnimationDefOf.LaetitiaMonster_Walk);
@@ -208,6 +213,14 @@ namespace Laetitia.Things
             {
                 SetAnimationIfNeeded(Def.AnimationDefOf.LaetitiaMonster_Idle);
             }
+        }
+
+        public bool TryPlayMeleeAnimation(Thing target)
+        {
+            if (isSpawning || isDying || shouldDie || isAttacking) return true;
+            return TryPlayMeleePose(target.Position.x >= Position.x
+                ? Def.AnimationDefOf.LaetitiaMonster_AttackR
+                : Def.AnimationDefOf.LaetitiaMonster_AttackL);
         }
 
         public void SetTargetAndDir(Pawn target)

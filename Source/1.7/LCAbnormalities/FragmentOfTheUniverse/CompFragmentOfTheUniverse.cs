@@ -23,7 +23,7 @@ namespace LCAbnormalities.FragmentOfTheUniverse
     /// 4. 计数器归 0 出逃后蜕变为无面巨口异怪形态，近战造成黑伤（11~15）并周期性高歌发射彩色音波造成范围白伤；
     /// 5. 专属 E.G.O. 长枪在谨慎 < V 级员工手中命中时有 10% 概率赋予“宇宙悟性”精神护盾。
     /// </summary>
-    public class CompFragmentOfTheUniverse : CompLCAbnormality
+    public class CompFragmentOfTheUniverse : CompLCAbnormality, ILCMeleeAnimation
     {
         private Pawn activeStudier;
         private bool panicDroppedThisStudy;
@@ -197,10 +197,15 @@ namespace LCAbnormalities.FragmentOfTheUniverse
             (parent as LC_FragmentOfTheUniversePawn)?.UpdateAnimation(force: true);
         }
 
-        public void TriggerTentacleAttack()
+        internal AnimationDef MeleeClip => FragmentOfTheUniverseDefOf.Cosmos_Attack;
+
+        public bool TryPlayMeleeAnimation(Thing target)
         {
+            if (!Escaped || parent is not LC_FragmentOfTheUniversePawn pawn || pawn.IsHeldOnPlatform) return false;
+            if (IsSingLocked) return true;
             attackTicksLeft = PropsCosmos.attackAnimTicks;
-            (parent as LC_FragmentOfTheUniversePawn)?.UpdateAnimation(force: true);
+            pawn.UpdateAnimation(force: true);
+            return MeleeClip != null && pawn.Drawer?.renderer?.CurAnimation == MeleeClip;
         }
 
         public bool TryStartSing(out int lockTicks)
@@ -249,7 +254,7 @@ namespace LCAbnormalities.FragmentOfTheUniverse
         {
             base.TickBreached();
             if (transformTicksLeft > 0) transformTicksLeft--;
-            if (attackTicksLeft > 0) attackTicksLeft--;
+            if (attackTicksLeft > 0) TickMeleeAnimation(ref attackTicksLeft, PropsCosmos.attackAnimTicks, MeleeClip);
             if (singCooldown > 0) singCooldown--;
 
             if (singStartTicksLeft > 0)

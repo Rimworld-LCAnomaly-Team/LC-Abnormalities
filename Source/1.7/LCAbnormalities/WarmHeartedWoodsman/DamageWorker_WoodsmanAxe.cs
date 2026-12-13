@@ -18,7 +18,7 @@ namespace LCAbnormalities.WarmHeartedWoodsman
             if (comp != null)
             {
                 dinfo.SetAmount(Rand.Range(comp.PropsWoodsman.chopMinDmg, comp.PropsWoodsman.chopMaxDmg));
-                comp.TriggerAxeChop(victim as Pawn);
+                comp.PlayHitEffects();
             }
             return base.Apply(dinfo, victim);
         }

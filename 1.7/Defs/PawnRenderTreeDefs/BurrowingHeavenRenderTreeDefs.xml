@@ -15,6 +15,7 @@
           <children>
             <!-- Central blood-red trunk rooted on the floor -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_FrontFacingPart</nodeClass>
               <debugLabel>BurrowingHeaven_body_main</debugLabel>
               <tagDef>BurrowingHeaven_body_main</tagDef>
               <texPath>Things/Pawn/BurrowingHeaven/Attachments/body_main</texPath>
@@ -27,6 +28,7 @@
 
             <!-- body_front_l + Trophy slots 0 & 4 (attached to branch pivot transform) -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_FrontFacingPart</nodeClass>
               <debugLabel>BurrowingHeaven_body_front_l</debugLabel>
               <tagDef>BurrowingHeaven_body_front_l</tagDef>
               <texPath>Things/Pawn/BurrowingHeaven/Attachments/body_front_l</texPath>
@@ -99,6 +101,7 @@
 
             <!-- body_front_r + Trophy slots 1 & 5 -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_FrontFacingPart</nodeClass>
               <debugLabel>BurrowingHeaven_body_front_r</debugLabel>
               <tagDef>BurrowingHeaven_body_front_r</tagDef>
               <texPath>Things/Pawn/BurrowingHeaven/Attachments/body_front_r</texPath>
@@ -171,6 +174,7 @@
 
             <!-- body_back_l + Trophy slot 2 -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_FrontFacingPart</nodeClass>
               <debugLabel>BurrowingHeaven_body_back_l</debugLabel>
               <tagDef>BurrowingHeaven_body_back_l</tagDef>
               <texPath>Things/Pawn/BurrowingHeaven/Attachments/body_back_l</texPath>
@@ -214,6 +218,7 @@
 
             <!-- body_back_r + Trophy slot 3 -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_FrontFacingPart</nodeClass>
               <debugLabel>BurrowingHeaven_body_back_r</debugLabel>
               <tagDef>BurrowingHeaven_body_back_r</tagDef>
               <texPath>Things/Pawn/BurrowingHeaven/Attachments/body_back_r</texPath>
@@ -257,6 +262,7 @@
 
             <!-- eye_main -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_FrontFacingPart</nodeClass>
               <debugLabel>BurrowingHeaven_eye_main_bottom</debugLabel>
               <tagDef>BurrowingHeaven_eye_main_bottom</tagDef>
               <texPath>Things/Pawn/BurrowingHeaven/Attachments/eye_main_bottom</texPath>
@@ -268,6 +274,7 @@
               <children>
                 <!-- middle -->
                 <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+                  <nodeClass>LCAbnormalities.Shared.PawnRenderNode_FrontFacingPart</nodeClass>
                   <debugLabel>BurrowingHeaven_eye_main_middle</debugLabel>
                   <tagDef>BurrowingHeaven_eye_main_middle</tagDef>
                   <texPath>Things/Pawn/BurrowingHeaven/Attachments/eye_main_middle</texPath>
@@ -279,6 +286,7 @@
                 </li>
                 <!-- top -->
                 <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+                  <nodeClass>LCAbnormalities.Shared.PawnRenderNode_FrontFacingPart</nodeClass>
                   <debugLabel>BurrowingHeaven_eye_main_top</debugLabel>
                   <tagDef>BurrowingHeaven_eye_main_top</tagDef>
                   <texPath>Things/Pawn/BurrowingHeaven/Attachments/eye_main_top</texPath>

@@ -24,7 +24,6 @@ namespace LCAbnormalities.FragmentOfTheUniverse
             if (comp != null)
             {
                 dinfo.SetAmount(Rand.Range(11f, 15f));
-                comp.TriggerTentacleAttack();
             }
             return base.Apply(dinfo, victim);
         }

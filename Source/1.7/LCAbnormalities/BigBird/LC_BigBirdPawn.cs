@@ -86,7 +86,11 @@ namespace LCAbnormalities.BigBird
                 {
                     desired = BigBirdDefOf.BigBird_MindAttack;
                 }
-                else if (comp != null && comp.IsBeingStudiedNow)
+                else if (IsWanderingInRoom)
+                {
+                    desired = BigBirdDefOf.BigBird_Walk;
+                }
+                else if (comp?.IsBeingStudiedNow == true || comp?.HoldingPlaformTargetComp?.BoundTerminal?.IsStudySessionActive == true)
                 {
                     desired = BigBirdDefOf.BigBird_Work;
                 }

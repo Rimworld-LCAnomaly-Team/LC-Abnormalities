@@ -8,7 +8,7 @@
     <uiIconPath>UI/CodexEntries/FairyFestival</uiIconPath>
     <thingClass>LCAbnormalities.FairyFestival.LC_FairyFestivalPawn</thingClass>
     <statBases>
-      <MoveSpeed>0</MoveSpeed>
+      <MoveSpeed>3.0</MoveSpeed>
       <Flammability>0</Flammability>
       <ComfyTemperatureMin>-100</ComfyTemperatureMin>
       <ComfyTemperatureMax>100</ComfyTemperatureMax>
@@ -49,6 +49,7 @@
         <customWarningPoints>-1</customWarningPoints>
         <soundWorking>LC_FairyFestival_WorkLoop</soundWorking>
         <allowRoamingOutsideContainment>false</allowRoamingOutsideContainment>
+        <canWanderInContainmentRoom>true</canWanderInContainmentRoom>
         <dyingFxDef>DyingFairyFestival</dyingFxDef>
         <workDamageDef>LC_RedDamage</workDamageDef>
         <workDamageRange>1~2</workDamageRange>

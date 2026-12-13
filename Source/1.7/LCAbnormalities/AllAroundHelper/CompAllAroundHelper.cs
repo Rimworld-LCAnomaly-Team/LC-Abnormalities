@@ -42,6 +42,8 @@ namespace LCAbnormalities.AllAroundHelper
 
         public bool IsSawingActive => IsCharging || IsDashing;
 
+        internal bool IsSpinning => IsDashing || (parent as LC_AllAroundHelperPawn)?.IsMeleeSpinning == true;
+
         public IntVec3 DashTargetCell => dashTargetCell;
 
         public float ChargeProgress
