@@ -16,6 +16,7 @@ namespace NothingThere.Effect
             if (comp != null)
             {
                 bioSignature = comp.biosignature;
+                suppressEgg = comp.suppressEggOnDeath;
             }
 
             if (Map != null && Position.InBounds(Map))
@@ -48,9 +49,12 @@ namespace NothingThere.Effect
 
             if (MapHeld != null && PositionHeld.InBounds(MapHeld))
             {
-                Thing egg = ThingMaker.MakeThing(Def.ThingDefOf.NothingThereEgg);
-                LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(egg, bioSignature);
-                GenSpawn.Spawn(egg, PositionHeld, MapHeld);
+                if (!suppressEgg)
+                {
+    Thing egg = ThingMaker.MakeThing(Def.ThingDefOf.NothingThereEgg);
+                    LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(egg, bioSignature);
+                    LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(egg, PositionHeld, MapHeld);
+                }
             }
 
             Destroy();

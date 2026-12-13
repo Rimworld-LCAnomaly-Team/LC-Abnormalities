@@ -374,6 +374,8 @@ namespace LCAbnormalities.WeCanChangeAnything
             Scribe_Values.Look(ref totalBoxesProduced, "ironMaidenBoxesProduced", 0);
             Scribe_Values.Look(ref totalVictims, "ironMaidenVictims", 0);
             Scribe_Values.Look(ref stainedWithBlood, "ironMaidenBlood", false);
+            Scribe_Values.Look(ref boxTickCounter, "ironMaidenBoxTickCounter");
+            Scribe_Values.Look(ref victimProcessedThisSession, "ironMaidenVictimProcessed");
             Scribe_Values.Look(ref startAnimTicksRemaining, "ironMaidenStartAnimTicks", 0);
             Scribe_Values.Look(ref endAnimTicksRemaining, "ironMaidenEndAnimTicks", 0);
 

@@ -29,6 +29,7 @@
       <li Class="LCAnomalyCore.ModExtensions.ModExtension_AbnormalityCategory">
         <abnormalityCategoryDef>ALEPH</abnormalityCategoryDef>
       </li>
+      <li Class="LCAnomalyCore.ModExtensions.PortraitFraming"><scale>0.8</scale><offset>(0.13, 0.06)</offset></li>
     </modExtensions>
   </LCAnomalyCore.Defs.PawnKindDef_AbnormalityEntity>
 

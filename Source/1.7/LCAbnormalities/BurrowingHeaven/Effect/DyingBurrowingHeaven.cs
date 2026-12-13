@@ -17,6 +17,7 @@ namespace BurrowingHeaven.Effect
             {
                 //传递生物特征
                 bioSignature = comp.biosignature;
+                suppressEgg = comp.suppressEggOnDeath;
             }
 
             if (Map != null && Position.InBounds(Map))
@@ -60,9 +61,12 @@ namespace BurrowingHeaven.Effect
             //生成蛋，销毁自己
             if (base.MapHeld != null && base.PositionHeld.InBounds(base.MapHeld))
             {
-                Thing thing = ThingMaker.MakeThing(Def.ThingDefOf.BurrowingHeavenEgg);
-                LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(thing, bioSignature);
-                GenSpawn.Spawn(thing, base.PositionHeld, base.MapHeld);
+                if (!suppressEgg)
+                {
+    Thing thing = ThingMaker.MakeThing(Def.ThingDefOf.BurrowingHeavenEgg);
+                    LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(thing, bioSignature);
+                    LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(thing, PositionHeld, MapHeld);
+                }
             }
             Destroy();
         }

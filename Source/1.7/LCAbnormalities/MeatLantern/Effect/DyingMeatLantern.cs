@@ -63,7 +63,7 @@ namespace MeatLantern.Effect
             {
                 Thing thing = ThingMaker.MakeThing(Def.ThingDefOf.MeatLanternEgg);
                 LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(thing, bioSignature);
-                GenSpawn.Spawn(thing, base.PositionHeld, base.MapHeld);
+                LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(thing, PositionHeld, MapHeld);
             }
             Destroy();
         }

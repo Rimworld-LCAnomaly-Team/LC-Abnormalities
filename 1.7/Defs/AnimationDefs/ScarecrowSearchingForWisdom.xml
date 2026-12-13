@@ -58,6 +58,9 @@
           <pivot>(0.5093, 0.6007)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>11.36</angle></li>
+            <li><tick>28</tick><angle>9.9</angle></li>
+            <li><tick>58</tick><angle>11.15</angle></li>
+            <li><tick>88</tick><angle>12.45</angle></li>
             <li><tick>120</tick><angle>11.36</angle></li>
           </keyframes>
         </value>
@@ -69,6 +72,8 @@
           <pivot>(0.4952, 0.6801)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-83.14</angle></li>
+            <li><tick>34</tick><angle>-81.8</angle></li>
+            <li><tick>94</tick><angle>-84.1</angle></li>
             <li><tick>120</tick><angle>-83.14</angle></li>
           </keyframes>
         </value>
@@ -91,6 +96,10 @@
           <pivot>(0.4949, 0.6816)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-5.16</angle></li>
+            <li><tick>15</tick><angle>-8.3</angle></li>
+            <li><tick>43</tick><angle>1.1</angle></li>
+            <li><tick>77</tick><angle>-10.8</angle></li>
+            <li><tick>101</tick><angle>-2.6</angle></li>
             <li><tick>120</tick><angle>-5.16</angle></li>
           </keyframes>
         </value>
@@ -102,6 +111,8 @@
           <pivot>(0.5016, 0.8251)</pivot>
           <keyframes>
             <li><tick>0</tick><offset>(-0.0197,0,-0.1105)</offset><angle>11.77</angle></li>
+            <li><tick>35</tick><offset>(-0.0197,0,-0.1105)</offset><angle>10.95</angle></li>
+            <li><tick>95</tick><offset>(-0.0197,0,-0.1105)</offset><angle>12.35</angle></li>
             <li><tick>120</tick><offset>(-0.0197,0,-0.1105)</offset><angle>11.77</angle></li>
           </keyframes>
         </value>
@@ -113,6 +124,8 @@
           <pivot>(0.4715, 0.6821)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>67.72</angle></li>
+            <li><tick>37</tick><angle>69.25</angle></li>
+            <li><tick>97</tick><angle>66.6</angle></li>
             <li><tick>120</tick><angle>67.72</angle></li>
           </keyframes>
         </value>

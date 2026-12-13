@@ -50,7 +50,7 @@ namespace LCAbnormalities.Shared
             {
                 Thing egg = ThingMaker.MakeThing(ext.eggDef);
                 AbnormalityUtility.TransferSignature(egg, bioSignature);
-                GenSpawn.Spawn(egg, PositionHeld, MapHeld);
+                LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(egg, PositionHeld, MapHeld);
             }
 
             Destroy();

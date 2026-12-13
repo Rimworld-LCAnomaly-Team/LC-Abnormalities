@@ -29,6 +29,7 @@
       <li Class="LCAnomalyCore.ModExtensions.ModExtension_AbnormalityCategory">
         <abnormalityCategoryDef>TETH</abnormalityCategoryDef>
       </li>
+      <li Class="LCAnomalyCore.ModExtensions.PortraitFraming"><scale>0.97</scale><offset>(-0.05, 0.14)</offset></li>
     </modExtensions>
   </LCAnomalyCore.Defs.PawnKindDef_AbnormalityEntity>
 

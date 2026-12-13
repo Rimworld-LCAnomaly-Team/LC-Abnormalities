@@ -48,6 +48,7 @@
       <li Class="LCAnomalyCore.ModExtensions.ModExtension_AbnormalityCategory">
         <abnormalityCategoryDef>WAW</abnormalityCategoryDef>
       </li>
+      <li Class="LCAnomalyCore.ModExtensions.PortraitFraming"><scale>0.92</scale></li>
     </modExtensions>
   </LCAnomalyCore.Defs.PawnKindDef_AbnormalityEntity>
 
@@ -173,6 +174,7 @@
       <li Class="LCAnomalyCore.ModExtensions.ModExtension_AbnormalityCategory">
         <abnormalityCategoryDef>WAW</abnormalityCategoryDef>
       </li>
+      <li Class="LCAnomalyCore.ModExtensions.PortraitFraming"><scale>0.73</scale><offset>(0, 0.03)</offset></li>
     </modExtensions>
   </LCAnomalyCore.Defs.PawnKindDef_AbnormalityEntity>
 

@@ -65,9 +65,11 @@ namespace LCAbnormalities.FairyFestival
                     return;
                 }
 
-                // Re-evaluate only if portrait has non-standard statue/tint overrides; otherwise reuse baked pose
+                // 共享头像保持白色基准姿态，雕像或染色渲染不能修改其他实体复用的网格。
                 if (isStatue || tint != Color.white)
                 {
+                    renderer = fairyNode.GetOrCreateLiveRenderer();
+                    if (renderer == null) return;
                     renderer.EvaluateAndUpload(FairySpineAnimKind.Default, 0.267f, feastMode: false, tint, includeAdditive, frameStamp: -1);
                 }
             }

@@ -26,6 +26,7 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
             if (comp != null)
             {
                 bioSignature = comp.biosignature;
+                suppressEgg = comp.suppressEggOnDeath;
             }
 
             startTick = Find.TickManager?.TicksGame ?? TickSpawned;
@@ -183,9 +184,12 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
             EggReturnExtension ext = def.GetModExtension<EggReturnExtension>();
             if (ext?.eggDef != null && MapHeld != null && PositionHeld.InBounds(MapHeld))
             {
-                Thing egg = ThingMaker.MakeThing(ext.eggDef);
-                AbnormalityUtility.TransferSignature(egg, bioSignature);
-                GenSpawn.Spawn(egg, PositionHeld, MapHeld);
+                if (!suppressEgg)
+                {
+    Thing egg = ThingMaker.MakeThing(ext.eggDef);
+                    AbnormalityUtility.TransferSignature(egg, bioSignature);
+                    LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(egg, PositionHeld, MapHeld);
+                }
             }
 
             Destroy();

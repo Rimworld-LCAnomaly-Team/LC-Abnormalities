@@ -17,6 +17,7 @@ namespace Laetitia.Effect
 
             //传递生物特征，播放effecter特效，记录动画播放完的时间
             bioSignature = comp.biosignature;
+            suppressEgg = comp.suppressEggOnDeath;
 
             LCAnomalyCore.Util.AbnormalityUtility.Burst(Position, Map, 2f);
             completeTick = TickSpawned + 60;
@@ -48,9 +49,12 @@ namespace Laetitia.Effect
             }
 
             //生成蛋，销毁自己
-            Thing thing = ThingMaker.MakeThing(Def.ThingDefOf.LaetitiaEgg);
-            LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(thing, bioSignature);
-            GenSpawn.Spawn(thing, base.PositionHeld, base.MapHeld);
+            if (!suppressEgg)
+            {
+    Thing thing = ThingMaker.MakeThing(Def.ThingDefOf.LaetitiaEgg);
+                LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(thing, bioSignature);
+                LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(thing, PositionHeld, MapHeld);
+            }
             Destroy();
         }
     }

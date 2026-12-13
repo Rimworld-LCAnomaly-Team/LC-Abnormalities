@@ -25,6 +25,7 @@ namespace LCAbnormalities.FleshIdol
         private bool announcedMiracle;
         private bool announcedWarning;
         private bool explodedThisSession;
+        private Pawn pendingReprisal;
         private float lastHealPulseSecond = -999f;
 
         // Transient animation timers
@@ -103,6 +104,12 @@ namespace LCAbnormalities.FleshIdol
 
         private void TickVisualEffects()
         {
+            if (pendingReprisal != null)
+            {
+                Pawn user = pendingReprisal;
+                pendingReprisal = null;
+                if (!user.Destroyed && !user.Dead) PunishEarlyStop(user);
+            }
             visualTickCounter++;
             if (healPulseFlashTicks > 0)
             {
@@ -211,31 +218,11 @@ namespace LCAbnormalities.FleshIdol
                 && !user.Dead
                 && !user.Destroyed)
             {
-                Map map = ActiveMap ?? user.MapHeld;
-                if (map != null)
-                {
-                    FleshIdolVfxUtility.SpawnRetributionBurst(map, user.Spawned ? user.DrawPos : ActiveDrawPos, catastrophic: false);
-                }
-
-                user.TakeDamage(new DamageInfo(
-                    LCAnomalyCore.Defs.DamageDefOf.LC_BlackDamage,
-                    PropsFlesh.earlyStopBlackDamage,
-                    armorPenetration: 1.5f,
-                    instigator: parent));
-
-                if (!user.Dead && !user.Destroyed)
-                {
-                    user.TakeDamage(new DamageInfo(
-                        LCAnomalyCore.Defs.DamageDefOf.LC_WhiteDamage,
-                        PropsFlesh.earlyStopWhiteDamage,
-                        armorPenetration: 1.5f,
-                        instigator: parent));
-                }
-
-                Messages.Message(
-                    "LC_FleshIdol_EarlyStopPunish".Translate(user.LabelShortCap),
-                    new LookTargets(user),
-                    MessageTypeDefOf.NegativeEvent);
+                // 倒地或恐慌会结束当前任务，不能在 Toil.Cleanup 中重入同一任务的清理。
+                if (user.CurJobDef == LCAnomalyCore.Defs.JobDefOf.LC_UseAbnormalityTool)
+                    pendingReprisal = user;
+                else
+                    PunishEarlyStop(user);
             }
             else if (!explodedThisSession && sec >= PropsFlesh.minSafeSeconds && sec <= PropsFlesh.maxSafeSeconds)
             {
@@ -244,6 +231,35 @@ namespace LCAbnormalities.FleshIdol
                     focusTarget,
                     MessageTypeDefOf.PositiveEvent);
             }
+        }
+
+        private void PunishEarlyStop(Pawn user)
+        {
+            Map map = ActiveMap ?? user.MapHeld;
+            if (map != null)
+            {
+                FleshIdolVfxUtility.SpawnRetributionBurst(map, user.Spawned ? user.DrawPos : ActiveDrawPos, catastrophic: false);
+            }
+
+            user.TakeDamage(new DamageInfo(
+                LCAnomalyCore.Defs.DamageDefOf.LC_BlackDamage,
+                PropsFlesh.earlyStopBlackDamage,
+                armorPenetration: 1.5f,
+                instigator: parent));
+
+            if (!user.Dead && !user.Destroyed)
+            {
+                user.TakeDamage(new DamageInfo(
+                    LCAnomalyCore.Defs.DamageDefOf.LC_WhiteDamage,
+                    PropsFlesh.earlyStopWhiteDamage,
+                    armorPenetration: 1.5f,
+                    instigator: parent));
+            }
+
+            Messages.Message(
+                "LC_FleshIdol_EarlyStopPunish".Translate(user.LabelShortCap),
+                new LookTargets(user),
+                MessageTypeDefOf.NegativeEvent);
         }
 
         private void PulseColonyHeal(Map map)
@@ -520,6 +536,11 @@ namespace LCAbnormalities.FleshIdol
             Scribe_Values.Look(ref healPulsesTriggered, "fleshIdolHealPulses", 0);
             Scribe_Values.Look(ref detonationsTriggered, "fleshIdolDetonations", 0);
             Scribe_Values.Look(ref explosionCooldownUntilTick, "fleshIdolCooldownUntilTick", -999999);
+            Scribe_References.Look(ref pendingReprisal, "fleshIdolPendingReprisal");
+            Scribe_Values.Look(ref announcedMiracle, "fleshIdolAnnouncedMiracle");
+            Scribe_Values.Look(ref announcedWarning, "fleshIdolAnnouncedWarning");
+            Scribe_Values.Look(ref explodedThisSession, "fleshIdolExplodedThisSession");
+            Scribe_Values.Look(ref lastHealPulseSecond, "fleshIdolLastPulseSecond", -999f);
         }
     }
 }

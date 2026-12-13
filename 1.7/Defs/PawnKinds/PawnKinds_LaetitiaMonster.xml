@@ -32,6 +32,7 @@
       <li Class="LCAnomalyCore.ModExtensions.ModExtension_AbnormalityCategory">
         <abnormalityCategoryDef>HE</abnormalityCategoryDef>
       </li>
+      <li Class="LCAnomalyCore.ModExtensions.PortraitFraming"><scale>0.9</scale></li>
     </modExtensions>
   </LCAnomalyCore.Defs.PawnKindDef_AbnormalityEntity>
 

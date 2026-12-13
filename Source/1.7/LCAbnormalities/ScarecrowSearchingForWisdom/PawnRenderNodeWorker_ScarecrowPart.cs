@@ -7,6 +7,14 @@ namespace LCAbnormalities.ScarecrowSearchingForWisdom
 {
     public class PawnRenderNodeWorker_ScarecrowPart : PawnRenderNodeWorker
     {
+        // 贴图以装配前的位置保存。头像不播放动画，用收容待机首帧把帽子和双臂装回原位。
+        private static KeyframeAnimationPart PortraitPart(PawnRenderNode node)
+        {
+            var parts = ScarecrowDefOf.Scarecrow_Contained_Idle?.keyframeParts;
+            return node.Props.tagDef != null && parts != null && parts.TryGetValue(node.Props.tagDef, out var part)
+                && part.keyframes?.Count > 0 ? part : null;
+        }
+
         public override bool CanDrawNow(PawnRenderNode node, PawnDrawParms parms)
         {
             if (!base.CanDrawNow(node, parms)) return false;
@@ -54,6 +62,11 @@ namespace LCAbnormalities.ScarecrowSearchingForWisdom
             PawnRenderNodeProperties_ScarecrowPart p = (node as PawnRenderNode_ScarecrowPart)?.PartProps;
             if (p == null) return offset;
 
+            if (parms.Portrait && PortraitPart(node) is { } pose)
+            {
+                pivot = (pose.pivot - DrawData.PivotCenter).ToVector3();
+                return offset + pose.keyframes[0].offset;
+            }
             if (p.IsGroupRoot && !parms.Portrait && PawnRenderNode_ScarecrowPart.IsHeldOnPlatform(parms.pawn))
             {
                 offset += p.containedOffset;
@@ -73,7 +86,11 @@ namespace LCAbnormalities.ScarecrowSearchingForWisdom
             {
                 angle += node.Props.drawData.RotationOffsetForRot(parms.facing);
             }
-            if (!parms.flags.FlagSet(PawnRenderFlags.Portrait) && node.TryGetAnimationRotation(parms, out float animRot))
+            if (parms.Portrait)
+            {
+                angle += PortraitPart(node)?.keyframes[0].angle ?? 0f;
+            }
+            else if (node.TryGetAnimationRotation(parms, out float animRot))
             {
                 angle += animRot;
             }
