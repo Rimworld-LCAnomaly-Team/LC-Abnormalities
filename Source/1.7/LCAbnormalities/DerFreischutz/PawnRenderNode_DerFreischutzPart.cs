@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -6,7 +7,7 @@ using Verse;
 namespace LCAbnormalities.DerFreischutz
 {
     /// <summary>魔弹射手分段骨骼渲染节点：提供 1x1 单位网格、精确枢轴对齐与独立左向贴图预加载。</summary>
-    public class PawnRenderNode_DerFreischutzPart : PawnRenderNode
+    public class PawnRenderNode_DerFreischutzPart : PawnRenderNode_CroppedPart
     {
         private Graphic cachedGraphic;
         private Graphic cachedGraphicLeft;
@@ -14,13 +15,13 @@ namespace LCAbnormalities.DerFreischutz
         public PawnRenderNodeProperties_DerFreischutzPart PartProps => Props as PawnRenderNodeProperties_DerFreischutzPart;
 
         public PawnRenderNode_DerFreischutzPart(Pawn pawn, PawnRenderNodeProperties props, PawnRenderTree tree)
-            : base(pawn, props, tree)
+            : base(pawn, props, tree, (props as PawnRenderNodeProperties_DerFreischutzPart)?.texPathLeft)
         {
         }
 
         public override bool FlipGraphic(PawnDrawParms parms) => false;
 
-        public bool ShouldUseLeftFacing(PawnDrawParms parms)
+        public override bool ShouldUseLeftFacing(PawnDrawParms parms)
         {
             if (parms.Portrait)
             {
@@ -33,11 +34,6 @@ namespace LCAbnormalities.DerFreischutz
             }
 
             return parms.facing == Rot4.West;
-        }
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            return meshSet?.MeshAt(Rot4.South);
         }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)

@@ -3,6 +3,7 @@ using LCAbnormalities.Shared;
 using LCAnomalyCore.Comp;
 using LCAnomalyCore.Comp.Pawns;
 using LCAnomalyCore.Util;
+using LCAnomalyCore.Damage;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -214,9 +215,13 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
             burstCooldownTicks--;
             if (burstCooldownTicks <= 0 && attackAnimTicks <= 0)
             {
-                burstCooldownTicks = PropsFuneral.burstIntervalTicks;
-                StartCoffinEruption(selfPawn);
-                return;
+                if (FindTarget(range: PropsFuneral.coffinStreamLength) is Pawn target)
+                {
+                    burstCooldownTicks = PropsFuneral.burstIntervalTicks;
+                    StartCoffinEruption(selfPawn, target);
+                    return;
+                }
+                burstCooldownTicks = 30;
             }
 
             salvoCooldownTicks--;
@@ -227,7 +232,34 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
             }
         }
 
-        private void StartCoffinEruption(LC_FuneralOfDeadButterfliesPawn selfPawn)
+        internal Pawn FindTarget(bool movement = false, float? range = null)
+        {
+            if (parent is not Pawn self || !self.Spawned)
+                return null;
+
+            float radius = range ?? PropsFuneral.salvoRange;
+            float best = movement ? float.MaxValue : radius * radius;
+            Pawn result = null;
+            var pawns = self.Map.mapPawns.AllPawnsSpawned;
+            for (int i = 0; i < pawns.Count; i++)
+            {
+                Pawn candidate = pawns[i];
+                if (candidate == self || candidate.Dead || candidate.Downed || !candidate.RaceProps.Humanlike
+                    || candidate is LC_EntityBasePawn { IsHeldInContainment: true })
+                    continue;
+                float distance = self.Position.DistanceToSquared(candidate.Position);
+                if (distance > best)
+                    continue;
+                if (movement ? !self.CanReach(candidate, PathEndMode.OnCell, Danger.Deadly, canBashDoors: true)
+                    : !GenSight.LineOfSight(self.Position, candidate.Position, self.Map))
+                    continue;
+                result = candidate;
+                best = distance;
+            }
+            return result;
+        }
+
+        private void StartCoffinEruption(LC_FuneralOfDeadButterfliesPawn selfPawn, Pawn nearest)
         {
             Map map = parent.Map;
             IntVec3 pos = parent.Position;
@@ -236,18 +268,8 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
                 return;
             }
 
-            Pawn nearest = LCAbnormalitiesHelper.FindNearestHumanlike(map, pos, PropsFuneral.salvoRange);
-            Vector3 desiredDir;
-            if (nearest != null)
-            {
-                selfPawn?.FaceCellHorizontal(nearest.Position);
-                desiredDir = (nearest.DrawPos - parent.DrawPos).Yto0();
-            }
-            else
-            {
-                desiredDir = (selfPawn?.IsFacingLeft ?? false) ? Vector3.left : Vector3.right;
-            }
-
+            selfPawn?.FaceCellHorizontal(nearest.Position);
+            Vector3 desiredDir = (nearest.DrawPos - parent.DrawPos).Yto0();
             if (desiredDir.sqrMagnitude < 0.001f)
             {
                 desiredDir = (selfPawn?.IsFacingLeft ?? false) ? Vector3.left : Vector3.right;
@@ -449,13 +471,9 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
 
         private void TryStartButterflySalvo(LC_FuneralOfDeadButterfliesPawn selfPawn)
         {
-            Map map = parent.Map;
-            IntVec3 pos = parent.Position;
-            Pawn target = LCAbnormalitiesHelper.FindNearestHumanlike(map, pos, PropsFuneral.salvoRange);
-            if (target == null || !GenSight.LineOfSight(pos, target.Position, map))
-            {
+            Pawn target = FindTarget();
+            if (target == null)
                 return;
-            }
 
             selfPawn?.FaceCellHorizontal(target.Position);
             if (selfPawn?.pather?.Moving == true)
@@ -482,7 +500,7 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
             pendingSalvoTarget = null;
             if (target == null || target.Destroyed || target.Dead || !target.Spawned || target.Map != map)
             {
-                target = LCAbnormalitiesHelper.FindNearestHumanlike(map, parent.Position, PropsFuneral.salvoRange);
+                target = FindTarget();
             }
 
             if (target == null || !GenSight.LineOfSight(parent.Position, target.Position, map))
@@ -493,6 +511,9 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
             LCAbnormalitiesHelper.PlaySoundAt(FuneralDefOf.LC_Funeral_Attack, parent);
             Vector3 dir = (target.DrawPos - parent.DrawPos).Yto0();
             FuneralVfxUtility.SpawnMuzzleFlutter(map, parent.DrawPos + new Vector3(0f, 0f, 0.25f), dir, isBlack: false);
+            if (parent is Pawn shooter && !LCCombatAccuracy.RollDirectAttack(shooter, target, ranged: true))
+                return;
+
             FuneralVfxUtility.SpawnTargetButterflyBloom(map, target.DrawPos, isBlack: false, scale: 1.05f, flutterCount: 3);
             FuneralVfxUtility.SpawnTargetButterflyBloom(map, target.DrawPos, isBlack: true, scale: 0.90f, flutterCount: 2);
 

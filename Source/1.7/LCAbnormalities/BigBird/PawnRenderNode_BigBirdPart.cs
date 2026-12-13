@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -6,14 +7,14 @@ using Verse;
 namespace LCAbnormalities.BigBird
 {
     /// <summary>大鸟多部件骨骼渲染节点：支持主线程预加载、金瞳/赤瞳变体切换、周期性眨眼、巨喙张开血口显隐与独立左向镜像。</summary>
-    public class PawnRenderNode_BigBirdPart : PawnRenderNode
+    public class PawnRenderNode_BigBirdPart : PawnRenderNode_CroppedPart
     {
         private readonly Dictionary<string, Graphic> cachedGraphics = new Dictionary<string, Graphic>();
 
         public PawnRenderNodeProperties_BigBirdPart PartProps => Props as PawnRenderNodeProperties_BigBirdPart;
 
         public PawnRenderNode_BigBirdPart(Pawn pawn, PawnRenderNodeProperties props, PawnRenderTree tree)
-            : base(pawn, props, tree)
+            : base(pawn, props, tree, (props as PawnRenderNodeProperties_BigBirdPart)?.texPathLeft)
         {
         }
 
@@ -30,7 +31,7 @@ namespace LCAbnormalities.BigBird
             return (pawn as LC_BigBirdPawn)?.BigBirdComp ?? pawn?.TryGetComp<CompBigBird>();
         }
 
-        public bool ShouldUseLeftFacing(PawnDrawParms parms)
+        public override bool ShouldUseLeftFacing(PawnDrawParms parms)
         {
             PawnRenderNodeProperties_BigBirdPart partProps = PartProps;
             if (partProps == null || !partProps.flipOnWest)
@@ -64,16 +65,6 @@ namespace LCAbnormalities.BigBird
             }
 
             return false;
-        }
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            if (meshSet == null)
-            {
-                return null;
-            }
-
-            return meshSet.MeshAt(Rot4.South);
         }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)

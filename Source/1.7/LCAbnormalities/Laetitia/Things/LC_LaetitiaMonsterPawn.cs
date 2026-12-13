@@ -2,6 +2,7 @@ using Laetitia.Comp;
 using Laetitia.Effect;
 using LCAnomalyCore.Comp;
 using LCAnomalyCore.Interface;
+using LCAnomalyCore.Damage;
 using RimWorld;
 using Verse;
 using Verse.Sound;
@@ -259,6 +260,9 @@ namespace Laetitia.Things
             {
                 return;
             }
+
+            if (!LCCombatAccuracy.RollDirectAttack(this, target))
+                return;
 
             LCAnomalyCore.Util.AbnormalityUtility.Burst(target.PositionHeld, target.MapHeld);
             target.TakeDamage(comp.CreateStunDamageInfo());

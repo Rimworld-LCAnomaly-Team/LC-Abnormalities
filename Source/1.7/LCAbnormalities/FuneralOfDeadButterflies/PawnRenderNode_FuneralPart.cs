@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -6,7 +7,7 @@ using Verse;
 namespace LCAbnormalities.FuneralOfDeadButterflies
 {
     /// <summary>亡蝶葬仪多部件骨骼渲染节点：支持正面收容态、侧面移动/攻击态、开棺爆发态及独立左向贴图。</summary>
-    public class PawnRenderNode_FuneralPart : PawnRenderNode
+    public class PawnRenderNode_FuneralPart : PawnRenderNode_CroppedPart
     {
         private Graphic cachedGraphic;
         private Graphic cachedGraphicLeft;
@@ -14,13 +15,13 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
         public PawnRenderNodeProperties_FuneralPart PartProps => Props as PawnRenderNodeProperties_FuneralPart;
 
         public PawnRenderNode_FuneralPart(Pawn pawn, PawnRenderNodeProperties props, PawnRenderTree tree)
-            : base(pawn, props, tree)
+            : base(pawn, props, tree, (props as PawnRenderNodeProperties_FuneralPart)?.texPathLeft)
         {
         }
 
         public override bool FlipGraphic(PawnDrawParms parms) => false;
 
-        public bool ShouldUseLeftFacing(PawnDrawParms parms)
+        public override bool ShouldUseLeftFacing(PawnDrawParms parms)
         {
             PawnRenderNodeProperties_FuneralPart partProps = PartProps;
             if (partProps == null || !partProps.flipOnWest)
@@ -39,11 +40,6 @@ namespace LCAbnormalities.FuneralOfDeadButterflies
             }
 
             return parms.facing == Rot4.West;
-        }
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            return meshSet?.MeshAt(Rot4.South);
         }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)

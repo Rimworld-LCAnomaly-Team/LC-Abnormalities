@@ -35,11 +35,12 @@
         <key>Cosmos_LegBackLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4084, 0.5689)</pivot>
+          <pivot>(0.40625, 0.56250)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>52</tick><offset>(0.0074,0,0.0089)</offset><angle>5.85</angle></li>
-            <li><tick>120</tick></li>
+            <li><tick>0</tick><offset>(0.01367,0,0.00195)</offset></li>
+            <li><tick>52</tick><offset>(0.01333,0,0.01244)</offset><angle>5.85</angle></li>
+            <li><tick>60</tick><offset>(0.01327,0,0.01405)</offset><angle>5.162</angle></li>
+            <li><tick>120</tick><offset>(0.01367,0,0.00195)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -47,12 +48,13 @@
         <key>Cosmos_LegBackRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5346, 0.6046)</pivot>
+          <pivot>(0.53711, 0.59961)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>48</tick><angle>-14.54</angle></li>
-            <li><tick>52</tick><angle>-14.72</angle></li>
-            <li><tick>120</tick></li>
+            <li><tick>0</tick><offset>(-0.00781,0,-0.01367)</offset></li>
+            <li><tick>48</tick><offset>(-0.00813,0,-0.00399)</offset><angle>-14.54</angle></li>
+            <li><tick>52</tick><offset>(-0.00816,0,-0.00319)</offset><angle>-14.72</angle></li>
+            <li><tick>60</tick><offset>(-0.00821,0,-0.00157)</offset><angle>-12.988</angle></li>
+            <li><tick>120</tick><offset>(-0.00781,0,-0.01367)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -60,7 +62,7 @@
         <key>Cosmos_LegBackRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5512, 0.5373)</pivot>
+          <pivot>(0.55078, 0.54102)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>48</tick><angle>18.63</angle></li>
@@ -73,11 +75,12 @@
         <key>Cosmos_LegFrontRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5618, 0.5352)</pivot>
+          <pivot>(0.58203, 0.54492)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>56</tick><offset>(-0.0013,0,0.0131)</offset><angle>-31.81</angle></li>
-            <li><tick>120</tick></li>
+            <li><tick>0</tick><offset>(-0.04492,0,-0.00195)</offset></li>
+            <li><tick>56</tick><offset>(-0.04530,0,0.00934)</offset><angle>-31.81</angle></li>
+            <li><tick>60</tick><offset>(-0.04532,0,0.01015)</offset><angle>-29.822</angle></li>
+            <li><tick>120</tick><offset>(-0.04492,0,-0.00195)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -85,10 +88,10 @@
         <key>Cosmos_LegFrontRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.6151, 0.5243)</pivot>
+          <pivot>(0.60938, 0.52344)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>56</tick><offset>(-0.0388,0,-0.0405)</offset><angle>22.16</angle></li>
+            <li><tick>56</tick><angle>22.16</angle></li>
             <li><tick>120</tick></li>
           </keyframes>
         </value>
@@ -97,11 +100,11 @@
         <key>Cosmos_LegFrontLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4034, 0.5606)</pivot>
+          <pivot>(0.40039, 0.56836)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>60</tick><offset>(-0.0101,0,0.0066)</offset><angle>-2.43</angle></li>
-            <li><tick>120</tick></li>
+            <li><tick>0</tick><offset>(0.02148,0,-0.00195)</offset></li>
+            <li><tick>60</tick><offset>(0.02108,0,0.01015)</offset><angle>-2.43</angle></li>
+            <li><tick>120</tick><offset>(0.02148,0,-0.00195)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -109,7 +112,7 @@
         <key>Cosmos_LegFrontLeftMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.361, 0.4983)</pivot>
+          <pivot>(0.36133, 0.49805)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>60</tick><angle>7.59</angle></li>
@@ -121,7 +124,7 @@
         <key>Cosmos_LegFrontLeftLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.3627, 0.402)</pivot>
+          <pivot>(0.36133, 0.40430)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>60</tick><angle>-11.42</angle></li>
@@ -133,7 +136,7 @@
         <key>Cosmos_Neck</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4765, 0.6423)</pivot>
+          <pivot>(0.4746, 0.6350)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>60</tick><angle>16.25</angle></li>
@@ -145,7 +148,7 @@
         <key>Cosmos_Head</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4886, 0.6656)</pivot>
+          <pivot>(0.4890, 0.6699)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>60</tick><angle>-11.23</angle></li>
@@ -193,7 +196,7 @@
         <key>Cosmos_LegBackLeftMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.3992, 0.4958)</pivot>
+          <pivot>(0.39844, 0.49609)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>24</tick><angle>6.49</angle></li>
@@ -208,12 +211,12 @@
         <key>Cosmos_LegBackLeftLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.41, 0.4153)</pivot>
+          <pivot>(0.41211, 0.41797)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>24</tick><offset>(0.009,0,0.0018)</offset><angle>-6.49</angle></li>
-            <li><tick>28</tick><offset>(0.01,0,0.002)</offset><angle>-7.21</angle></li>
-            <li><tick>80</tick><offset>(0.01,0,0.002)</offset><angle>-7.21</angle></li>
+            <li><tick>24</tick><angle>-6.49</angle></li>
+            <li><tick>28</tick><angle>-7.21</angle></li>
+            <li><tick>80</tick><angle>-7.21</angle></li>
             <li><tick>112</tick></li>
             <li><tick>120</tick></li>
           </keyframes>
@@ -223,11 +226,14 @@
         <key>Cosmos_LegBackRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5346, 0.6046)</pivot>
+          <pivot>(0.53711, 0.59961)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>32</tick><angle>4.61</angle></li>
-            <li><tick>120</tick></li>
+            <li><tick>0</tick><offset>(-0.00781,0,-0.01367)</offset></li>
+            <li><tick>32</tick><offset>(-0.00845,0,0.00425)</offset><angle>4.61</angle></li>
+            <li><tick>40</tick><offset>(-0.00861,0,0.00873)</offset><angle>4.191</angle></li>
+            <li><tick>72</tick><offset>(-0.00861,0,0.00873)</offset><angle>2.515</angle></li>
+            <li><tick>112</tick><offset>(-0.00781,0,-0.01367)</offset><angle>0.419</angle></li>
+            <li><tick>120</tick><offset>(-0.00781,0,-0.01367)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -235,7 +241,7 @@
         <key>Cosmos_LegBackRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5512, 0.5373)</pivot>
+          <pivot>(0.55078, 0.54102)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>36</tick><angle>-1.72</angle></li>
@@ -247,17 +253,17 @@
         <key>Cosmos_LegFrontRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5618, 0.5352)</pivot>
+          <pivot>(0.58203, 0.54492)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>36</tick><angle>-17.34</angle></li>
-            <li><tick>40</tick><angle>-18.94</angle></li>
-            <li><tick>64</tick><angle>-24.59</angle></li>
-            <li><tick>72</tick><angle>-24.59</angle></li>
-            <li><tick>84</tick><angle>-19.71</angle></li>
-            <li><tick>88</tick><angle>-17.65</angle></li>
-            <li><tick>112</tick></li>
-            <li><tick>120</tick></li>
+            <li><tick>0</tick><offset>(-0.04492,0,-0.00195)</offset></li>
+            <li><tick>36</tick><offset>(-0.04564,0,0.01821)</offset><angle>-17.34</angle></li>
+            <li><tick>40</tick><offset>(-0.04572,0,0.02045)</offset><angle>-18.94</angle></li>
+            <li><tick>64</tick><offset>(-0.04572,0,0.02045)</offset><angle>-24.59</angle></li>
+            <li><tick>72</tick><offset>(-0.04572,0,0.02045)</offset><angle>-24.59</angle></li>
+            <li><tick>84</tick><offset>(-0.04548,0,0.01373)</offset><angle>-19.71</angle></li>
+            <li><tick>88</tick><offset>(-0.04540,0,0.01149)</offset><angle>-17.65</angle></li>
+            <li><tick>112</tick><offset>(-0.04492,0,-0.00195)</offset></li>
+            <li><tick>120</tick><offset>(-0.04492,0,-0.00195)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -265,15 +271,15 @@
         <key>Cosmos_LegFrontRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.6151, 0.5243)</pivot>
+          <pivot>(0.60938, 0.52344)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>36</tick><offset>(-0.0142,0,-0.0035)</offset><angle>17.58</angle></li>
-            <li><tick>40</tick><offset>(-0.0156,0,-0.0036)</offset><angle>19.17</angle></li>
-            <li><tick>64</tick><offset>(-0.02,0,-0.0037)</offset><angle>24.44</angle></li>
-            <li><tick>72</tick><offset>(-0.02,0,-0.0037)</offset><angle>24.44</angle></li>
-            <li><tick>84</tick><offset>(-0.0162,0,-0.0037)</offset><angle>19.89</angle></li>
-            <li><tick>88</tick><offset>(-0.0145,0,-0.0036)</offset><angle>17.89</angle></li>
+            <li><tick>36</tick><angle>17.58</angle></li>
+            <li><tick>40</tick><angle>19.17</angle></li>
+            <li><tick>64</tick><angle>24.44</angle></li>
+            <li><tick>72</tick><angle>24.44</angle></li>
+            <li><tick>84</tick><angle>19.89</angle></li>
+            <li><tick>88</tick><angle>17.89</angle></li>
             <li><tick>112</tick></li>
             <li><tick>120</tick></li>
           </keyframes>
@@ -283,14 +289,15 @@
         <key>Cosmos_LegFrontLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4034, 0.5606)</pivot>
+          <pivot>(0.40039, 0.56836)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>40</tick><angle>-31.35</angle></li>
-            <li><tick>64</tick><angle>-33.66</angle></li>
-            <li><tick>80</tick><angle>-33.66</angle></li>
-            <li><tick>112</tick></li>
-            <li><tick>120</tick></li>
+            <li><tick>0</tick><offset>(0.02148,0,-0.00195)</offset></li>
+            <li><tick>40</tick><offset>(0.02068,0,0.02045)</offset><angle>-31.35</angle></li>
+            <li><tick>64</tick><offset>(0.02068,0,0.02045)</offset><angle>-33.66</angle></li>
+            <li><tick>72</tick><offset>(0.02068,0,0.02045)</offset><angle>-33.660</angle></li>
+            <li><tick>80</tick><offset>(0.02084,0,0.01597)</offset><angle>-33.66</angle></li>
+            <li><tick>112</tick><offset>(0.02148,0,-0.00195)</offset></li>
+            <li><tick>120</tick><offset>(0.02148,0,-0.00195)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -298,19 +305,19 @@
         <key>Cosmos_LegFrontLeftMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.361, 0.4983)</pivot>
+          <pivot>(0.36133, 0.49805)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>40</tick><angle>48.88</angle></li>
             <li><tick>64</tick><angle>48.88</angle></li>
-            <li><tick>68</tick><offset>(-0.0004,0,0.0004)</offset><angle>48.29</angle></li>
-            <li><tick>72</tick><offset>(-0.0015,0,0.0014)</offset><angle>46.52</angle></li>
-            <li><tick>76</tick><offset>(-0.0011,0,0.0011)</offset><angle>47.11</angle></li>
+            <li><tick>68</tick><angle>48.29</angle></li>
+            <li><tick>72</tick><angle>46.52</angle></li>
+            <li><tick>76</tick><angle>47.11</angle></li>
             <li><tick>80</tick><angle>48.88</angle></li>
-            <li><tick>84</tick><offset>(0.0032,0,-0.0017)</offset><angle>42.55</angle></li>
-            <li><tick>88</tick><offset>(0.0071,0,-0.0037)</offset><angle>36.93</angle></li>
-            <li><tick>92</tick><offset>(0.012,0,-0.0061)</offset><angle>32.71</angle></li>
-            <li><tick>96</tick><offset>(0.0117,0,-0.0059)</offset><angle>26.84</angle></li>
+            <li><tick>84</tick><angle>42.55</angle></li>
+            <li><tick>88</tick><angle>36.93</angle></li>
+            <li><tick>92</tick><angle>32.71</angle></li>
+            <li><tick>96</tick><angle>26.84</angle></li>
             <li><tick>112</tick></li>
             <li><tick>120</tick></li>
           </keyframes>
@@ -320,21 +327,21 @@
         <key>Cosmos_LegFrontLeftLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.3627, 0.402)</pivot>
+          <pivot>(0.36133, 0.40430)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>52</tick><offset>(0.0048,0,0.0012)</offset><angle>-0.96</angle></li>
-            <li><tick>64</tick><offset>(0.0022,0,0.0008)</offset><angle>-0.08</angle></li>
-            <li><tick>68</tick><offset>(0.0011,0,0.0007)</offset><angle>0.71</angle></li>
-            <li><tick>72</tick><offset>(-0.0003,0,0.0008)</offset><angle>2.49</angle></li>
-            <li><tick>76</tick><offset>(0.0002,0,0.0007)</offset><angle>1.89</angle></li>
-            <li><tick>80</tick><offset>(0.0016,0,0.0007)</offset><angle>0.12</angle></li>
-            <li><tick>84</tick><offset>(-0.0001,0,0.0007)</offset><angle>2.25</angle></li>
-            <li><tick>88</tick><offset>(-0.0012,0,0.0008)</offset><angle>3.67</angle></li>
-            <li><tick>92</tick><offset>(-0.0012,0,0.0008)</offset><angle>3.67</angle></li>
-            <li><tick>96</tick><offset>(0.0003,0,0.0009)</offset><angle>2.69</angle></li>
-            <li><tick>104</tick><offset>(0.0048,0,0.0014)</offset><angle>-0.27</angle></li>
-            <li><tick>108</tick><offset>(0.0047,0,0.0011)</offset><angle>-0.94</angle></li>
+            <li><tick>52</tick><angle>-0.96</angle></li>
+            <li><tick>64</tick><angle>-0.08</angle></li>
+            <li><tick>68</tick><angle>0.71</angle></li>
+            <li><tick>72</tick><angle>2.49</angle></li>
+            <li><tick>76</tick><angle>1.89</angle></li>
+            <li><tick>80</tick><angle>0.12</angle></li>
+            <li><tick>84</tick><angle>2.25</angle></li>
+            <li><tick>88</tick><angle>3.67</angle></li>
+            <li><tick>92</tick><angle>3.67</angle></li>
+            <li><tick>96</tick><angle>2.69</angle></li>
+            <li><tick>104</tick><angle>-0.27</angle></li>
+            <li><tick>108</tick><angle>-0.94</angle></li>
             <li><tick>112</tick></li>
             <li><tick>120</tick></li>
           </keyframes>
@@ -344,11 +351,11 @@
         <key>Cosmos_Neck</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4765, 0.6423)</pivot>
+          <pivot>(0.4746, 0.6350)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>40</tick><offset>(-0.0008,0,0.0052)</offset><angle>-23.98</angle></li>
-            <li><tick>88</tick><offset>(-0.0018,0,0.0115)</offset><angle>-36.62</angle></li>
+            <li><tick>40</tick><offset>(-0.00059,0,0.00386)</offset><angle>-23.98</angle></li>
+            <li><tick>88</tick><offset>(-0.00060,0,0.00386)</offset><angle>-36.62</angle></li>
             <li><tick>112</tick></li>
             <li><tick>120</tick></li>
           </keyframes>
@@ -358,34 +365,34 @@
         <key>Cosmos_Head</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4886, 0.6656)</pivot>
+          <pivot>(0.4890, 0.6699)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(-0.032,0,-0.0432)</offset><scale>(1.713,1,2.464)</scale></li>
-            <li><tick>4</tick><offset>(-0.0341,0,-0.0473)</offset><angle>-0.01</angle><scale>(1.647,1,2.527)</scale></li>
-            <li><tick>8</tick><offset>(-0.0338,0,-0.0515)</offset><angle>-0.02</angle><scale>(1.608,1,2.585)</scale></li>
-            <li><tick>12</tick><offset>(-0.0331,0,-0.0558)</offset><angle>-0.03</angle><scale>(1.602,1,2.639)</scale></li>
-            <li><tick>16</tick><offset>(-0.0373,0,-0.0591)</offset><angle>-0.04</angle><scale>(1.638,1,2.693)</scale></li>
-            <li><tick>24</tick><offset>(-0.0457,0,-0.0617)</offset><angle>-0.05</angle><scale>(1.699,1,2.863)</scale></li>
-            <li><tick>32</tick><offset>(-0.0544,0,-0.0628)</offset><angle>-0.07</angle><scale>(1.749,1,3.012)</scale></li>
-            <li><tick>36</tick><offset>(-0.0588,0,-0.0628)</offset><angle>-0.08</angle><scale>(1.77,1,3.079)</scale></li>
-            <li><tick>40</tick><offset>(-0.0632,0,-0.0625)</offset><angle>-0.09</angle><scale>(1.787,1,3.14)</scale></li>
-            <li><tick>44</tick><offset>(-0.0718,0,-0.0702)</offset><angle>-10.93</angle><scale>(1.825,1,3.359)</scale></li>
-            <li><tick>48</tick><offset>(-0.0775,0,-0.0747)</offset><angle>-21.76</angle><scale>(1.785,1,3.435)</scale></li>
-            <li><tick>52</tick><offset>(-0.0799,0,-0.0749)</offset><angle>-26.63</angle><scale>(1.736,1,3.417)</scale></li>
-            <li><tick>56</tick><offset>(-0.0801,0,-0.0717)</offset><angle>-19.56</angle><scale>(1.786,1,3.435)</scale></li>
-            <li><tick>60</tick><offset>(-0.0828,0,-0.0728)</offset><angle>-29.95</angle><scale>(1.675,1,3.369)</scale></li>
-            <li><tick>64</tick><offset>(-0.0812,0,-0.0718)</offset><angle>-38.95</angle><scale>(1.539,1,3.201)</scale></li>
-            <li><tick>68</tick><offset>(-0.0723,0,-0.0554)</offset><angle>5.33</angle><scale>(1.798,1,3.186)</scale></li>
-            <li><tick>72</tick><offset>(-0.0799,0,-0.0602)</offset><angle>-3.12</angle><scale>(1.825,1,3.354)</scale></li>
-            <li><tick>76</tick><offset>(-0.044,0,-0.0148)</offset><angle>54.88</angle><scale>(2.158,1,2.308)</scale></li>
-            <li><tick>80</tick><offset>(-0.0271,0,-0.0701)</offset><angle>149.38</angle><scale>(1.6,1,3.282)</scale></li>
-            <li><tick>84</tick><offset>(-0.0744,0,-0.0557)</offset><angle>-57.31</angle><scale>(1.704,1,2.434)</scale></li>
-            <li><tick>88</tick><offset>(-0.0416,0,-0.0366)</offset><angle>25.19</angle><scale>(1.778,1,2.861)</scale></li>
-            <li><tick>92</tick><offset>(-0.0294,0,-0.0328)</offset><angle>20.99</angle><scale>(1.653,1,2.515)</scale></li>
-            <li><tick>96</tick><offset>(-0.0191,0,-0.0271)</offset><angle>16.79</angle><scale>(1.524,1,2.177)</scale></li>
-            <li><tick>100</tick><offset>(-0.0109,0,-0.0198)</offset><angle>12.6</angle><scale>(1.393,1,1.849)</scale></li>
-            <li><tick>104</tick><offset>(-0.0051,0,-0.0115)</offset><angle>8.4</angle><scale>(1.261,1,1.532)</scale></li>
-            <li><tick>108</tick><offset>(-0.0019,0,-0.0043)</offset><angle>4.2</angle><scale>(1.127,1,1.245)</scale></li>
+            <li><tick>0</tick><offset>(-0.00174,0,-0.00235)</offset><scale>(1.713,1,2.464)</scale></li>
+            <li><tick>4</tick><offset>(-0.00171,0,-0.00238)</offset><angle>-0.01</angle><scale>(1.647,1,2.527)</scale></li>
+            <li><tick>8</tick><offset>(-0.00161,0,-0.00245)</offset><angle>-0.02</angle><scale>(1.608,1,2.585)</scale></li>
+            <li><tick>12</tick><offset>(-0.00149,0,-0.00252)</offset><angle>-0.03</angle><scale>(1.602,1,2.639)</scale></li>
+            <li><tick>16</tick><offset>(-0.00156,0,-0.00248)</offset><angle>-0.04</angle><scale>(1.638,1,2.693)</scale></li>
+            <li><tick>24</tick><offset>(-0.00174,0,-0.00235)</offset><angle>-0.05</angle><scale>(1.699,1,2.863)</scale></li>
+            <li><tick>32</tick><offset>(-0.00192,0,-0.00221)</offset><angle>-0.07</angle><scale>(1.749,1,3.012)</scale></li>
+            <li><tick>36</tick><offset>(-0.00200,0,-0.00214)</offset><angle>-0.08</angle><scale>(1.77,1,3.079)</scale></li>
+            <li><tick>40</tick><offset>(-0.00208,0,-0.00206)</offset><angle>-0.09</angle><scale>(1.787,1,3.14)</scale></li>
+            <li><tick>44</tick><offset>(-0.00209,0,-0.00205)</offset><angle>-10.93</angle><scale>(1.825,1,3.359)</scale></li>
+            <li><tick>48</tick><offset>(-0.00211,0,-0.00203)</offset><angle>-21.76</angle><scale>(1.785,1,3.435)</scale></li>
+            <li><tick>52</tick><offset>(-0.00214,0,-0.00200)</offset><angle>-26.63</angle><scale>(1.736,1,3.417)</scale></li>
+            <li><tick>56</tick><offset>(-0.00218,0,-0.00195)</offset><angle>-19.56</angle><scale>(1.786,1,3.435)</scale></li>
+            <li><tick>60</tick><offset>(-0.00220,0,-0.00193)</offset><angle>-29.95</angle><scale>(1.675,1,3.369)</scale></li>
+            <li><tick>64</tick><offset>(-0.00219,0,-0.00194)</offset><angle>-38.95</angle><scale>(1.539,1,3.201)</scale></li>
+            <li><tick>68</tick><offset>(-0.00233,0,-0.00178)</offset><angle>5.33</angle><scale>(1.798,1,3.186)</scale></li>
+            <li><tick>72</tick><offset>(-0.00234,0,-0.00176)</offset><angle>-3.12</angle><scale>(1.825,1,3.354)</scale></li>
+            <li><tick>76</tick><offset>(-0.00278,0,-0.00093)</offset><angle>54.88</angle><scale>(2.158,1,2.308)</scale></li>
+            <li><tick>80</tick><offset>(-0.00106,0,-0.00273)</offset><angle>149.38</angle><scale>(1.6,1,3.282)</scale></li>
+            <li><tick>84</tick><offset>(-0.00235,0,-0.00176)</offset><angle>-57.31</angle><scale>(1.704,1,2.434)</scale></li>
+            <li><tick>88</tick><offset>(-0.00220,0,-0.00194)</offset><angle>25.19</angle><scale>(1.778,1,2.861)</scale></li>
+            <li><tick>92</tick><offset>(-0.00196,0,-0.00218)</offset><angle>20.99</angle><scale>(1.653,1,2.515)</scale></li>
+            <li><tick>96</tick><offset>(-0.00169,0,-0.00239)</offset><angle>16.79</angle><scale>(1.524,1,2.177)</scale></li>
+            <li><tick>100</tick><offset>(-0.00141,0,-0.00257)</offset><angle>12.6</angle><scale>(1.393,1,1.849)</scale></li>
+            <li><tick>104</tick><offset>(-0.00119,0,-0.00268)</offset><angle>8.4</angle><scale>(1.261,1,1.532)</scale></li>
+            <li><tick>108</tick><offset>(-0.00118,0,-0.00268)</offset><angle>4.2</angle><scale>(1.127,1,1.245)</scale></li>
             <li><tick>112</tick></li>
             <li><tick>120</tick></li>
           </keyframes>
@@ -428,11 +435,12 @@
         <key>Cosmos_LegBackLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4084, 0.5689)</pivot>
+          <pivot>(0.40625, 0.56250)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>52</tick><offset>(0.0074,0,0.0089)</offset><angle>5.85</angle></li>
-            <li><tick>120</tick></li>
+            <li><tick>0</tick><offset>(0.01367,0,0.00195)</offset></li>
+            <li><tick>52</tick><offset>(0.01333,0,0.01244)</offset><angle>5.85</angle></li>
+            <li><tick>60</tick><offset>(0.01327,0,0.01405)</offset><angle>5.162</angle></li>
+            <li><tick>120</tick><offset>(0.01367,0,0.00195)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -440,12 +448,13 @@
         <key>Cosmos_LegBackRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5346, 0.6046)</pivot>
+          <pivot>(0.53711, 0.59961)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>48</tick><angle>-14.54</angle></li>
-            <li><tick>52</tick><angle>-14.72</angle></li>
-            <li><tick>120</tick></li>
+            <li><tick>0</tick><offset>(-0.00781,0,-0.01367)</offset></li>
+            <li><tick>48</tick><offset>(-0.00813,0,-0.00399)</offset><angle>-14.54</angle></li>
+            <li><tick>52</tick><offset>(-0.00816,0,-0.00319)</offset><angle>-14.72</angle></li>
+            <li><tick>60</tick><offset>(-0.00821,0,-0.00157)</offset><angle>-12.988</angle></li>
+            <li><tick>120</tick><offset>(-0.00781,0,-0.01367)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -453,7 +462,7 @@
         <key>Cosmos_LegBackRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5512, 0.5373)</pivot>
+          <pivot>(0.55078, 0.54102)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>48</tick><angle>18.63</angle></li>
@@ -466,11 +475,12 @@
         <key>Cosmos_LegFrontRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5618, 0.5352)</pivot>
+          <pivot>(0.58203, 0.54492)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>56</tick><offset>(-0.0013,0,0.0131)</offset><angle>-31.81</angle></li>
-            <li><tick>120</tick></li>
+            <li><tick>0</tick><offset>(-0.04492,0,-0.00195)</offset></li>
+            <li><tick>56</tick><offset>(-0.04530,0,0.00934)</offset><angle>-31.81</angle></li>
+            <li><tick>60</tick><offset>(-0.04532,0,0.01015)</offset><angle>-29.822</angle></li>
+            <li><tick>120</tick><offset>(-0.04492,0,-0.00195)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -478,10 +488,10 @@
         <key>Cosmos_LegFrontRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.6151, 0.5243)</pivot>
+          <pivot>(0.60938, 0.52344)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>56</tick><offset>(-0.0388,0,-0.0405)</offset><angle>22.16</angle></li>
+            <li><tick>56</tick><angle>22.16</angle></li>
             <li><tick>120</tick></li>
           </keyframes>
         </value>
@@ -490,11 +500,11 @@
         <key>Cosmos_LegFrontLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4034, 0.5606)</pivot>
+          <pivot>(0.40039, 0.56836)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>60</tick><offset>(-0.0101,0,0.0066)</offset><angle>-2.43</angle></li>
-            <li><tick>120</tick></li>
+            <li><tick>0</tick><offset>(0.02148,0,-0.00195)</offset></li>
+            <li><tick>60</tick><offset>(0.02108,0,0.01015)</offset><angle>-2.43</angle></li>
+            <li><tick>120</tick><offset>(0.02148,0,-0.00195)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -502,7 +512,7 @@
         <key>Cosmos_LegFrontLeftMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.361, 0.4983)</pivot>
+          <pivot>(0.36133, 0.49805)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>60</tick><angle>7.59</angle></li>
@@ -514,7 +524,7 @@
         <key>Cosmos_LegFrontLeftLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.3627, 0.402)</pivot>
+          <pivot>(0.36133, 0.40430)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>60</tick><angle>-11.42</angle></li>
@@ -526,7 +536,7 @@
         <key>Cosmos_Neck</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4765, 0.6423)</pivot>
+          <pivot>(0.4746, 0.6350)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>60</tick><angle>16.25</angle></li>
@@ -538,7 +548,7 @@
         <key>Cosmos_Head</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4886, 0.6656)</pivot>
+          <pivot>(0.4890, 0.6699)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>60</tick><angle>-11.23</angle></li>
@@ -604,12 +614,15 @@
         <key>Cosmos_LegBackLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4084, 0.5689)</pivot>
+          <pivot>(0.40625, 0.56250)</pivot>
           <keyframes>
-            <li><tick>0</tick><angle>-0.22</angle></li>
-            <li><tick>16</tick><offset>(0.026,0,0.005)</offset><angle>51.29</angle></li>
-            <li><tick>56</tick><offset>(0.0199,0,-0.0002)</offset><angle>21.03</angle></li>
-            <li><tick>76</tick><offset>(0.0029,0,-0.0129)</offset><angle>9.76</angle></li>
+            <li><tick>0</tick><offset>(0.01367,0,0.00195)</offset><angle>-0.22</angle></li>
+            <li><tick>12</tick><offset>(0.01347,0,-0.02325)</offset><angle>38.413</angle></li>
+            <li><tick>16</tick><offset>(0.01347,0,-0.02515)</offset><angle>51.29</angle></li>
+            <li><tick>52</tick><offset>(0.01377,0,0.01555)</offset><angle>24.056</angle></li>
+            <li><tick>56</tick><offset>(0.01387,0,0.01465)</offset><angle>21.03</angle></li>
+            <li><tick>72</tick><offset>(0.01497,0,-0.01025)</offset><angle>12.014</angle></li>
+            <li><tick>76</tick><offset>(0.01507,0,-0.01335)</offset><angle>9.76</angle></li>
           </keyframes>
         </value>
       </li>
@@ -617,12 +630,12 @@
         <key>Cosmos_LegBackLeftMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.3992, 0.4958)</pivot>
+          <pivot>(0.39844, 0.49609)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-0.22</angle></li>
             <li><tick>16</tick><angle>-50.79</angle></li>
             <li><tick>56</tick><angle>-16.64</angle></li>
-            <li><tick>76</tick><offset>(0.0078,0,0.0117)</offset><angle>-10.19</angle></li>
+            <li><tick>76</tick><angle>-10.19</angle></li>
           </keyframes>
         </value>
       </li>
@@ -630,11 +643,11 @@
         <key>Cosmos_LegBackLeftLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.41, 0.4153)</pivot>
+          <pivot>(0.41211, 0.41797)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-0.22</angle></li>
             <li><tick>16</tick><angle>-0.22</angle></li>
-            <li><tick>56</tick><offset>(0.0134,0,-0.0064)</offset><angle>-5.05</angle></li>
+            <li><tick>56</tick><angle>-5.05</angle></li>
             <li><tick>76</tick><angle>-0.22</angle></li>
           </keyframes>
         </value>
@@ -643,18 +656,20 @@
         <key>Cosmos_LegBackRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5346, 0.6046)</pivot>
+          <pivot>(0.53711, 0.59961)</pivot>
           <keyframes>
-            <li><tick>0</tick><angle>-0.22</angle></li>
-            <li><tick>4</tick><offset>(-0.0132,0,-0.0374)</offset><angle>-47.69</angle></li>
-            <li><tick>8</tick><offset>(-0.0189,0,-0.0516)</offset><angle>-76.75</angle></li>
-            <li><tick>40</tick><offset>(-0.0044,0,0.0199)</offset><angle>-161.81</angle></li>
-            <li><tick>52</tick><offset>(0.001,0,0.0076)</offset><angle>-49.54</angle><scale>(0.9,1,0.9)</scale></li>
-            <li><tick>56</tick><offset>(0.0037,0,-0.0173)</offset><angle>-35.69</angle><scale>(0.867,1,0.867)</scale></li>
-            <li><tick>60</tick><offset>(0.0024,0,-0.0281)</offset><angle>-28.19</angle><scale>(0.834,1,0.834)</scale></li>
-            <li><tick>68</tick><offset>(-0.0083,0,-0.0214)</offset><angle>-25.9</angle><scale>(0.768,1,0.768)</scale></li>
-            <li><tick>72</tick><offset>(-0.011,0,-0.0197)</offset><angle>-25.33</angle><scale>(0.751,1,0.751)</scale></li>
-            <li><tick>76</tick><offset>(-0.011,0,-0.0197)</offset><angle>-25.33</angle><scale>(0.751,1,0.751)</scale></li>
+            <li><tick>0</tick><offset>(-0.00781,0,-0.01367)</offset><angle>-0.22</angle></li>
+            <li><tick>4</tick><offset>(-0.00788,0,-0.02207)</offset><angle>-47.69</angle></li>
+            <li><tick>8</tick><offset>(-0.00795,0,-0.03047)</offset><angle>-76.75</angle></li>
+            <li><tick>12</tick><offset>(-0.00801,0,-0.03887)</offset><angle>-87.382</angle></li>
+            <li><tick>16</tick><offset>(-0.00801,0,-0.04077)</offset><angle>-98.015</angle></li>
+            <li><tick>40</tick><offset>(-0.00781,0,-0.01364)</offset><angle>-161.81</angle></li>
+            <li><tick>52</tick><offset>(-0.00771,0,-0.00007)</offset><angle>-49.54</angle><scale>(0.9,1,0.9)</scale></li>
+            <li><tick>56</tick><offset>(-0.00761,0,-0.00097)</offset><angle>-35.69</angle><scale>(0.867,1,0.867)</scale></li>
+            <li><tick>60</tick><offset>(-0.00734,0,-0.00720)</offset><angle>-28.19</angle><scale>(0.834,1,0.834)</scale></li>
+            <li><tick>68</tick><offset>(-0.00679,0,-0.01965)</offset><angle>-25.9</angle><scale>(0.768,1,0.768)</scale></li>
+            <li><tick>72</tick><offset>(-0.00651,0,-0.02587)</offset><angle>-25.33</angle><scale>(0.751,1,0.751)</scale></li>
+            <li><tick>76</tick><offset>(-0.00641,0,-0.02897)</offset><angle>-25.33</angle><scale>(0.751,1,0.751)</scale></li>
           </keyframes>
         </value>
       </li>
@@ -662,18 +677,18 @@
         <key>Cosmos_LegBackRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5512, 0.5373)</pivot>
+          <pivot>(0.55078, 0.54102)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-0.22</angle></li>
-            <li><tick>4</tick><offset>(-0.0011,0,-0.0001)</offset><angle>55.55</angle></li>
-            <li><tick>8</tick><offset>(-0.0016,0,-0.0001)</offset><angle>86.91</angle></li>
+            <li><tick>4</tick><angle>55.55</angle></li>
+            <li><tick>8</tick><angle>86.91</angle></li>
             <li><tick>40</tick><angle>142.51</angle></li>
-            <li><tick>52</tick><offset>(-0.004,0,-0.0023)</offset><angle>45.75</angle><scale>(1.132,1,1.132)</scale></li>
-            <li><tick>56</tick><offset>(-0.0054,0,-0.0031)</offset><angle>28.74</angle><scale>(1.177,1,1.177)</scale></li>
-            <li><tick>60</tick><offset>(-0.0067,0,-0.0038)</offset><angle>21.01</angle><scale>(1.221,1,1.221)</scale></li>
-            <li><tick>68</tick><offset>(-0.0094,0,-0.0054)</offset><angle>24.11</angle><scale>(1.309,1,1.309)</scale></li>
-            <li><tick>72</tick><offset>(-0.0101,0,-0.0058)</offset><angle>24.89</angle><scale>(1.331,1,1.331)</scale></li>
-            <li><tick>76</tick><offset>(-0.0101,0,-0.0058)</offset><angle>24.89</angle><scale>(1.331,1,1.331)</scale></li>
+            <li><tick>52</tick><angle>45.75</angle><scale>(1.132,1,1.132)</scale></li>
+            <li><tick>56</tick><angle>28.74</angle><scale>(1.177,1,1.177)</scale></li>
+            <li><tick>60</tick><angle>21.01</angle><scale>(1.221,1,1.221)</scale></li>
+            <li><tick>68</tick><angle>24.11</angle><scale>(1.309,1,1.309)</scale></li>
+            <li><tick>72</tick><angle>24.89</angle><scale>(1.331,1,1.331)</scale></li>
+            <li><tick>76</tick><angle>24.89</angle><scale>(1.331,1,1.331)</scale></li>
           </keyframes>
         </value>
       </li>
@@ -681,11 +696,11 @@
         <key>Cosmos_LegBackRightLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5553, 0.4535)</pivot>
+          <pivot>(0.54883, 0.45312)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-0.22</angle></li>
-            <li><tick>4</tick><offset>(-0.0002,0,-0.0051)</offset><angle>-2.23</angle></li>
-            <li><tick>8</tick><offset>(-0.0003,0,-0.0071)</offset><angle>-1.66</angle></li>
+            <li><tick>4</tick><angle>-2.23</angle></li>
+            <li><tick>8</tick><angle>-1.66</angle></li>
             <li><tick>40</tick><angle>23.38</angle></li>
             <li><tick>68</tick><angle>1.35</angle></li>
             <li><tick>72</tick><angle>-0.22</angle></li>
@@ -697,15 +712,15 @@
         <key>Cosmos_LegFrontRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5618, 0.5352)</pivot>
+          <pivot>(0.58203, 0.54492)</pivot>
           <keyframes>
-            <li><tick>0</tick><angle>-0.22</angle></li>
-            <li><tick>12</tick><angle>-45.83</angle></li>
-            <li><tick>16</tick><offset>(-0.0018,0,0.0027)</offset><angle>-46.91</angle></li>
-            <li><tick>52</tick><offset>(-0.0338,0,0.0509)</offset><angle>70.1</angle></li>
-            <li><tick>56</tick><offset>(-0.0327,0,0.047)</offset><angle>66.38</angle></li>
-            <li><tick>72</tick><offset>(-0.0093,0,-0.006)</offset><angle>-15.34</angle></li>
-            <li><tick>76</tick><offset>(-0.0064,0,-0.0126)</offset><angle>-25.54</angle></li>
+            <li><tick>0</tick><offset>(-0.04492,0,-0.00195)</offset><angle>-0.22</angle></li>
+            <li><tick>12</tick><offset>(-0.04512,0,-0.02715)</offset><angle>-45.83</angle></li>
+            <li><tick>16</tick><offset>(-0.04512,0,-0.02905)</offset><angle>-46.91</angle></li>
+            <li><tick>52</tick><offset>(-0.04482,0,0.01165)</offset><angle>70.1</angle></li>
+            <li><tick>56</tick><offset>(-0.04472,0,0.01075)</offset><angle>66.38</angle></li>
+            <li><tick>72</tick><offset>(-0.04362,0,-0.01415)</offset><angle>-15.34</angle></li>
+            <li><tick>76</tick><offset>(-0.04352,0,-0.01725)</offset><angle>-25.54</angle></li>
           </keyframes>
         </value>
       </li>
@@ -713,23 +728,23 @@
         <key>Cosmos_LegFrontRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.6151, 0.5243)</pivot>
+          <pivot>(0.60938, 0.52344)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(0.0002,0,0.0001)</offset><angle>-0.44</angle></li>
-            <li><tick>4</tick><offset>(0.0309,0,0.0206)</offset><angle>-13.39</angle><scale>(1.107,1,1.107)</scale></li>
-            <li><tick>8</tick><offset>(0.0397,0,0.0605)</offset><angle>-26.33</angle><scale>(1.174,1,1.174)</scale></li>
-            <li><tick>12</tick><offset>(0.0175,0,0.0984)</offset><angle>-39.28</angle><scale>(1.203,1,1.203)</scale></li>
-            <li><tick>16</tick><offset>(0.0143,0,0.0944)</offset><angle>-35.76</angle><scale>(1.244,1,1.244)</scale></li>
-            <li><tick>20</tick><offset>(0.0235,0,0.0579)</offset><angle>-15.81</angle><scale>(1.168,1,1.168)</scale></li>
-            <li><tick>24</tick><offset>(0.0171,0,0.045)</offset><angle>-7.17</angle><scale>(1.064,1,1.064)</scale></li>
-            <li><tick>28</tick><offset>(0.0173,0,0.0485)</offset><angle>-9.86</angle><scale>(1.088,1,1.088)</scale></li>
-            <li><tick>52</tick><offset>(0.0154,0,0.0712)</offset><angle>-77.2</angle><scale>(1.236,1,1.236)</scale></li>
-            <li><tick>56</tick><offset>(0.0168,0,0.0642)</offset><angle>-73.37</angle><scale>(1.212,1,1.212)</scale></li>
-            <li><tick>60</tick><offset>(0.0171,0,0.0454)</offset><angle>-54.49</angle><scale>(1.137,1,1.137)</scale></li>
-            <li><tick>64</tick><offset>(0.0129,0,0.0272)</offset><angle>-35.62</angle><scale>(1.062,1,1.062)</scale></li>
-            <li><tick>68</tick><offset>(0.0045,0,0.011)</offset><angle>-16.75</angle><scale>(0.988,1,0.988)</scale></li>
-            <li><tick>72</tick><offset>(-0.0071,0,-0.0021)</offset><angle>2.12</angle><scale>(0.913,1,0.913)</scale></li>
-            <li><tick>76</tick><offset>(-0.0137,0,-0.0071)</offset><angle>11.54</angle><scale>(0.876,1,0.876)</scale></li>
+            <li><tick>0</tick><angle>-0.44</angle></li>
+            <li><tick>4</tick><angle>-13.39</angle><scale>(1.107,1,1.107)</scale></li>
+            <li><tick>8</tick><angle>-26.33</angle><scale>(1.174,1,1.174)</scale></li>
+            <li><tick>12</tick><angle>-39.28</angle><scale>(1.203,1,1.203)</scale></li>
+            <li><tick>16</tick><angle>-35.76</angle><scale>(1.244,1,1.244)</scale></li>
+            <li><tick>20</tick><angle>-15.81</angle><scale>(1.168,1,1.168)</scale></li>
+            <li><tick>24</tick><angle>-7.17</angle><scale>(1.064,1,1.064)</scale></li>
+            <li><tick>28</tick><angle>-9.86</angle><scale>(1.088,1,1.088)</scale></li>
+            <li><tick>52</tick><angle>-77.2</angle><scale>(1.236,1,1.236)</scale></li>
+            <li><tick>56</tick><angle>-73.37</angle><scale>(1.212,1,1.212)</scale></li>
+            <li><tick>60</tick><angle>-54.49</angle><scale>(1.137,1,1.137)</scale></li>
+            <li><tick>64</tick><angle>-35.62</angle><scale>(1.062,1,1.062)</scale></li>
+            <li><tick>68</tick><angle>-16.75</angle><scale>(0.988,1,0.988)</scale></li>
+            <li><tick>72</tick><angle>2.12</angle><scale>(0.913,1,0.913)</scale></li>
+            <li><tick>76</tick><angle>11.54</angle><scale>(0.876,1,0.876)</scale></li>
           </keyframes>
         </value>
       </li>
@@ -737,18 +752,18 @@
         <key>Cosmos_LegFrontRightLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.619, 0.4258)</pivot>
+          <pivot>(0.62109, 0.42383)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-0.22</angle></li>
             <li><tick>12</tick><angle>98.69</angle></li>
-            <li><tick>16</tick><offset>(-0.0027,0,-0.0094)</offset><angle>106.21</angle><scale>(1.128,1,1.128)</scale></li>
-            <li><tick>20</tick><offset>(-0.0042,0,-0.0108)</offset><angle>76.91</angle><scale>(1.539,1,1.539)</scale></li>
-            <li><tick>24</tick><offset>(-0.0028,0,-0.008)</offset><angle>46.8</angle><scale>(1.758,1,1.758)</scale></li>
-            <li><tick>28</tick><offset>(-0.0025,0,-0.0116)</offset><angle>36.11</angle><scale>(1.631,1,1.631)</scale></li>
-            <li><tick>52</tick><offset>(0.0004,0,0.007)</offset><angle>24.64</angle><scale>(0.865,1,0.865)</scale></li>
-            <li><tick>56</tick><offset>(-0.0001,0,0.0062)</offset><angle>22.63</angle><scale>(0.835,1,0.835)</scale></li>
-            <li><tick>72</tick><offset>(-0.0063,0,-0.0128)</offset><angle>14.18</angle><scale>(1.107,1,1.107)</scale></li>
-            <li><tick>76</tick><offset>(-0.007,0,-0.0152)</offset><angle>13.13</angle><scale>(1.141,1,1.141)</scale></li>
+            <li><tick>16</tick><angle>106.21</angle><scale>(1.128,1,1.128)</scale></li>
+            <li><tick>20</tick><angle>76.91</angle><scale>(1.539,1,1.539)</scale></li>
+            <li><tick>24</tick><angle>46.8</angle><scale>(1.758,1,1.758)</scale></li>
+            <li><tick>28</tick><angle>36.11</angle><scale>(1.631,1,1.631)</scale></li>
+            <li><tick>52</tick><angle>24.64</angle><scale>(0.865,1,0.865)</scale></li>
+            <li><tick>56</tick><angle>22.63</angle><scale>(0.835,1,0.835)</scale></li>
+            <li><tick>72</tick><angle>14.18</angle><scale>(1.107,1,1.107)</scale></li>
+            <li><tick>76</tick><angle>13.13</angle><scale>(1.141,1,1.141)</scale></li>
           </keyframes>
         </value>
       </li>
@@ -756,28 +771,28 @@
         <key>Cosmos_LegFrontLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4034, 0.5606)</pivot>
+          <pivot>(0.40039, 0.56836)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(0.0002,0,-0.0001)</offset><angle>-0.44</angle></li>
-            <li><tick>4</tick><offset>(-0.0033,0,-0.0021)</offset><angle>-0.44</angle></li>
-            <li><tick>8</tick><offset>(-0.0042,0,-0.0021)</offset><angle>-0.44</angle></li>
-            <li><tick>12</tick><offset>(-0.0021,0,-0.0009)</offset><angle>-0.44</angle></li>
-            <li><tick>16</tick><offset>(-0.0023,0,0.0065)</offset><angle>0.46</angle><scale>(0.995,1,0.995)</scale></li>
-            <li><tick>20</tick><offset>(-0.0061,0,0.0201)</offset><angle>2.25</angle><scale>(0.98,1,0.98)</scale></li>
-            <li><tick>24</tick><offset>(-0.0085,0,0.0343)</offset><angle>4.05</angle><scale>(0.961,1,0.961)</scale></li>
-            <li><tick>28</tick><offset>(-0.0093,0,0.0488)</offset><angle>5.85</angle><scale>(0.937,1,0.937)</scale></li>
-            <li><tick>32</tick><offset>(-0.0083,0,0.0632)</offset><angle>7.64</angle><scale>(0.909,1,0.909)</scale></li>
-            <li><tick>36</tick><offset>(-0.0056,0,0.0772)</offset><angle>9.44</angle><scale>(0.876,1,0.876)</scale></li>
-            <li><tick>40</tick><offset>(-0.0013,0,0.0905)</offset><angle>11.23</angle><scale>(0.838,1,0.838)</scale></li>
-            <li><tick>44</tick><offset>(0.0045,0,0.1028)</offset><angle>13.03</angle><scale>(0.795,1,0.795)</scale></li>
-            <li><tick>48</tick><offset>(0.0117,0,0.1137)</offset><angle>14.83</angle><scale>(0.748,1,0.748)</scale></li>
-            <li><tick>52</tick><offset>(0.02,0,0.1229)</offset><angle>16.62</angle><scale>(0.696,1,0.696)</scale></li>
-            <li><tick>56</tick><offset>(-0.0022,0,0.1187)</offset><angle>14.93</angle><scale>(0.723,1,0.723)</scale></li>
-            <li><tick>60</tick><offset>(-0.0295,0,0.0701)</offset><angle>9.76</angle><scale>(0.817,1,0.817)</scale></li>
-            <li><tick>64</tick><offset>(-0.0044,0,0.0172)</offset><angle>4.59</angle><scale>(0.893,1,0.893)</scale></li>
-            <li><tick>68</tick><offset>(-0.0072,0,0.0086)</offset><angle>2.05</angle><scale>(0.95,1,0.95)</scale></li>
-            <li><tick>72</tick><offset>(-0.0097,0,0.0002)</offset><angle>-0.48</angle><scale>(0.988,1,0.988)</scale></li>
-            <li><tick>76</tick><offset>(-0.0107,0,-0.0039)</offset><angle>-1.75</angle></li>
+            <li><tick>0</tick><offset>(0.02148,0,-0.00195)</offset><angle>-0.44</angle></li>
+            <li><tick>4</tick><offset>(0.02142,0,-0.01035)</offset><angle>-0.44</angle></li>
+            <li><tick>8</tick><offset>(0.02135,0,-0.01875)</offset><angle>-0.44</angle></li>
+            <li><tick>12</tick><offset>(0.02128,0,-0.02715)</offset><angle>-0.44</angle></li>
+            <li><tick>16</tick><offset>(0.02128,0,-0.02905)</offset><angle>0.46</angle><scale>(0.995,1,0.995)</scale></li>
+            <li><tick>20</tick><offset>(0.02132,0,-0.02453)</offset><angle>2.25</angle><scale>(0.98,1,0.98)</scale></li>
+            <li><tick>24</tick><offset>(0.02135,0,-0.02001)</offset><angle>4.05</angle><scale>(0.961,1,0.961)</scale></li>
+            <li><tick>28</tick><offset>(0.02138,0,-0.01549)</offset><angle>5.85</angle><scale>(0.937,1,0.937)</scale></li>
+            <li><tick>32</tick><offset>(0.02142,0,-0.01096)</offset><angle>7.64</angle><scale>(0.909,1,0.909)</scale></li>
+            <li><tick>36</tick><offset>(0.02145,0,-0.00644)</offset><angle>9.44</angle><scale>(0.876,1,0.876)</scale></li>
+            <li><tick>40</tick><offset>(0.02148,0,-0.00192)</offset><angle>11.23</angle><scale>(0.838,1,0.838)</scale></li>
+            <li><tick>44</tick><offset>(0.02152,0,0.00260)</offset><angle>13.03</angle><scale>(0.795,1,0.795)</scale></li>
+            <li><tick>48</tick><offset>(0.02155,0,0.00712)</offset><angle>14.83</angle><scale>(0.748,1,0.748)</scale></li>
+            <li><tick>52</tick><offset>(0.02158,0,0.01165)</offset><angle>16.62</angle><scale>(0.696,1,0.696)</scale></li>
+            <li><tick>56</tick><offset>(0.02168,0,0.01075)</offset><angle>14.93</angle><scale>(0.723,1,0.723)</scale></li>
+            <li><tick>60</tick><offset>(0.02196,0,0.00452)</offset><angle>9.76</angle><scale>(0.817,1,0.817)</scale></li>
+            <li><tick>64</tick><offset>(0.02223,0,-0.00170)</offset><angle>4.59</angle><scale>(0.893,1,0.893)</scale></li>
+            <li><tick>68</tick><offset>(0.02251,0,-0.00793)</offset><angle>2.05</angle><scale>(0.95,1,0.95)</scale></li>
+            <li><tick>72</tick><offset>(0.02278,0,-0.01415)</offset><angle>-0.48</angle><scale>(0.988,1,0.988)</scale></li>
+            <li><tick>76</tick><offset>(0.02288,0,-0.01725)</offset><angle>-1.75</angle></li>
           </keyframes>
         </value>
       </li>
@@ -785,17 +800,17 @@
         <key>Cosmos_LegFrontLeftMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.361, 0.4983)</pivot>
+          <pivot>(0.36133, 0.49805)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-0.22</angle></li>
             <li><tick>8</tick><angle>-0.22</angle></li>
-            <li><tick>12</tick><offset>(-0.0002,0,-0.0003)</offset><angle>-1.01</angle><scale>(1.025,1,1.025)</scale></li>
-            <li><tick>48</tick><offset>(-0.0046,0,-0.0065)</offset><angle>-15.22</angle><scale>(1.47,1,1.47)</scale></li>
-            <li><tick>52</tick><offset>(-0.004,0,-0.0059)</offset><angle>-13.1</angle><scale>(1.445,1,1.445)</scale></li>
-            <li><tick>60</tick><offset>(-0.0006,0,-0.002)</offset><angle>-1.47</angle><scale>(1.247,1,1.247)</scale></li>
-            <li><tick>68</tick><offset>(0.0028,0,0.0018)</offset><angle>-1.26</angle><scale>(1.049,1,1.049)</scale></li>
-            <li><tick>72</tick><offset>(0.0036,0,0.0028)</offset><angle>-1.21</angle></li>
-            <li><tick>76</tick><offset>(0.0036,0,0.0028)</offset><angle>-1.21</angle></li>
+            <li><tick>12</tick><angle>-1.01</angle><scale>(1.025,1,1.025)</scale></li>
+            <li><tick>48</tick><angle>-15.22</angle><scale>(1.47,1,1.47)</scale></li>
+            <li><tick>52</tick><angle>-13.1</angle><scale>(1.445,1,1.445)</scale></li>
+            <li><tick>60</tick><angle>-1.47</angle><scale>(1.247,1,1.247)</scale></li>
+            <li><tick>68</tick><angle>-1.26</angle><scale>(1.049,1,1.049)</scale></li>
+            <li><tick>72</tick><angle>-1.21</angle></li>
+            <li><tick>76</tick><angle>-1.21</angle></li>
           </keyframes>
         </value>
       </li>
@@ -803,14 +818,14 @@
         <key>Cosmos_LegFrontLeftLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.3627, 0.402)</pivot>
+          <pivot>(0.36133, 0.40430)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-0.22</angle></li>
             <li><tick>16</tick><angle>0.08</angle></li>
             <li><tick>52</tick><angle>5.44</angle></li>
-            <li><tick>56</tick><offset>(0.0002,0,0.0002)</offset><angle>5.37</angle></li>
-            <li><tick>72</tick><offset>(0.0019,0,0.0015)</offset><angle>2.45</angle></li>
-            <li><tick>76</tick><offset>(0.0022,0,0.0016)</offset><angle>2.09</angle></li>
+            <li><tick>56</tick><angle>5.37</angle></li>
+            <li><tick>72</tick><angle>2.45</angle></li>
+            <li><tick>76</tick><angle>2.09</angle></li>
           </keyframes>
         </value>
       </li>
@@ -818,16 +833,16 @@
         <key>Cosmos_Neck</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4765, 0.6423)</pivot>
+          <pivot>(0.4746, 0.6350)</pivot>
           <keyframes>
             <li><tick>0</tick><offset>(-0.0001,0,0)</offset><angle>-0.44</angle></li>
-            <li><tick>8</tick><offset>(-0.0061,0,-0.0071)</offset><angle>-10.72</angle><scale>(1.007,1,0.994)</scale></li>
-            <li><tick>12</tick><offset>(-0.0094,0,-0.0107)</offset><angle>-16.42</angle><scale>(1.005,1,0.996)</scale></li>
-            <li><tick>16</tick><offset>(-0.0104,0,-0.0113)</offset><angle>-18.13</angle><scale>(1.007,1,1.006)</scale></li>
-            <li><tick>32</tick><offset>(-0.0055,0,0.0005)</offset><angle>-9.26</angle><scale>(1.024,1,1.078)</scale></li>
-            <li><tick>44</tick><offset>(-0.0024,0,0.0109)</offset><angle>-4.11</angle><scale>(1.018,1,1.149)</scale></li>
-            <li><tick>52</tick><offset>(-0.0006,0,0.0189)</offset><angle>-1.24</angle><scale>(1.001,1,1.211)</scale></li>
-            <li><tick>56</tick><offset>(-0.0002,0,0.0186)</offset><angle>-0.48</angle><scale>(0.997,1,1.205)</scale></li>
+            <li><tick>8</tick><offset>(-0.00255,0,-0.00296)</offset><angle>-10.72</angle><scale>(1.007,1,0.994)</scale></li>
+            <li><tick>12</tick><offset>(-0.00258,0,-0.00293)</offset><angle>-16.42</angle><scale>(1.005,1,0.996)</scale></li>
+            <li><tick>16</tick><offset>(-0.00265,0,-0.00287)</offset><angle>-18.13</angle><scale>(1.007,1,1.006)</scale></li>
+            <li><tick>32</tick><offset>(-0.00389,0,0.00035)</offset><angle>-9.26</angle><scale>(1.024,1,1.078)</scale></li>
+            <li><tick>44</tick><offset>(-0.00084,0,0.00381)</offset><angle>-4.11</angle><scale>(1.018,1,1.149)</scale></li>
+            <li><tick>52</tick><offset>(-0.00012,0,0.00390)</offset><angle>-1.24</angle><scale>(1.001,1,1.211)</scale></li>
+            <li><tick>56</tick><offset>(-0.00004,0,0.00391)</offset><angle>-0.48</angle><scale>(0.997,1,1.205)</scale></li>
             <li><tick>72</tick><offset>(-0.0001,0,0.0018)</offset><angle>-0.37</angle><scale>(1,1,1.022)</scale></li>
             <li><tick>76</tick><offset>(-0.0001,0,0)</offset><angle>-0.44</angle></li>
           </keyframes>
@@ -837,12 +852,12 @@
         <key>Cosmos_Head</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4886, 0.6656)</pivot>
+          <pivot>(0.4890, 0.6699)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-0.22</angle></li>
             <li><tick>8</tick><offset>(-0.0003,0,-0.0015)</offset><angle>15.51</angle><scale>(1.007,1,0.994)</scale></li>
-            <li><tick>12</tick><offset>(0.0038,0,-0.0016)</offset><angle>24.02</angle><scale>(1.127,1,0.832)</scale></li>
-            <li><tick>16</tick><offset>(0.0043,0,-0.0018)</offset><angle>26.76</angle><scale>(1.145,1,0.821)</scale></li>
+            <li><tick>12</tick><offset>(0.00270,0,-0.00114)</offset><angle>24.02</angle><scale>(1.127,1,0.832)</scale></li>
+            <li><tick>16</tick><offset>(0.00270,0,-0.00113)</offset><angle>26.76</angle><scale>(1.145,1,0.821)</scale></li>
             <li><tick>20</tick><offset>(-0.0005,0,-0.0021)</offset><angle>23.53</angle><scale>(1.022,1,0.981)</scale></li>
             <li><tick>52</tick><offset>(0.0001,0,-0.0001)</offset><angle>1.08</angle></li>
             <li><tick>56</tick><offset>(0,0,-0.0002)</offset><angle>-0.27</angle></li>
@@ -900,16 +915,18 @@
         <key>Cosmos_LegBackLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4084, 0.5689)</pivot>
+          <pivot>(0.40625, 0.56250)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>16</tick><offset>(0.0105,0,-0.0088)</offset><angle>54.36</angle></li>
-            <li><tick>24</tick><offset>(0.0105,0,-0.0088)</offset><angle>54.37</angle></li>
-            <li><tick>28</tick><offset>(0.0584,0,-0.0142)</offset><angle>86.41</angle></li>
-            <li><tick>48</tick><offset>(0.0584,0,-0.0142)</offset><angle>86.42</angle></li>
-            <li><tick>52</tick><offset>(0.0545,0,-0.0133)</offset><angle>80.65</angle></li>
-            <li><tick>80</tick></li>
-            <li><tick>88</tick></li>
+            <li><tick>0</tick><offset>(0.01367,0,0.00195)</offset></li>
+            <li><tick>16</tick><offset>(0.00807,0,-0.02895)</offset><angle>54.36</angle></li>
+            <li><tick>24</tick><offset>(0.00807,0,-0.02895)</offset><angle>54.37</angle></li>
+            <li><tick>28</tick><offset>(0.03802,0,-0.03495)</offset><angle>86.41</angle></li>
+            <li><tick>32</tick><offset>(0.06797,0,-0.04095)</offset><angle>86.412</angle></li>
+            <li><tick>40</tick><offset>(0.06797,0,-0.04095)</offset><angle>86.416</angle></li>
+            <li><tick>48</tick><offset>(0.05711,0,-0.03237)</offset><angle>86.42</angle></li>
+            <li><tick>52</tick><offset>(0.05168,0,-0.02808)</offset><angle>80.65</angle></li>
+            <li><tick>80</tick><offset>(0.01367,0,0.00195)</offset></li>
+            <li><tick>88</tick><offset>(0.01367,0,0.00195)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -917,15 +934,15 @@
         <key>Cosmos_LegBackLeftMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.3992, 0.4958)</pivot>
+          <pivot>(0.39844, 0.49609)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>16</tick><offset>(0.0147,0,0.0081)</offset><angle>-54.36</angle><scale>(1.359,1,1.359)</scale></li>
-            <li><tick>24</tick><offset>(0.0147,0,0.0081)</offset><angle>-54.37</angle><scale>(1.359,1,1.359)</scale></li>
-            <li><tick>28</tick><offset>(0.0239,0,-0.0165)</offset><angle>-76.58</angle><scale>(1.359,1,1.359)</scale></li>
-            <li><tick>32</tick><offset>(0.0145,0,0.021)</offset><angle>-61.88</angle><scale>(1.359,1,1.359)</scale></li>
-            <li><tick>48</tick><offset>(0.0145,0,0.021)</offset><angle>-61.88</angle><scale>(1.359,1,1.359)</scale></li>
-            <li><tick>52</tick><offset>(0.0136,0,0.0196)</offset><angle>-57.75</angle><scale>(1.335,1,1.335)</scale></li>
+            <li><tick>16</tick><angle>-54.36</angle><scale>(1.359,1,1.359)</scale></li>
+            <li><tick>24</tick><angle>-54.37</angle><scale>(1.359,1,1.359)</scale></li>
+            <li><tick>28</tick><angle>-76.58</angle><scale>(1.359,1,1.359)</scale></li>
+            <li><tick>32</tick><angle>-61.88</angle><scale>(1.359,1,1.359)</scale></li>
+            <li><tick>48</tick><angle>-61.88</angle><scale>(1.359,1,1.359)</scale></li>
+            <li><tick>52</tick><angle>-57.75</angle><scale>(1.335,1,1.335)</scale></li>
             <li><tick>80</tick></li>
             <li><tick>88</tick></li>
           </keyframes>
@@ -935,15 +952,15 @@
         <key>Cosmos_LegBackLeftLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.41, 0.4153)</pivot>
+          <pivot>(0.41211, 0.41797)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>16</tick><offset>(-0.0009,0,0.0058)</offset><angle>-11.74</angle><scale>(0.979,1,0.979)</scale></li>
-            <li><tick>24</tick><offset>(-0.0009,0,0.0058)</offset><angle>-11.74</angle><scale>(0.979,1,0.979)</scale></li>
-            <li><tick>28</tick><offset>(0.0073,0,-0.0045)</offset><angle>-21.57</angle><scale>(0.979,1,0.979)</scale></li>
-            <li><tick>32</tick><offset>(0.0072,0,-0.0163)</offset><angle>-36.29</angle><scale>(0.979,1,0.979)</scale></li>
-            <li><tick>48</tick><offset>(0.0072,0,-0.0163)</offset><angle>-36.29</angle><scale>(0.979,1,0.979)</scale></li>
-            <li><tick>52</tick><offset>(0.0068,0,-0.0152)</offset><angle>-33.87</angle><scale>(0.98,1,0.98)</scale></li>
+            <li><tick>16</tick><angle>-11.74</angle><scale>(0.979,1,0.979)</scale></li>
+            <li><tick>24</tick><angle>-11.74</angle><scale>(0.979,1,0.979)</scale></li>
+            <li><tick>28</tick><angle>-21.57</angle><scale>(0.979,1,0.979)</scale></li>
+            <li><tick>32</tick><angle>-36.29</angle><scale>(0.979,1,0.979)</scale></li>
+            <li><tick>48</tick><angle>-36.29</angle><scale>(0.979,1,0.979)</scale></li>
+            <li><tick>52</tick><angle>-33.87</angle><scale>(0.98,1,0.98)</scale></li>
             <li><tick>80</tick></li>
             <li><tick>88</tick></li>
           </keyframes>
@@ -953,15 +970,16 @@
         <key>Cosmos_LegBackRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5346, 0.6046)</pivot>
+          <pivot>(0.53711, 0.59961)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>16</tick><offset>(0.0036,0,-0.0849)</offset><angle>-148.65</angle><scale>(1.152,1,1.152)</scale></li>
-            <li><tick>24</tick><offset>(0.0036,0,-0.0849)</offset><angle>-148.66</angle><scale>(1.152,1,1.152)</scale></li>
-            <li><tick>32</tick><offset>(-0.0215,0,-0.1163)</offset><angle>-47.75</angle></li>
-            <li><tick>48</tick><offset>(-0.0215,0,-0.1163)</offset><angle>-47.75</angle></li>
-            <li><tick>80</tick></li>
-            <li><tick>88</tick></li>
+            <li><tick>0</tick><offset>(-0.00781,0,-0.01367)</offset></li>
+            <li><tick>16</tick><offset>(-0.01341,0,-0.04457)</offset><angle>-148.65</angle><scale>(1.152,1,1.152)</scale></li>
+            <li><tick>24</tick><offset>(-0.01341,0,-0.04457)</offset><angle>-148.66</angle><scale>(1.152,1,1.152)</scale></li>
+            <li><tick>32</tick><offset>(0.04649,0,-0.05657)</offset><angle>-47.75</angle></li>
+            <li><tick>40</tick><offset>(0.04649,0,-0.05657)</offset><angle>-47.750</angle></li>
+            <li><tick>48</tick><offset>(0.03563,0,-0.04799)</offset><angle>-47.75</angle></li>
+            <li><tick>80</tick><offset>(-0.00781,0,-0.01367)</offset></li>
+            <li><tick>88</tick><offset>(-0.00781,0,-0.01367)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -969,11 +987,11 @@
         <key>Cosmos_LegBackRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5512, 0.5373)</pivot>
+          <pivot>(0.55078, 0.54102)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>16</tick><offset>(-0.011,0,0.0198)</offset><angle>125.37</angle><scale>(0.868,1,0.868)</scale></li>
-            <li><tick>24</tick><offset>(-0.011,0,0.0198)</offset><angle>125.37</angle><scale>(0.868,1,0.868)</scale></li>
+            <li><tick>16</tick><angle>125.37</angle><scale>(0.868,1,0.868)</scale></li>
+            <li><tick>24</tick><angle>125.37</angle><scale>(0.868,1,0.868)</scale></li>
             <li><tick>32</tick><angle>23.7</angle></li>
             <li><tick>48</tick><angle>23.7</angle></li>
             <li><tick>80</tick></li>
@@ -985,11 +1003,11 @@
         <key>Cosmos_LegBackRightLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5553, 0.4535)</pivot>
+          <pivot>(0.54883, 0.45312)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>16</tick><offset>(-0.0012,0,0.002)</offset><angle>30.73</angle></li>
-            <li><tick>24</tick><offset>(-0.0012,0,0.002)</offset><angle>30.73</angle></li>
+            <li><tick>16</tick><angle>30.73</angle></li>
+            <li><tick>24</tick><angle>30.73</angle></li>
             <li><tick>32</tick><angle>61.46</angle></li>
             <li><tick>48</tick><angle>61.46</angle></li>
             <li><tick>80</tick></li>
@@ -1001,18 +1019,19 @@
         <key>Cosmos_LegFrontRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5618, 0.5352)</pivot>
+          <pivot>(0.58203, 0.54492)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>16</tick><angle>-56.61</angle></li>
-            <li><tick>24</tick><angle>-56.62</angle></li>
-            <li><tick>32</tick><angle>-60.46</angle></li>
-            <li><tick>44</tick><angle>-60.46</angle></li>
-            <li><tick>48</tick><angle>-69.93</angle></li>
-            <li><tick>56</tick><angle>-107.83</angle></li>
-            <li><tick>60</tick><angle>-107.82</angle></li>
-            <li><tick>80</tick></li>
-            <li><tick>88</tick></li>
+            <li><tick>0</tick><offset>(-0.04492,0,-0.00195)</offset></li>
+            <li><tick>16</tick><offset>(-0.05052,0,-0.03285)</offset><angle>-56.61</angle></li>
+            <li><tick>24</tick><offset>(-0.05052,0,-0.03285)</offset><angle>-56.62</angle></li>
+            <li><tick>32</tick><offset>(0.00938,0,-0.04485)</offset><angle>-60.46</angle></li>
+            <li><tick>40</tick><offset>(0.00938,0,-0.04485)</offset><angle>-60.460</angle></li>
+            <li><tick>44</tick><offset>(0.00395,0,-0.04056)</offset><angle>-60.46</angle></li>
+            <li><tick>48</tick><offset>(-0.00148,0,-0.03627)</offset><angle>-69.93</angle></li>
+            <li><tick>56</tick><offset>(-0.01234,0,-0.02769)</offset><angle>-107.83</angle></li>
+            <li><tick>60</tick><offset>(-0.01777,0,-0.02340)</offset><angle>-107.82</angle></li>
+            <li><tick>80</tick><offset>(-0.04492,0,-0.00195)</offset></li>
+            <li><tick>88</tick><offset>(-0.04492,0,-0.00195)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -1020,26 +1039,26 @@
         <key>Cosmos_LegFrontRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.6151, 0.5243)</pivot>
+          <pivot>(0.60938, 0.52344)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>4</tick><offset>(0.034,0,0.0025)</offset><angle>-40.46</angle><scale>(0.987,1,0.987)</scale></li>
-            <li><tick>8</tick><offset>(0.0601,0,0.0284)</offset><angle>-80.93</angle><scale>(0.973,1,0.973)</scale></li>
-            <li><tick>12</tick><offset>(0.0622,0,0.0697)</offset><angle>-121.39</angle><scale>(0.96,1,0.96)</scale></li>
-            <li><tick>16</tick><offset>(0.0319,0,0.1084)</offset><angle>-161.85</angle><scale>(0.946,1,0.946)</scale></li>
-            <li><tick>24</tick><offset>(0.0358,0,0.0943)</offset><angle>-161.86</angle><scale>(0.919,1,0.919)</scale></li>
-            <li><tick>28</tick><offset>(0.0747,0,0.0261)</offset><angle>-93.03</angle><scale>(0.906,1,0.906)</scale></li>
-            <li><tick>32</tick><offset>(0.0643,0,-0.0467)</offset><angle>-24.24</angle><scale>(0.892,1,0.892)</scale></li>
-            <li><tick>36</tick><offset>(0.0558,0,-0.0624)</offset><angle>-21.3</angle><scale>(0.878,1,0.878)</scale></li>
-            <li><tick>44</tick><offset>(0.0404,0,-0.0898)</offset><angle>-15.41</angle><scale>(0.851,1,0.851)</scale></li>
-            <li><tick>48</tick><offset>(0.0518,0,-0.0592)</offset><angle>-36.45</angle><scale>(0.838,1,0.838)</scale></li>
-            <li><tick>52</tick><offset>(0.0606,0,0.0304)</offset><angle>-81.49</angle><scale>(0.824,1,0.824)</scale></li>
-            <li><tick>56</tick><offset>(0.0294,0,0.1231)</offset><angle>-126.49</angle><scale>(0.811,1,0.811)</scale></li>
-            <li><tick>60</tick><offset>(0.0294,0,0.1231)</offset><angle>-126.48</angle><scale>(0.811,1,0.811)</scale></li>
-            <li><tick>64</tick><offset>(0.0467,0,0.0879)</offset><angle>-102.85</angle><scale>(0.849,1,0.849)</scale></li>
-            <li><tick>68</tick><offset>(0.0468,0,0.0535)</offset><angle>-79.22</angle><scale>(0.887,1,0.887)</scale></li>
-            <li><tick>72</tick><offset>(0.035,0,0.0265)</offset><angle>-52.81</angle><scale>(0.924,1,0.924)</scale></li>
-            <li><tick>76</tick><offset>(0.0177,0,0.0092)</offset><angle>-26.39</angle><scale>(0.962,1,0.962)</scale></li>
+            <li><tick>4</tick><angle>-40.46</angle><scale>(0.987,1,0.987)</scale></li>
+            <li><tick>8</tick><angle>-80.93</angle><scale>(0.973,1,0.973)</scale></li>
+            <li><tick>12</tick><angle>-121.39</angle><scale>(0.96,1,0.96)</scale></li>
+            <li><tick>16</tick><angle>-161.85</angle><scale>(0.946,1,0.946)</scale></li>
+            <li><tick>24</tick><angle>-161.86</angle><scale>(0.919,1,0.919)</scale></li>
+            <li><tick>28</tick><angle>-93.03</angle><scale>(0.906,1,0.906)</scale></li>
+            <li><tick>32</tick><angle>-24.24</angle><scale>(0.892,1,0.892)</scale></li>
+            <li><tick>36</tick><angle>-21.3</angle><scale>(0.878,1,0.878)</scale></li>
+            <li><tick>44</tick><angle>-15.41</angle><scale>(0.851,1,0.851)</scale></li>
+            <li><tick>48</tick><angle>-36.45</angle><scale>(0.838,1,0.838)</scale></li>
+            <li><tick>52</tick><angle>-81.49</angle><scale>(0.824,1,0.824)</scale></li>
+            <li><tick>56</tick><angle>-126.49</angle><scale>(0.811,1,0.811)</scale></li>
+            <li><tick>60</tick><angle>-126.48</angle><scale>(0.811,1,0.811)</scale></li>
+            <li><tick>64</tick><angle>-102.85</angle><scale>(0.849,1,0.849)</scale></li>
+            <li><tick>68</tick><angle>-79.22</angle><scale>(0.887,1,0.887)</scale></li>
+            <li><tick>72</tick><angle>-52.81</angle><scale>(0.924,1,0.924)</scale></li>
+            <li><tick>76</tick><angle>-26.39</angle><scale>(0.962,1,0.962)</scale></li>
             <li><tick>80</tick></li>
             <li><tick>88</tick></li>
           </keyframes>
@@ -1049,17 +1068,17 @@
         <key>Cosmos_LegFrontRightLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.619, 0.4258)</pivot>
+          <pivot>(0.62109, 0.42383)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>16</tick><offset>(-0.0372,0,-0.0342)</offset><angle>101.08</angle></li>
-            <li><tick>24</tick><offset>(-0.0372,0,-0.0342)</offset><angle>101.09</angle></li>
-            <li><tick>32</tick><offset>(-0.0347,0,0.0079)</offset><angle>87.07</angle></li>
-            <li><tick>44</tick><offset>(-0.0529,0,-0.0197)</offset><angle>80.09</angle></li>
-            <li><tick>48</tick><offset>(-0.0514,0,-0.0206)</offset><angle>82.37</angle></li>
-            <li><tick>56</tick><offset>(-0.033,0,-0.006)</offset><angle>96.11</angle></li>
-            <li><tick>60</tick><offset>(-0.033,0,-0.006)</offset><angle>96.11</angle></li>
-            <li><tick>68</tick><offset>(-0.0198,0,-0.0036)</offset><angle>116.34</angle></li>
+            <li><tick>16</tick><angle>101.08</angle></li>
+            <li><tick>24</tick><angle>101.09</angle></li>
+            <li><tick>32</tick><angle>87.07</angle></li>
+            <li><tick>44</tick><angle>80.09</angle></li>
+            <li><tick>48</tick><angle>82.37</angle></li>
+            <li><tick>56</tick><angle>96.11</angle></li>
+            <li><tick>60</tick><angle>96.11</angle></li>
+            <li><tick>68</tick><angle>116.34</angle></li>
             <li><tick>80</tick></li>
             <li><tick>88</tick></li>
           </keyframes>
@@ -1069,26 +1088,27 @@
         <key>Cosmos_LegFrontLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4034, 0.5606)</pivot>
+          <pivot>(0.40039, 0.56836)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>8</tick><offset>(-0.015,0,-0.0191)</offset><angle>3.35</angle><scale>(0.884,1,0.884)</scale></li>
-            <li><tick>16</tick><offset>(-0.0262,0,-0.0357)</offset><angle>6.7</angle><scale>(0.768,1,0.768)</scale></li>
-            <li><tick>24</tick><offset>(-0.0262,0,-0.0357)</offset><angle>6.7</angle><scale>(0.768,1,0.768)</scale></li>
-            <li><tick>28</tick><offset>(-0.0031,0,0.0023)</offset><angle>36.05</angle><scale>(0.785,1,0.785)</scale></li>
-            <li><tick>32</tick><offset>(0.0428,0,0.0346)</offset><angle>65.39</angle><scale>(0.801,1,0.801)</scale></li>
-            <li><tick>36</tick><offset>(0.1017,0,0.0472)</offset><angle>94.73</angle><scale>(0.818,1,0.818)</scale></li>
-            <li><tick>44</tick><offset>(0.1011,0,0.0479)</offset><angle>94.72</angle><scale>(0.851,1,0.851)</scale></li>
-            <li><tick>48</tick><offset>(0.0787,0,0.0527)</offset><angle>84.2</angle><scale>(0.867,1,0.867)</scale></li>
-            <li><tick>52</tick><offset>(0.0568,0,0.053)</offset><angle>73.67</angle><scale>(0.884,1,0.884)</scale></li>
-            <li><tick>56</tick><offset>(0.0368,0,0.0492)</offset><angle>63.14</angle><scale>(0.901,1,0.901)</scale></li>
-            <li><tick>60</tick><offset>(0.0199,0,0.042)</offset><angle>52.62</angle><scale>(0.917,1,0.917)</scale></li>
-            <li><tick>64</tick><offset>(0.0071,0,0.0325)</offset><angle>42.09</angle><scale>(0.934,1,0.934)</scale></li>
-            <li><tick>68</tick><offset>(-0.0012,0,0.0221)</offset><angle>31.57</angle><scale>(0.95,1,0.95)</scale></li>
-            <li><tick>72</tick><offset>(-0.0048,0,0.0123)</offset><angle>21.04</angle><scale>(0.967,1,0.967)</scale></li>
-            <li><tick>76</tick><offset>(-0.0041,0,0.0045)</offset><angle>10.52</angle><scale>(0.983,1,0.983)</scale></li>
-            <li><tick>80</tick></li>
-            <li><tick>88</tick></li>
+            <li><tick>0</tick><offset>(0.02148,0,-0.00195)</offset></li>
+            <li><tick>8</tick><offset>(0.01868,0,-0.01740)</offset><angle>3.35</angle><scale>(0.884,1,0.884)</scale></li>
+            <li><tick>16</tick><offset>(0.01588,0,-0.03285)</offset><angle>6.7</angle><scale>(0.768,1,0.768)</scale></li>
+            <li><tick>24</tick><offset>(0.01588,0,-0.03285)</offset><angle>6.7</angle><scale>(0.768,1,0.768)</scale></li>
+            <li><tick>28</tick><offset>(0.04583,0,-0.03885)</offset><angle>36.05</angle><scale>(0.785,1,0.785)</scale></li>
+            <li><tick>32</tick><offset>(0.07578,0,-0.04485)</offset><angle>65.39</angle><scale>(0.801,1,0.801)</scale></li>
+            <li><tick>36</tick><offset>(0.07578,0,-0.04485)</offset><angle>94.73</angle><scale>(0.818,1,0.818)</scale></li>
+            <li><tick>40</tick><offset>(0.07578,0,-0.04485)</offset><angle>94.725</angle><scale>(0.8345,1,0.8345)</scale></li>
+            <li><tick>44</tick><offset>(0.07035,0,-0.04056)</offset><angle>94.72</angle><scale>(0.851,1,0.851)</scale></li>
+            <li><tick>48</tick><offset>(0.06492,0,-0.03627)</offset><angle>84.2</angle><scale>(0.867,1,0.867)</scale></li>
+            <li><tick>52</tick><offset>(0.05949,0,-0.03198)</offset><angle>73.67</angle><scale>(0.884,1,0.884)</scale></li>
+            <li><tick>56</tick><offset>(0.05406,0,-0.02769)</offset><angle>63.14</angle><scale>(0.901,1,0.901)</scale></li>
+            <li><tick>60</tick><offset>(0.04863,0,-0.02340)</offset><angle>52.62</angle><scale>(0.917,1,0.917)</scale></li>
+            <li><tick>64</tick><offset>(0.04320,0,-0.01911)</offset><angle>42.09</angle><scale>(0.934,1,0.934)</scale></li>
+            <li><tick>68</tick><offset>(0.03777,0,-0.01482)</offset><angle>31.57</angle><scale>(0.95,1,0.95)</scale></li>
+            <li><tick>72</tick><offset>(0.03234,0,-0.01053)</offset><angle>21.04</angle><scale>(0.967,1,0.967)</scale></li>
+            <li><tick>76</tick><offset>(0.02691,0,-0.00624)</offset><angle>10.52</angle><scale>(0.983,1,0.983)</scale></li>
+            <li><tick>80</tick><offset>(0.02148,0,-0.00195)</offset></li>
+            <li><tick>88</tick><offset>(0.02148,0,-0.00195)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -1096,13 +1116,13 @@
         <key>Cosmos_LegFrontLeftMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.361, 0.4983)</pivot>
+          <pivot>(0.36133, 0.49805)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>16</tick><offset>(0.0065,0,0.0013)</offset><angle>6.43</angle><scale>(1.003,1,1.003)</scale></li>
-            <li><tick>24</tick><offset>(0.0065,0,0.0013)</offset><angle>6.43</angle><scale>(1.003,1,1.003)</scale></li>
-            <li><tick>36</tick><offset>(0.0051,0,0.001)</offset><angle>-16.04</angle><scale>(1.002,1,1.002)</scale></li>
-            <li><tick>44</tick><offset>(0.0042,0,0.0008)</offset><angle>-16.04</angle><scale>(1.002,1,1.002)</scale></li>
+            <li><tick>16</tick><angle>6.43</angle><scale>(1.003,1,1.003)</scale></li>
+            <li><tick>24</tick><angle>6.43</angle><scale>(1.003,1,1.003)</scale></li>
+            <li><tick>36</tick><angle>-16.04</angle><scale>(1.002,1,1.002)</scale></li>
+            <li><tick>44</tick><angle>-16.04</angle><scale>(1.002,1,1.002)</scale></li>
             <li><tick>80</tick></li>
             <li><tick>88</tick></li>
           </keyframes>
@@ -1112,13 +1132,13 @@
         <key>Cosmos_LegFrontLeftLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.3627, 0.402)</pivot>
+          <pivot>(0.36133, 0.40430)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>16</tick><offset>(0.0154,0,-0.0151)</offset><angle>-38.09</angle><scale>(1.071,1,1.071)</scale></li>
-            <li><tick>24</tick><offset>(0.0154,0,-0.0151)</offset><angle>-38.09</angle><scale>(1.071,1,1.071)</scale></li>
-            <li><tick>36</tick><offset>(0.0121,0,-0.0119)</offset><angle>-35.14</angle><scale>(1.056,1,1.056)</scale></li>
-            <li><tick>44</tick><offset>(0.0099,0,-0.0097)</offset><angle>-35.14</angle><scale>(1.046,1,1.046)</scale></li>
+            <li><tick>16</tick><angle>-38.09</angle><scale>(1.071,1,1.071)</scale></li>
+            <li><tick>24</tick><angle>-38.09</angle><scale>(1.071,1,1.071)</scale></li>
+            <li><tick>36</tick><angle>-35.14</angle><scale>(1.056,1,1.056)</scale></li>
+            <li><tick>44</tick><angle>-35.14</angle><scale>(1.046,1,1.046)</scale></li>
             <li><tick>80</tick></li>
             <li><tick>88</tick></li>
           </keyframes>
@@ -1128,18 +1148,18 @@
         <key>Cosmos_Neck</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4765, 0.6423)</pivot>
+          <pivot>(0.4746, 0.6350)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>16</tick><offset>(-0.0088,0,-0.0014)</offset><angle>22.87</angle></li>
-            <li><tick>24</tick><offset>(-0.0029,0,0.0067)</offset><angle>22.87</angle></li>
-            <li><tick>28</tick><offset>(0.0225,0,0.0015)</offset><angle>17.98</angle></li>
-            <li><tick>32</tick><offset>(0.0377,0,-0.0226)</offset><angle>13.11</angle></li>
-            <li><tick>40</tick><offset>(0.0464,0,-0.0275)</offset><angle>32.47</angle></li>
-            <li><tick>48</tick><offset>(0.0404,0,-0.0157)</offset><angle>25.98</angle></li>
-            <li><tick>56</tick><offset>(0.0318,0,-0.0066)</offset><angle>19.48</angle></li>
-            <li><tick>64</tick><offset>(0.0216,0,-0.0009)</offset><angle>12.99</angle></li>
-            <li><tick>72</tick><offset>(0.0106,0,0.0013)</offset><angle>6.49</angle></li>
+            <li><tick>16</tick><offset>(-0.00386,0,-0.00061)</offset><angle>22.87</angle></li>
+            <li><tick>24</tick><offset>(-0.00155,0,0.00358)</offset><angle>22.87</angle></li>
+            <li><tick>28</tick><offset>(0.00390,0,0.00026)</offset><angle>17.98</angle></li>
+            <li><tick>32</tick><offset>(0.00335,0,-0.00201)</offset><angle>13.11</angle></li>
+            <li><tick>40</tick><offset>(0.00336,0,-0.00199)</offset><angle>32.47</angle></li>
+            <li><tick>48</tick><offset>(0.00364,0,-0.00141)</offset><angle>25.98</angle></li>
+            <li><tick>56</tick><offset>(0.00382,0,-0.00079)</offset><angle>19.48</angle></li>
+            <li><tick>64</tick><offset>(0.00390,0,-0.00016)</offset><angle>12.99</angle></li>
+            <li><tick>72</tick><offset>(0.00388,0,0.00048)</offset><angle>6.49</angle></li>
             <li><tick>80</tick></li>
             <li><tick>88</tick></li>
           </keyframes>
@@ -1149,17 +1169,17 @@
         <key>Cosmos_Head</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4886, 0.6656)</pivot>
+          <pivot>(0.4890, 0.6699)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>16</tick><offset>(0.033,0,0.0001)</offset><angle>25.06</angle></li>
-            <li><tick>24</tick><offset>(0.0495,0,0.0002)</offset><angle>25.06</angle></li>
-            <li><tick>28</tick><offset>(0.069,0,0.008)</offset><angle>7.51</angle><scale>(1.159,1,1.174)</scale></li>
-            <li><tick>32</tick><offset>(0.0757,0,0.0114)</offset><angle>-10.03</angle><scale>(1.171,1,1.231)</scale></li>
-            <li><tick>40</tick><offset>(0.0768,0,0.0137)</offset><angle>-21.38</angle><scale>(1.175,1,1.33)</scale></li>
-            <li><tick>48</tick><offset>(0.0613,0,0.0125)</offset><angle>-17.1</angle><scale>(1.172,1,1.237)</scale></li>
-            <li><tick>56</tick><offset>(0.0467,0,0.0112)</offset><angle>-12.83</angle><scale>(1.15,1,1.141)</scale></li>
-            <li><tick>60</tick><offset>(0.033,0,0.0001)</offset><angle>-10.69</angle></li>
+            <li><tick>16</tick><offset>(0.00293,0,0.00001)</offset><angle>25.06</angle></li>
+            <li><tick>24</tick><offset>(0.00293,0,0.00001)</offset><angle>25.06</angle></li>
+            <li><tick>28</tick><offset>(0.00291,0,0.00034)</offset><angle>7.51</angle><scale>(1.159,1,1.174)</scale></li>
+            <li><tick>32</tick><offset>(0.00290,0,0.00044)</offset><angle>-10.03</angle><scale>(1.171,1,1.231)</scale></li>
+            <li><tick>40</tick><offset>(0.00288,0,0.00051)</offset><angle>-21.38</angle><scale>(1.175,1,1.33)</scale></li>
+            <li><tick>48</tick><offset>(0.00287,0,0.00059)</offset><angle>-17.1</angle><scale>(1.172,1,1.237)</scale></li>
+            <li><tick>56</tick><offset>(0.00285,0,0.00068)</offset><angle>-12.83</angle><scale>(1.15,1,1.141)</scale></li>
+            <li><tick>60</tick><offset>(0.00293,0,0.00001)</offset><angle>-10.69</angle></li>
             <li><tick>80</tick></li>
             <li><tick>88</tick></li>
           </keyframes>
@@ -1215,18 +1235,18 @@
         <key>Cosmos_LegBackLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4084, 0.5689)</pivot>
+          <pivot>(0.40625, 0.56250)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>8</tick><offset>(0.0236,0,-0.0311)</offset><angle>44.23</angle></li>
-            <li><tick>12</tick><offset>(0.0321,0,-0.0507)</offset><angle>70.37</angle></li>
-            <li><tick>20</tick><offset>(0.0422,0,-0.098)</offset><angle>130.71</angle></li>
-            <li><tick>24</tick><offset>(0.0437,0,-0.1144)</offset><angle>160.11</angle></li>
-            <li><tick>28</tick><offset>(0.0437,0,-0.1144)</offset><angle>160.12</angle></li>
-            <li><tick>32</tick><offset>(0.0446,0,-0.0835)</offset><angle>114.87</angle></li>
-            <li><tick>36</tick><offset>(0.0345,0,-0.0215)</offset><angle>31.47</angle></li>
-            <li><tick>40</tick><angle>-19.46</angle></li>
-            <li><tick>62</tick><angle>-19.5</angle></li>
+            <li><tick>0</tick><offset>(0.01367,0,0.00195)</offset></li>
+            <li><tick>8</tick><offset>(0.01943,0,-0.04997)</offset><angle>44.23</angle></li>
+            <li><tick>12</tick><offset>(0.02231,0,-0.07593)</offset><angle>70.37</angle></li>
+            <li><tick>20</tick><offset>(0.02807,0,-0.12785)</offset><angle>130.71</angle></li>
+            <li><tick>24</tick><offset>(0.02807,0,-0.16925)</offset><angle>160.11</angle></li>
+            <li><tick>28</tick><offset>(0.02807,0,-0.16925)</offset><angle>160.12</angle></li>
+            <li><tick>32</tick><offset>(0.02497,0,-0.12725)</offset><angle>114.87</angle></li>
+            <li><tick>36</tick><offset>(0.01877,0,-0.04315)</offset><angle>31.47</angle></li>
+            <li><tick>40</tick><offset>(0.01257,0,0.04095)</offset><angle>-19.46</angle></li>
+            <li><tick>62</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.5</angle></li>
           </keyframes>
         </value>
       </li>
@@ -1234,16 +1254,16 @@
         <key>Cosmos_LegBackLeftMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.3992, 0.4958)</pivot>
+          <pivot>(0.39844, 0.49609)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>8</tick><offset>(0.0029,0,-0.0048)</offset><angle>-60.55</angle></li>
-            <li><tick>12</tick><offset>(0.0055,0,-0.0021)</offset><angle>-85.78</angle></li>
-            <li><tick>20</tick><offset>(0.013,0,0.0134)</offset><angle>-126.1</angle></li>
-            <li><tick>24</tick><offset>(0.013,0,0.0134)</offset><angle>-148.88</angle></li>
-            <li><tick>28</tick><offset>(0.013,0,0.0134)</offset><angle>-148.88</angle></li>
-            <li><tick>32</tick><offset>(0.0089,0,-0.0008)</offset><angle>-119.43</angle></li>
-            <li><tick>36</tick><offset>(0.0036,0,-0.006)</offset><angle>-36.34</angle></li>
+            <li><tick>8</tick><angle>-60.55</angle></li>
+            <li><tick>12</tick><angle>-85.78</angle></li>
+            <li><tick>20</tick><angle>-126.1</angle></li>
+            <li><tick>24</tick><angle>-148.88</angle></li>
+            <li><tick>28</tick><angle>-148.88</angle></li>
+            <li><tick>32</tick><angle>-119.43</angle></li>
+            <li><tick>36</tick><angle>-36.34</angle></li>
             <li><tick>40</tick><angle>28.28</angle></li>
             <li><tick>62</tick><angle>28.33</angle></li>
           </keyframes>
@@ -1253,14 +1273,14 @@
         <key>Cosmos_LegBackLeftLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.41, 0.4153)</pivot>
+          <pivot>(0.41211, 0.41797)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>8</tick><offset>(0.0008,0,-0.0025)</offset><angle>16.32</angle></li>
-            <li><tick>12</tick><offset>(0.0016,0,-0.0045)</offset><angle>15.41</angle></li>
-            <li><tick>20</tick><offset>(0.0037,0,-0.0102)</offset><angle>-4.61</angle></li>
-            <li><tick>28</tick><offset>(0.0037,0,-0.0102)</offset><angle>-4.61</angle></li>
-            <li><tick>36</tick><offset>(0.0011,0,-0.0031)</offset><angle>20.41</angle></li>
+            <li><tick>8</tick><angle>16.32</angle></li>
+            <li><tick>12</tick><angle>15.41</angle></li>
+            <li><tick>20</tick><angle>-4.61</angle></li>
+            <li><tick>28</tick><angle>-4.61</angle></li>
+            <li><tick>36</tick><angle>20.41</angle></li>
             <li><tick>40</tick><angle>17.28</angle></li>
             <li><tick>62</tick><angle>17.28</angle></li>
           </keyframes>
@@ -1270,15 +1290,16 @@
         <key>Cosmos_LegBackRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5346, 0.6046)</pivot>
+          <pivot>(0.53711, 0.59961)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>20</tick><offset>(0.0114,0,-0.1473)</offset><angle>-157.41</angle><scale>(0.693,1,0.693)</scale></li>
-            <li><tick>28</tick><offset>(0.0114,0,-0.1473)</offset><angle>-157.41</angle><scale>(0.57,1,0.57)</scale></li>
-            <li><tick>32</tick><offset>(0.0037,0,-0.1194)</offset><angle>-144.01</angle><scale>(0.508,1,0.508)</scale></li>
-            <li><tick>36</tick><offset>(-0.0111,0,-0.0864)</offset><angle>-38.57</angle><scale>(0.447,1,0.447)</scale></li>
-            <li><tick>40</tick><offset>(0,0,-0.0001)</offset><angle>-0.02</angle></li>
-            <li><tick>62</tick></li>
+            <li><tick>0</tick><offset>(-0.00781,0,-0.01367)</offset></li>
+            <li><tick>20</tick><offset>(0.00659,0,-0.14347)</offset><angle>-157.41</angle><scale>(0.693,1,0.693)</scale></li>
+            <li><tick>24</tick><offset>(0.00659,0,-0.18487)</offset><angle>-157.410</angle><scale>(0.6315,1,0.6315)</scale></li>
+            <li><tick>28</tick><offset>(0.00659,0,-0.18487)</offset><angle>-157.41</angle><scale>(0.57,1,0.57)</scale></li>
+            <li><tick>32</tick><offset>(0.00349,0,-0.14287)</offset><angle>-144.01</angle><scale>(0.508,1,0.508)</scale></li>
+            <li><tick>36</tick><offset>(-0.00271,0,-0.05877)</offset><angle>-38.57</angle><scale>(0.447,1,0.447)</scale></li>
+            <li><tick>40</tick><offset>(-0.00891,0,0.02533)</offset><angle>-0.02</angle></li>
+            <li><tick>62</tick><offset>(-0.00891,0,0.02543)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -1286,15 +1307,15 @@
         <key>Cosmos_LegBackRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5512, 0.5373)</pivot>
+          <pivot>(0.55078, 0.54102)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>4</tick><offset>(-0.0057,0,0.0038)</offset><angle>57.93</angle><scale>(1.279,1,1.279)</scale></li>
-            <li><tick>12</tick><offset>(-0.0011,0,-0.0027)</offset><angle>104.03</angle><scale>(1.433,1,1.433)</scale></li>
-            <li><tick>20</tick><offset>(0.0046,0,-0.038)</offset><angle>165.08</angle><scale>(1.587,1,1.587)</scale></li>
-            <li><tick>28</tick><offset>(0.0046,0,-0.038)</offset><angle>165.08</angle><scale>(1.741,1,1.741)</scale></li>
-            <li><tick>32</tick><offset>(-0.0018,0,-0.013)</offset><angle>151.68</angle><scale>(1.818,1,1.818)</scale></li>
-            <li><tick>36</tick><offset>(-0.0482,0,0.028)</offset><angle>30.55</angle><scale>(1.895,1,1.895)</scale></li>
+            <li><tick>4</tick><angle>57.93</angle><scale>(1.279,1,1.279)</scale></li>
+            <li><tick>12</tick><angle>104.03</angle><scale>(1.433,1,1.433)</scale></li>
+            <li><tick>20</tick><angle>165.08</angle><scale>(1.587,1,1.587)</scale></li>
+            <li><tick>28</tick><angle>165.08</angle><scale>(1.741,1,1.741)</scale></li>
+            <li><tick>32</tick><angle>151.68</angle><scale>(1.818,1,1.818)</scale></li>
+            <li><tick>36</tick><angle>30.55</angle><scale>(1.895,1,1.895)</scale></li>
             <li><tick>40</tick><angle>0.02</angle><scale>(1.001,1,1.001)</scale></li>
             <li><tick>62</tick></li>
           </keyframes>
@@ -1304,14 +1325,14 @@
         <key>Cosmos_LegBackRightLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5553, 0.4535)</pivot>
+          <pivot>(0.54883, 0.45312)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>4</tick><offset>(0.0018,0,0.01)</offset><angle>-18.41</angle><scale>(1.021,1,1.021)</scale></li>
-            <li><tick>12</tick><offset>(-0.0003,0,-0.0048)</offset><angle>38.71</angle><scale>(1.063,1,1.063)</scale></li>
-            <li><tick>20</tick><offset>(-0.0068,0,-0.0253)</offset><angle>-7.66</angle><scale>(1.106,1,1.106)</scale></li>
-            <li><tick>32</tick><offset>(-0.0068,0,-0.0255)</offset><angle>-7.66</angle><scale>(1.169,1,1.169)</scale></li>
-            <li><tick>36</tick><offset>(-0.0011,0,0.0142)</offset><angle>12.81</angle><scale>(1.19,1,1.19)</scale></li>
+            <li><tick>4</tick><angle>-18.41</angle><scale>(1.021,1,1.021)</scale></li>
+            <li><tick>12</tick><angle>38.71</angle><scale>(1.063,1,1.063)</scale></li>
+            <li><tick>20</tick><angle>-7.66</angle><scale>(1.106,1,1.106)</scale></li>
+            <li><tick>32</tick><angle>-7.66</angle><scale>(1.169,1,1.169)</scale></li>
+            <li><tick>36</tick><angle>12.81</angle><scale>(1.19,1,1.19)</scale></li>
             <li><tick>40</tick></li>
             <li><tick>62</tick></li>
           </keyframes>
@@ -1321,16 +1342,16 @@
         <key>Cosmos_LegFrontRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5618, 0.5352)</pivot>
+          <pivot>(0.58203, 0.54492)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>20</tick><offset>(-0.0108,0,-0.0548)</offset><angle>35.28</angle></li>
-            <li><tick>24</tick><offset>(-0.0242,0,-0.095)</offset><angle>-21.09</angle></li>
-            <li><tick>28</tick><offset>(-0.0242,0,-0.0951)</offset><angle>-21.1</angle></li>
-            <li><tick>32</tick><offset>(-0.0261,0,-0.0539)</offset><angle>13.55</angle></li>
-            <li><tick>36</tick><offset>(-0.0298,0,0.0283)</offset><angle>82.89</angle></li>
-            <li><tick>40</tick><offset>(-0.0037,0,0.0817)</offset><angle>152.22</angle></li>
-            <li><tick>62</tick><offset>(-0.0037,0,0.0817)</offset><angle>152.28</angle></li>
+            <li><tick>0</tick><offset>(-0.04492,0,-0.00195)</offset></li>
+            <li><tick>20</tick><offset>(-0.03052,0,-0.13175)</offset><angle>35.28</angle></li>
+            <li><tick>24</tick><offset>(-0.03052,0,-0.17315)</offset><angle>-21.09</angle></li>
+            <li><tick>28</tick><offset>(-0.03052,0,-0.17315)</offset><angle>-21.1</angle></li>
+            <li><tick>32</tick><offset>(-0.03362,0,-0.13115)</offset><angle>13.55</angle></li>
+            <li><tick>36</tick><offset>(-0.03982,0,-0.04705)</offset><angle>82.89</angle></li>
+            <li><tick>40</tick><offset>(-0.04602,0,0.03705)</offset><angle>152.22</angle></li>
+            <li><tick>62</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.28</angle></li>
           </keyframes>
         </value>
       </li>
@@ -1338,19 +1359,19 @@
         <key>Cosmos_LegFrontRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.6151, 0.5243)</pivot>
+          <pivot>(0.60938, 0.52344)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>4</tick><offset>(0.0162,0,0.0117)</offset><angle>-2.09</angle></li>
-            <li><tick>8</tick><offset>(0.0269,0,0.0287)</offset><angle>-4.17</angle></li>
-            <li><tick>12</tick><offset>(0.0306,0,0.0485)</offset><angle>-6.26</angle></li>
-            <li><tick>16</tick><offset>(0.0266,0,0.0681)</offset><angle>-8.34</angle></li>
-            <li><tick>20</tick><offset>(0.0157,0,0.0845)</offset><angle>-10.42</angle></li>
-            <li><tick>24</tick><offset>(0.0157,0,0.0845)</offset><angle>19.66</angle></li>
-            <li><tick>28</tick><offset>(0.0157,0,0.0845)</offset><angle>19.67</angle></li>
-            <li><tick>32</tick><offset>(0.0138,0,0.0885)</offset><angle>-16.28</angle></li>
-            <li><tick>40</tick><offset>(0.0053,0,0.103)</offset><angle>-160.16</angle></li>
-            <li><tick>62</tick><offset>(0.0053,0,0.103)</offset><angle>-160.22</angle></li>
+            <li><tick>4</tick><angle>-2.09</angle></li>
+            <li><tick>8</tick><angle>-4.17</angle></li>
+            <li><tick>12</tick><angle>-6.26</angle></li>
+            <li><tick>16</tick><angle>-8.34</angle></li>
+            <li><tick>20</tick><angle>-10.42</angle></li>
+            <li><tick>24</tick><angle>19.66</angle></li>
+            <li><tick>28</tick><angle>19.67</angle></li>
+            <li><tick>32</tick><angle>-16.28</angle></li>
+            <li><tick>40</tick><angle>-160.16</angle></li>
+            <li><tick>62</tick><angle>-160.22</angle></li>
           </keyframes>
         </value>
       </li>
@@ -1358,7 +1379,7 @@
         <key>Cosmos_LegFrontRightLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.619, 0.4258)</pivot>
+          <pivot>(0.62109, 0.42383)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>20</tick><angle>-33.04</angle></li>
@@ -1374,20 +1395,20 @@
         <key>Cosmos_LegFrontLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4034, 0.5606)</pivot>
+          <pivot>(0.40039, 0.56836)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>4</tick><offset>(-0.0114,0,-0.0182)</offset><angle>10.72</angle></li>
-            <li><tick>8</tick><offset>(-0.0196,0,-0.0328)</offset><angle>21.44</angle></li>
-            <li><tick>12</tick><offset>(-0.0237,0,-0.0452)</offset><angle>32.16</angle></li>
-            <li><tick>16</tick><offset>(-0.0231,0,-0.0565)</offset><angle>42.87</angle></li>
-            <li><tick>20</tick><offset>(-0.0178,0,-0.0683)</offset><angle>53.61</angle></li>
-            <li><tick>24</tick><offset>(0.0171,0,-0.0928)</offset><angle>99.02</angle></li>
-            <li><tick>28</tick><offset>(0.0171,0,-0.0928)</offset><angle>99.03</angle></li>
-            <li><tick>32</tick><offset>(0.0278,0,-0.0744)</offset><angle>68.29</angle></li>
-            <li><tick>36</tick><offset>(0.0099,0,-0.01)</offset><angle>12.47</angle></li>
-            <li><tick>40</tick><angle>-37.63</angle></li>
-            <li><tick>62</tick><angle>-37.67</angle></li>
+            <li><tick>0</tick><offset>(0.02148,0,-0.00195)</offset></li>
+            <li><tick>4</tick><offset>(0.02436,0,-0.02791)</offset><angle>10.72</angle></li>
+            <li><tick>8</tick><offset>(0.02724,0,-0.05387)</offset><angle>21.44</angle></li>
+            <li><tick>12</tick><offset>(0.03012,0,-0.07983)</offset><angle>32.16</angle></li>
+            <li><tick>16</tick><offset>(0.03300,0,-0.10579)</offset><angle>42.87</angle></li>
+            <li><tick>20</tick><offset>(0.03588,0,-0.13175)</offset><angle>53.61</angle></li>
+            <li><tick>24</tick><offset>(0.03588,0,-0.17315)</offset><angle>99.02</angle></li>
+            <li><tick>28</tick><offset>(0.03588,0,-0.17315)</offset><angle>99.03</angle></li>
+            <li><tick>32</tick><offset>(0.03278,0,-0.13115)</offset><angle>68.29</angle></li>
+            <li><tick>36</tick><offset>(0.02658,0,-0.04705)</offset><angle>12.47</angle></li>
+            <li><tick>40</tick><offset>(0.02038,0,0.03705)</offset><angle>-37.63</angle></li>
+            <li><tick>62</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.67</angle></li>
           </keyframes>
         </value>
       </li>
@@ -1395,14 +1416,14 @@
         <key>Cosmos_LegFrontLeftMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.361, 0.4983)</pivot>
+          <pivot>(0.36133, 0.49805)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>20</tick><offset>(-0.0001,0,-0.0057)</offset><angle>-91.12</angle></li>
-            <li><tick>24</tick><offset>(-0.0001,0,-0.0068)</offset><angle>-125.48</angle></li>
-            <li><tick>28</tick><offset>(-0.0001,0,-0.008)</offset><angle>-125.49</angle></li>
-            <li><tick>32</tick><offset>(-0.0001,0,-0.0091)</offset><angle>-90.48</angle></li>
-            <li><tick>36</tick><offset>(-0.0001,0,-0.0065)</offset><angle>-12.08</angle></li>
+            <li><tick>20</tick><angle>-91.12</angle></li>
+            <li><tick>24</tick><angle>-125.48</angle></li>
+            <li><tick>28</tick><angle>-125.49</angle></li>
+            <li><tick>32</tick><angle>-90.48</angle></li>
+            <li><tick>36</tick><angle>-12.08</angle></li>
             <li><tick>40</tick><angle>69.1</angle></li>
             <li><tick>62</tick><angle>69.17</angle></li>
           </keyframes>
@@ -1412,18 +1433,18 @@
         <key>Cosmos_LegFrontLeftLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.3627, 0.402)</pivot>
+          <pivot>(0.36133, 0.40430)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>8</tick><offset>(0.0132,0,0.0021)</offset><angle>15</angle></li>
-            <li><tick>12</tick><offset>(0.0116,0,0.0011)</offset><angle>23.2</angle></li>
-            <li><tick>20</tick><offset>(-0.0082,0,-0.0049)</offset><angle>40.98</angle></li>
-            <li><tick>24</tick><offset>(-0.0154,0,-0.0115)</offset><angle>46.2</angle></li>
-            <li><tick>28</tick><offset>(-0.0154,0,-0.0115)</offset><angle>46.2</angle></li>
-            <li><tick>32</tick><offset>(-0.0031,0,-0.0001)</offset><angle>40.54</angle></li>
-            <li><tick>36</tick><offset>(0.001,0,0.0189)</offset><angle>-1.54</angle></li>
-            <li><tick>40</tick><offset>(-0.0066,0,0.0109)</offset><angle>-32.6</angle></li>
-            <li><tick>62</tick><offset>(-0.0066,0,0.0109)</offset><angle>-32.63</angle></li>
+            <li><tick>8</tick><angle>15</angle></li>
+            <li><tick>12</tick><angle>23.2</angle></li>
+            <li><tick>20</tick><angle>40.98</angle></li>
+            <li><tick>24</tick><angle>46.2</angle></li>
+            <li><tick>28</tick><angle>46.2</angle></li>
+            <li><tick>32</tick><angle>40.54</angle></li>
+            <li><tick>36</tick><angle>-1.54</angle></li>
+            <li><tick>40</tick><angle>-32.6</angle></li>
+            <li><tick>62</tick><angle>-32.63</angle></li>
           </keyframes>
         </value>
       </li>
@@ -1431,20 +1452,20 @@
         <key>Cosmos_Neck</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4765, 0.6423)</pivot>
+          <pivot>(0.4746, 0.6350)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>4</tick><offset>(0.0002,0,0.0037)</offset><angle>-4.82</angle><scale>(0.987,1,1.015)</scale></li>
-            <li><tick>12</tick><offset>(0.0006,0,0.0123)</offset><angle>-13.41</angle><scale>(0.979,1,1.032)</scale></li>
-            <li><tick>20</tick><offset>(0.0009,0,0.023)</offset><angle>-20.31</angle><scale>(0.986,1,1.031)</scale></li>
-            <li><tick>24</tick><offset>(0.001,0,0.0296)</offset><angle>-23.11</angle><scale>(0.991,1,1.024)</scale></li>
-            <li><tick>28</tick><offset>(0.001,0,0.0296)</offset><angle>-25.09</angle><scale>(0.996,1,1.011)</scale></li>
-            <li><tick>32</tick><offset>(0.0006,0,0.0387)</offset><angle>-27.09</angle><scale>(0.999,1,1.003)</scale></li>
-            <li><tick>36</tick><offset>(0,0,0.0571)</offset><angle>-29.01</angle></li>
-            <li><tick>40</tick><offset>(-0.0003,0,0.0212)</offset><angle>-31.61</angle><scale>(1,1,1.001)</scale></li>
-            <li><tick>48</tick><offset>(-0.0003,0,0.0212)</offset><angle>-31.61</angle><scale>(1.478,1,1.479)</scale></li>
-            <li><tick>52</tick><offset>(-0.0003,0,0.0212)</offset><angle>-31.61</angle><scale>(1.597,1,1.599)</scale></li>
-            <li><tick>62</tick><offset>(-0.0003,0,0.0212)</offset><angle>-31.61</angle><scale>(1.597,1,1.599)</scale></li>
+            <li><tick>12</tick><offset>(0.00019,0,0.00390)</offset><angle>-13.41</angle><scale>(0.979,1,1.032)</scale></li>
+            <li><tick>20</tick><offset>(0.00015,0,0.00390)</offset><angle>-20.31</angle><scale>(0.986,1,1.031)</scale></li>
+            <li><tick>24</tick><offset>(0.00013,0,0.00390)</offset><angle>-23.11</angle><scale>(0.991,1,1.024)</scale></li>
+            <li><tick>28</tick><offset>(0.00013,0,0.00390)</offset><angle>-25.09</angle><scale>(0.996,1,1.011)</scale></li>
+            <li><tick>32</tick><offset>(0.00006,0,0.00391)</offset><angle>-27.09</angle><scale>(0.999,1,1.003)</scale></li>
+            <li><tick>36</tick><offset>(0.00000,0,0.00391)</offset><angle>-29.01</angle></li>
+            <li><tick>40</tick><offset>(-0.00006,0,0.00391)</offset><angle>-31.61</angle><scale>(1,1,1.001)</scale></li>
+            <li><tick>48</tick><offset>(-0.00006,0,0.00391)</offset><angle>-31.61</angle><scale>(1.478,1,1.479)</scale></li>
+            <li><tick>52</tick><offset>(-0.00006,0,0.00391)</offset><angle>-31.61</angle><scale>(1.597,1,1.599)</scale></li>
+            <li><tick>62</tick><offset>(-0.00006,0,0.00391)</offset><angle>-31.61</angle><scale>(1.597,1,1.599)</scale></li>
           </keyframes>
         </value>
       </li>
@@ -1452,19 +1473,19 @@
         <key>Cosmos_Head</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4886, 0.6656)</pivot>
+          <pivot>(0.4890, 0.6699)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>8</tick><offset>(-0.0029,0,-0.0053)</offset><angle>6.52</angle><scale>(0.999,1,1)</scale></li>
-            <li><tick>12</tick><offset>(-0.0041,0,-0.0076)</offset><angle>9.22</angle><scale>(0.821,1,1.174)</scale></li>
-            <li><tick>20</tick><offset>(-0.0072,0,-0.0142)</offset><angle>13.31</angle><scale>(0.702,1,1.306)</scale></li>
-            <li><tick>24</tick><offset>(-0.0093,0,-0.0186)</offset><angle>14.7</angle><scale>(0.646,1,1.369)</scale></li>
-            <li><tick>28</tick><offset>(-0.009,0,-0.0183)</offset><angle>16.79</angle><scale>(0.648,1,1.359)</scale></li>
-            <li><tick>32</tick><offset>(-0.0051,0,-0.0108)</offset><angle>18.57</angle><scale>(0.64,1,1.356)</scale></li>
-            <li><tick>36</tick><offset>(0.003,0,0.0046)</offset><angle>20.02</angle><scale>(0.624,1,1.356)</scale></li>
-            <li><tick>40</tick><offset>(0.0048,0,0.0056)</offset><angle>28.86</angle><scale>(0.86,1,1.095)</scale></li>
-            <li><tick>44</tick><offset>(0.0036,0,0.005)</offset><angle>28.87</angle><scale>(0.867,1,1.135)</scale></li>
-            <li><tick>62</tick><offset>(-0.0039,0,0.0041)</offset><angle>28.87</angle><scale>(0.928,1,1.33)</scale></li>
+            <li><tick>8</tick><offset>(-0.00141,0,-0.00257)</offset><angle>6.52</angle><scale>(0.999,1,1)</scale></li>
+            <li><tick>12</tick><offset>(-0.00139,0,-0.00258)</offset><angle>9.22</angle><scale>(0.821,1,1.174)</scale></li>
+            <li><tick>20</tick><offset>(-0.00132,0,-0.00261)</offset><angle>13.31</angle><scale>(0.702,1,1.306)</scale></li>
+            <li><tick>24</tick><offset>(-0.00131,0,-0.00262)</offset><angle>14.7</angle><scale>(0.646,1,1.369)</scale></li>
+            <li><tick>28</tick><offset>(-0.00129,0,-0.00263)</offset><angle>16.79</angle><scale>(0.648,1,1.359)</scale></li>
+            <li><tick>32</tick><offset>(-0.00125,0,-0.00265)</offset><angle>18.57</angle><scale>(0.64,1,1.356)</scale></li>
+            <li><tick>36</tick><offset>(0.00160,0,0.00245)</offset><angle>20.02</angle><scale>(0.624,1,1.356)</scale></li>
+            <li><tick>40</tick><offset>(0.00191,0,0.00222)</offset><angle>28.86</angle><scale>(0.86,1,1.095)</scale></li>
+            <li><tick>44</tick><offset>(0.00171,0,0.00238)</offset><angle>28.87</angle><scale>(0.867,1,1.135)</scale></li>
+            <li><tick>62</tick><offset>(-0.00202,0,0.00212)</offset><angle>28.87</angle><scale>(0.928,1,1.33)</scale></li>
           </keyframes>
         </value>
       </li>
@@ -1549,17 +1570,32 @@
         <key>Cosmos_LegBackLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4084, 0.5689)</pivot>
+          <pivot>(0.40625, 0.56250)</pivot>
           <keyframes>
-            <li><tick>0</tick><angle>-19.5</angle></li>
-            <li><tick>28</tick><offset>(0.0178,0,0.0254)</offset><angle>-19.5</angle></li>
-            <li><tick>36</tick><offset>(0.0178,0,0.0254)</offset><angle>-19.5</angle></li>
-            <li><tick>80</tick><angle>-19.5</angle></li>
-            <li><tick>96</tick><offset>(-0.0147,0,0.0305)</offset><angle>-19.5</angle></li>
-            <li><tick>100</tick><offset>(-0.0165,0,0.0343)</offset><angle>-19.5</angle></li>
-            <li><tick>112</tick><offset>(-0.0165,0,0.0343)</offset><angle>-19.5</angle></li>
-            <li><tick>116</tick><offset>(-0.0157,0,0.0327)</offset><angle>-19.5</angle></li>
-            <li><tick>156</tick><angle>-19.5</angle></li>
+            <li><tick>0</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.5</angle></li>
+            <li><tick>16</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>24</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>28</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.5</angle></li>
+            <li><tick>36</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.5</angle></li>
+            <li><tick>44</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>48</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>52</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>56</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>60</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>64</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>68</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>80</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.5</angle></li>
+            <li><tick>88</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>92</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>96</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.5</angle></li>
+            <li><tick>100</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.5</angle></li>
+            <li><tick>104</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>112</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.5</angle></li>
+            <li><tick>116</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.5</angle></li>
+            <li><tick>136</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>140</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>144</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.500</angle></li>
+            <li><tick>156</tick><offset>(0.01257,0,0.04105)</offset><angle>-19.5</angle></li>
           </keyframes>
         </value>
       </li>
@@ -1567,16 +1603,16 @@
         <key>Cosmos_LegBackLeftMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.3992, 0.4958)</pivot>
+          <pivot>(0.39844, 0.49609)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>28.33</angle></li>
             <li><tick>28</tick><angle>47.12</angle></li>
             <li><tick>36</tick><angle>47.12</angle></li>
             <li><tick>80</tick><angle>28.33</angle></li>
-            <li><tick>96</tick><offset>(-0.0116,0,-0.0259)</offset><angle>14.62</angle></li>
-            <li><tick>100</tick><offset>(-0.013,0,-0.0291)</offset><angle>12.91</angle></li>
-            <li><tick>112</tick><offset>(-0.013,0,-0.0291)</offset><angle>12.91</angle></li>
-            <li><tick>116</tick><offset>(-0.0124,0,-0.0277)</offset><angle>13.64</angle></li>
+            <li><tick>96</tick><angle>14.62</angle></li>
+            <li><tick>100</tick><angle>12.91</angle></li>
+            <li><tick>112</tick><angle>12.91</angle></li>
+            <li><tick>116</tick><angle>13.64</angle></li>
             <li><tick>156</tick><angle>28.33</angle></li>
           </keyframes>
         </value>
@@ -1585,16 +1621,16 @@
         <key>Cosmos_LegBackLeftLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.41, 0.4153)</pivot>
+          <pivot>(0.41211, 0.41797)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>17.28</angle></li>
-            <li><tick>28</tick><offset>(0.002,0,-0.0188)</offset><angle>-1.51</angle></li>
-            <li><tick>36</tick><offset>(0.002,0,-0.0188)</offset><angle>-1.51</angle></li>
+            <li><tick>28</tick><angle>-1.51</angle></li>
+            <li><tick>36</tick><angle>-1.51</angle></li>
             <li><tick>80</tick><angle>17.28</angle></li>
-            <li><tick>96</tick><offset>(-0.0028,0,-0.0042)</offset><angle>31</angle></li>
-            <li><tick>100</tick><offset>(-0.0032,0,-0.0047)</offset><angle>32.71</angle></li>
-            <li><tick>112</tick><offset>(-0.0032,0,-0.0047)</offset><angle>32.71</angle></li>
-            <li><tick>116</tick><offset>(-0.003,0,-0.0045)</offset><angle>31.98</angle></li>
+            <li><tick>96</tick><angle>31</angle></li>
+            <li><tick>100</tick><angle>32.71</angle></li>
+            <li><tick>112</tick><angle>32.71</angle></li>
+            <li><tick>116</tick><angle>31.98</angle></li>
             <li><tick>156</tick><angle>17.28</angle></li>
           </keyframes>
         </value>
@@ -1603,17 +1639,32 @@
         <key>Cosmos_LegBackRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5346, 0.6046)</pivot>
+          <pivot>(0.53711, 0.59961)</pivot>
           <keyframes>
-            <li><tick>0</tick></li>
-            <li><tick>28</tick><offset>(-0.0216,0,-0.0343)</offset><angle>2.47</angle></li>
-            <li><tick>36</tick><offset>(-0.0216,0,-0.0343)</offset><angle>2.47</angle></li>
-            <li><tick>80</tick></li>
-            <li><tick>96</tick><offset>(-0.0347,0,-0.0134)</offset></li>
-            <li><tick>100</tick><offset>(-0.0391,0,-0.015)</offset></li>
-            <li><tick>112</tick><offset>(-0.0391,0,-0.015)</offset></li>
-            <li><tick>116</tick><offset>(-0.0372,0,-0.0143)</offset></li>
-            <li><tick>156</tick></li>
+            <li><tick>0</tick><offset>(-0.00891,0,0.02543)</offset></li>
+            <li><tick>16</tick><offset>(-0.00891,0,0.02543)</offset><angle>1.411</angle></li>
+            <li><tick>24</tick><offset>(-0.00891,0,0.02543)</offset><angle>2.117</angle></li>
+            <li><tick>28</tick><offset>(-0.00891,0,0.02543)</offset><angle>2.47</angle></li>
+            <li><tick>36</tick><offset>(-0.00891,0,0.02543)</offset><angle>2.47</angle></li>
+            <li><tick>44</tick><offset>(-0.00891,0,0.02543)</offset><angle>2.021</angle></li>
+            <li><tick>48</tick><offset>(-0.00891,0,0.02543)</offset><angle>1.796</angle></li>
+            <li><tick>52</tick><offset>(-0.00891,0,0.02543)</offset><angle>1.572</angle></li>
+            <li><tick>56</tick><offset>(-0.00891,0,0.02543)</offset><angle>1.347</angle></li>
+            <li><tick>60</tick><offset>(-0.00891,0,0.02543)</offset><angle>1.123</angle></li>
+            <li><tick>64</tick><offset>(-0.00891,0,0.02543)</offset><angle>0.898</angle></li>
+            <li><tick>68</tick><offset>(-0.00891,0,0.02543)</offset><angle>0.674</angle></li>
+            <li><tick>80</tick><offset>(-0.00891,0,0.02543)</offset></li>
+            <li><tick>88</tick><offset>(-0.00891,0,0.02543)</offset></li>
+            <li><tick>92</tick><offset>(-0.00891,0,0.02543)</offset></li>
+            <li><tick>96</tick><offset>(-0.00891,0,0.02543)</offset></li>
+            <li><tick>100</tick><offset>(-0.00891,0,0.02543)</offset></li>
+            <li><tick>104</tick><offset>(-0.00891,0,0.02543)</offset></li>
+            <li><tick>112</tick><offset>(-0.00891,0,0.02543)</offset></li>
+            <li><tick>116</tick><offset>(-0.00891,0,0.02543)</offset></li>
+            <li><tick>136</tick><offset>(-0.00891,0,0.02543)</offset></li>
+            <li><tick>140</tick><offset>(-0.00891,0,0.02543)</offset></li>
+            <li><tick>144</tick><offset>(-0.00891,0,0.02543)</offset></li>
+            <li><tick>156</tick><offset>(-0.00891,0,0.02543)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -1621,11 +1672,11 @@
         <key>Cosmos_LegBackRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5512, 0.5373)</pivot>
+          <pivot>(0.55078, 0.54102)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>28</tick><offset>(0.0011,0,0.0038)</offset><angle>8.63</angle></li>
-            <li><tick>36</tick><offset>(0.0011,0,0.0038)</offset><angle>8.63</angle></li>
+            <li><tick>28</tick><angle>8.63</angle></li>
+            <li><tick>36</tick><angle>8.63</angle></li>
             <li><tick>80</tick></li>
             <li><tick>100</tick><angle>-1.63</angle></li>
             <li><tick>156</tick></li>
@@ -1636,16 +1687,16 @@
         <key>Cosmos_LegBackRightLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5553, 0.4535)</pivot>
+          <pivot>(0.54883, 0.45312)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
-            <li><tick>28</tick><offset>(0.0115,0,0.0054)</offset><angle>-39.91</angle></li>
-            <li><tick>36</tick><offset>(0.0115,0,0.0054)</offset><angle>-39.91</angle></li>
+            <li><tick>28</tick><angle>-39.91</angle></li>
+            <li><tick>36</tick><angle>-39.91</angle></li>
             <li><tick>80</tick></li>
-            <li><tick>96</tick><offset>(0.0045,0,-0.0012)</offset><angle>-16.54</angle></li>
-            <li><tick>100</tick><offset>(0.005,0,-0.0014)</offset><angle>-18.6</angle></li>
-            <li><tick>112</tick><offset>(0.005,0,-0.0014)</offset><angle>-18.6</angle></li>
-            <li><tick>116</tick><offset>(0.0048,0,-0.0013)</offset><angle>-17.71</angle></li>
+            <li><tick>96</tick><angle>-16.54</angle></li>
+            <li><tick>100</tick><angle>-18.6</angle></li>
+            <li><tick>112</tick><angle>-18.6</angle></li>
+            <li><tick>116</tick><angle>-17.71</angle></li>
             <li><tick>156</tick></li>
           </keyframes>
         </value>
@@ -1654,14 +1705,32 @@
         <key>Cosmos_LegFrontRightUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5618, 0.5352)</pivot>
+          <pivot>(0.58203, 0.54492)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(-0.0037,0,0.0817)</offset><angle>152.28</angle></li>
-            <li><tick>80</tick><offset>(-0.0037,0,0.0817)</offset><angle>152.27</angle></li>
-            <li><tick>96</tick><offset>(-0.0344,0,0.0802)</offset><angle>111.41</angle></li>
-            <li><tick>100</tick><offset>(-0.0253,0,0.0722)</offset><angle>132.22</angle></li>
-            <li><tick>104</tick><offset>(-0.0245,0,0.0726)</offset><angle>132.96</angle></li>
-            <li><tick>156</tick><offset>(-0.0037,0,0.0817)</offset><angle>152.28</angle></li>
+            <li><tick>0</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.28</angle></li>
+            <li><tick>16</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.278</angle></li>
+            <li><tick>24</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.277</angle></li>
+            <li><tick>28</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.276</angle></li>
+            <li><tick>36</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.275</angle></li>
+            <li><tick>44</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.275</angle></li>
+            <li><tick>48</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.274</angle></li>
+            <li><tick>52</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.274</angle></li>
+            <li><tick>56</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.273</angle></li>
+            <li><tick>60</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.273</angle></li>
+            <li><tick>64</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.272</angle></li>
+            <li><tick>68</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.272</angle></li>
+            <li><tick>80</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.27</angle></li>
+            <li><tick>88</tick><offset>(-0.04602,0,0.03715)</offset><angle>131.840</angle></li>
+            <li><tick>92</tick><offset>(-0.04602,0,0.03715)</offset><angle>121.625</angle></li>
+            <li><tick>96</tick><offset>(-0.04602,0,0.03715)</offset><angle>111.41</angle></li>
+            <li><tick>100</tick><offset>(-0.04602,0,0.03715)</offset><angle>132.22</angle></li>
+            <li><tick>104</tick><offset>(-0.04602,0,0.03715)</offset><angle>132.96</angle></li>
+            <li><tick>112</tick><offset>(-0.04602,0,0.03715)</offset><angle>135.932</angle></li>
+            <li><tick>116</tick><offset>(-0.04602,0,0.03715)</offset><angle>137.418</angle></li>
+            <li><tick>136</tick><offset>(-0.04602,0,0.03715)</offset><angle>144.849</angle></li>
+            <li><tick>140</tick><offset>(-0.04602,0,0.03715)</offset><angle>146.335</angle></li>
+            <li><tick>144</tick><offset>(-0.04602,0,0.03715)</offset><angle>147.822</angle></li>
+            <li><tick>156</tick><offset>(-0.04602,0,0.03715)</offset><angle>152.28</angle></li>
           </keyframes>
         </value>
       </li>
@@ -1669,17 +1738,17 @@
         <key>Cosmos_LegFrontRightMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.6151, 0.5243)</pivot>
+          <pivot>(0.60938, 0.52344)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(0.0054,0,0.1032)</offset><angle>-160.05</angle><scale>(1.007,1,0.993)</scale></li>
-            <li><tick>80</tick><offset>(0.0053,0,0.103)</offset><angle>-160.21</angle></li>
-            <li><tick>84</tick><offset>(0.0127,0,0.1016)</offset><angle>-147.63</angle></li>
-            <li><tick>88</tick><offset>(0.0204,0,0.0981)</offset><angle>-135.04</angle></li>
-            <li><tick>92</tick><offset>(0.0279,0,0.0926)</offset><angle>-122.46</angle></li>
-            <li><tick>96</tick><offset>(0.0347,0,0.085)</offset><angle>-109.87</angle></li>
-            <li><tick>100</tick><offset>(0.0122,0,0.0953)</offset><angle>-138.39</angle></li>
-            <li><tick>104</tick><offset>(0.012,0,0.0956)</offset><angle>-139.2</angle></li>
-            <li><tick>156</tick><offset>(0.0053,0,0.103)</offset><angle>-160.22</angle></li>
+            <li><tick>0</tick><angle>-160.05</angle><scale>(1.007,1,0.993)</scale></li>
+            <li><tick>80</tick><angle>-160.21</angle></li>
+            <li><tick>84</tick><angle>-147.63</angle></li>
+            <li><tick>88</tick><angle>-135.04</angle></li>
+            <li><tick>92</tick><angle>-122.46</angle></li>
+            <li><tick>96</tick><angle>-109.87</angle></li>
+            <li><tick>100</tick><angle>-138.39</angle></li>
+            <li><tick>104</tick><angle>-139.2</angle></li>
+            <li><tick>156</tick><angle>-160.22</angle></li>
           </keyframes>
         </value>
       </li>
@@ -1687,14 +1756,14 @@
         <key>Cosmos_LegFrontRightLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.619, 0.4258)</pivot>
+          <pivot>(0.62109, 0.42383)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(0,0,-0.0014)</offset><angle>6.56</angle><scale>(1.001,1,0.999)</scale></li>
-            <li><tick>28</tick><offset>(-0.0039,0,0.0049)</offset><angle>-7.68</angle><scale>(1.002,1,0.998)</scale></li>
-            <li><tick>36</tick><offset>(-0.0039,0,0.005)</offset><angle>-7.72</angle><scale>(1.002,1,0.998)</scale></li>
+            <li><tick>0</tick><angle>6.56</angle><scale>(1.001,1,0.999)</scale></li>
+            <li><tick>28</tick><angle>-7.68</angle><scale>(1.002,1,0.998)</scale></li>
+            <li><tick>36</tick><angle>-7.72</angle><scale>(1.002,1,0.998)</scale></li>
             <li><tick>80</tick><angle>6.46</angle></li>
-            <li><tick>96</tick><offset>(0.0011,0,0.0032)</offset><angle>-3.02</angle></li>
-            <li><tick>100</tick><offset>(-0.0025,0,0.0031)</offset><angle>2.9</angle></li>
+            <li><tick>96</tick><angle>-3.02</angle></li>
+            <li><tick>100</tick><angle>2.9</angle></li>
             <li><tick>156</tick><angle>6.46</angle></li>
           </keyframes>
         </value>
@@ -1703,17 +1772,32 @@
         <key>Cosmos_LegFrontLeftUpper</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4034, 0.5606)</pivot>
+          <pivot>(0.40039, 0.56836)</pivot>
           <keyframes>
-            <li><tick>0</tick><angle>-37.67</angle></li>
-            <li><tick>28</tick><offset>(0.0454,0,0.007)</offset><angle>-7.79</angle></li>
-            <li><tick>36</tick><offset>(0.0454,0,0.007)</offset><angle>-7.79</angle></li>
-            <li><tick>80</tick><angle>-37.67</angle></li>
-            <li><tick>96</tick><offset>(-0.0313,0,0.001)</offset><angle>-37.67</angle></li>
-            <li><tick>100</tick><offset>(-0.0352,0,0.0012)</offset><angle>-37.67</angle></li>
-            <li><tick>112</tick><offset>(-0.0352,0,0.0012)</offset><angle>-37.67</angle></li>
-            <li><tick>116</tick><offset>(-0.0335,0,0.0011)</offset><angle>-37.67</angle></li>
-            <li><tick>156</tick><angle>-37.67</angle></li>
+            <li><tick>0</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.67</angle></li>
+            <li><tick>16</tick><offset>(0.02038,0,0.03715)</offset><angle>-20.596</angle></li>
+            <li><tick>24</tick><offset>(0.02038,0,0.03715)</offset><angle>-12.059</angle></li>
+            <li><tick>28</tick><offset>(0.02038,0,0.03715)</offset><angle>-7.79</angle></li>
+            <li><tick>36</tick><offset>(0.02038,0,0.03715)</offset><angle>-7.79</angle></li>
+            <li><tick>44</tick><offset>(0.02038,0,0.03715)</offset><angle>-13.223</angle></li>
+            <li><tick>48</tick><offset>(0.02038,0,0.03715)</offset><angle>-15.939</angle></li>
+            <li><tick>52</tick><offset>(0.02038,0,0.03715)</offset><angle>-18.655</angle></li>
+            <li><tick>56</tick><offset>(0.02038,0,0.03715)</offset><angle>-21.372</angle></li>
+            <li><tick>60</tick><offset>(0.02038,0,0.03715)</offset><angle>-24.088</angle></li>
+            <li><tick>64</tick><offset>(0.02038,0,0.03715)</offset><angle>-26.805</angle></li>
+            <li><tick>68</tick><offset>(0.02038,0,0.03715)</offset><angle>-29.521</angle></li>
+            <li><tick>80</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.67</angle></li>
+            <li><tick>88</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.670</angle></li>
+            <li><tick>92</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.670</angle></li>
+            <li><tick>96</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.67</angle></li>
+            <li><tick>100</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.67</angle></li>
+            <li><tick>104</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.670</angle></li>
+            <li><tick>112</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.67</angle></li>
+            <li><tick>116</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.67</angle></li>
+            <li><tick>136</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.670</angle></li>
+            <li><tick>140</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.670</angle></li>
+            <li><tick>144</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.670</angle></li>
+            <li><tick>156</tick><offset>(0.02038,0,0.03715)</offset><angle>-37.67</angle></li>
           </keyframes>
         </value>
       </li>
@@ -1721,16 +1805,16 @@
         <key>Cosmos_LegFrontLeftMid</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.361, 0.4983)</pivot>
+          <pivot>(0.36133, 0.49805)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>69.17</angle></li>
-            <li><tick>28</tick><offset>(0.0005,0,0.001)</offset><angle>39.29</angle></li>
-            <li><tick>36</tick><offset>(0.0005,0,0.001)</offset><angle>39.29</angle></li>
+            <li><tick>28</tick><angle>39.29</angle></li>
+            <li><tick>36</tick><angle>39.29</angle></li>
             <li><tick>80</tick><angle>69.17</angle></li>
-            <li><tick>96</tick><offset>(0.0008,0,0.0112)</offset><angle>44.22</angle></li>
-            <li><tick>100</tick><offset>(0.0009,0,0.0126)</offset><angle>41.11</angle></li>
-            <li><tick>112</tick><offset>(0.0009,0,0.0126)</offset><angle>41.11</angle></li>
-            <li><tick>116</tick><offset>(0.0008,0,0.012)</offset><angle>42.45</angle></li>
+            <li><tick>96</tick><angle>44.22</angle></li>
+            <li><tick>100</tick><angle>41.11</angle></li>
+            <li><tick>112</tick><angle>41.11</angle></li>
+            <li><tick>116</tick><angle>42.45</angle></li>
             <li><tick>156</tick><angle>69.17</angle></li>
           </keyframes>
         </value>
@@ -1739,17 +1823,17 @@
         <key>Cosmos_LegFrontLeftLower</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.3627, 0.402)</pivot>
+          <pivot>(0.36133, 0.40430)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(-0.0066,0,0.0109)</offset><angle>-32.63</angle></li>
-            <li><tick>28</tick><offset>(-0.0049,0,-0.0066)</offset><angle>-32.63</angle></li>
-            <li><tick>36</tick><offset>(-0.0049,0,-0.0066)</offset><angle>-32.63</angle></li>
-            <li><tick>80</tick><offset>(-0.0066,0,0.0109)</offset><angle>-32.63</angle></li>
-            <li><tick>96</tick><offset>(-0.0038,0,0.0137)</offset><angle>-7.68</angle></li>
-            <li><tick>100</tick><offset>(-0.0034,0,0.0141)</offset><angle>-4.57</angle></li>
-            <li><tick>112</tick><offset>(-0.0034,0,0.0141)</offset><angle>-4.57</angle></li>
-            <li><tick>116</tick><offset>(-0.0036,0,0.0139)</offset><angle>-5.91</angle></li>
-            <li><tick>156</tick><offset>(-0.0066,0,0.0109)</offset><angle>-32.63</angle></li>
+            <li><tick>0</tick><angle>-32.63</angle></li>
+            <li><tick>28</tick><angle>-32.63</angle></li>
+            <li><tick>36</tick><angle>-32.63</angle></li>
+            <li><tick>80</tick><angle>-32.63</angle></li>
+            <li><tick>96</tick><angle>-7.68</angle></li>
+            <li><tick>100</tick><angle>-4.57</angle></li>
+            <li><tick>112</tick><angle>-4.57</angle></li>
+            <li><tick>116</tick><angle>-5.91</angle></li>
+            <li><tick>156</tick><angle>-32.63</angle></li>
           </keyframes>
         </value>
       </li>
@@ -1757,43 +1841,43 @@
         <key>Cosmos_Neck</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4765, 0.6423)</pivot>
+          <pivot>(0.4746, 0.6350)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(-0.0003,0,0.0212)</offset><angle>-31.61</angle><scale>(1.597,1,1.599)</scale></li>
-            <li><tick>4</tick><offset>(0.0005,0,0.0211)</offset><angle>-24.34</angle><scale>(1.595,1,1.602)</scale></li>
-            <li><tick>8</tick><offset>(0.0013,0,0.021)</offset><angle>-17</angle><scale>(1.581,1,1.624)</scale></li>
-            <li><tick>12</tick><offset>(0.0021,0,0.0208)</offset><angle>-9.46</angle><scale>(1.555,1,1.661)</scale></li>
-            <li><tick>16</tick><offset>(0.0029,0,0.0205)</offset><angle>-1.61</angle><scale>(1.519,1,1.709)</scale></li>
-            <li><tick>20</tick><offset>(0.0037,0,0.0202)</offset><angle>15.66</angle><scale>(1.431,1,1.82)</scale></li>
-            <li><tick>24</tick><offset>(0.0045,0,0.0199)</offset><angle>35.21</angle><scale>(1.348,1,1.913)</scale></li>
-            <li><tick>28</tick><offset>(0.0071,0,0.0184)</offset><angle>17.55</angle><scale>(1.421,1,1.831)</scale></li>
-            <li><tick>36</tick><offset>(0.0071,0,0.0184)</offset><angle>17.55</angle><scale>(1.421,1,1.831)</scale></li>
-            <li><tick>44</tick><offset>(0.0107,0,0.0151)</offset><angle>31.05</angle><scale>(1.363,1,1.897)</scale></li>
-            <li><tick>48</tick><offset>(0.0084,0,0.0175)</offset><angle>21.92</angle><scale>(1.401,1,1.855)</scale></li>
-            <li><tick>52</tick><offset>(0.0065,0,0.0188)</offset><angle>21.79</angle><scale>(1.401,1,1.854)</scale></li>
-            <li><tick>56</tick><offset>(0.0052,0,0.0196)</offset><angle>30.62</angle><scale>(1.364,1,1.895)</scale></li>
-            <li><tick>60</tick><offset>(0.0041,0,0.0201)</offset><angle>25.03</angle><scale>(1.387,1,1.871)</scale></li>
-            <li><tick>64</tick><offset>(0.0032,0,0.0204)</offset><angle>6.46</angle><scale>(1.478,1,1.763)</scale></li>
-            <li><tick>68</tick><offset>(0.0024,0,0.0207)</offset><angle>-6.46</angle><scale>(1.542,1,1.679)</scale></li>
-            <li><tick>72</tick><offset>(0.0015,0,0.0209)</offset><angle>-15.08</angle><scale>(1.575,1,1.632)</scale></li>
-            <li><tick>76</tick><offset>(0.0006,0,0.0211)</offset><angle>-23.4</angle><scale>(1.594,1,1.604)</scale></li>
-            <li><tick>80</tick><offset>(-0.0003,0,0.0212)</offset><angle>-31.62</angle><scale>(1.597,1,1.599)</scale></li>
-            <li><tick>84</tick><offset>(-0.0035,0,0.021)</offset><angle>-44.59</angle><scale>(1.57,1,1.639)</scale></li>
-            <li><tick>88</tick><offset>(-0.0066,0,0.02)</offset><angle>-58.32</angle><scale>(1.51,1,1.721)</scale></li>
-            <li><tick>92</tick><offset>(-0.0094,0,0.0184)</offset><angle>-58.26</angle><scale>(1.511,1,1.721)</scale></li>
-            <li><tick>96</tick><offset>(-0.0118,0,0.0163)</offset><angle>-44.43</angle><scale>(1.571,1,1.638)</scale></li>
-            <li><tick>100</tick><offset>(-0.0158,0,0.0108)</offset><angle>-52.33</angle><scale>(1.539,1,1.682)</scale></li>
-            <li><tick>104</tick><offset>(-0.0161,0,0.0103)</offset><angle>-62.19</angle><scale>(1.491,1,1.747)</scale></li>
-            <li><tick>108</tick><offset>(-0.0156,0,0.0111)</offset><angle>-48.24</angle><scale>(1.557,1,1.658)</scale></li>
-            <li><tick>112</tick><offset>(-0.0152,0,0.012)</offset><angle>-35.22</angle><scale>(1.593,1,1.605)</scale></li>
-            <li><tick>116</tick><offset>(-0.0147,0,0.0127)</offset><angle>-30.26</angle><scale>(1.598,1,1.598)</scale></li>
-            <li><tick>128</tick><offset>(-0.013,0,0.015)</offset><angle>-38.7</angle><scale>(1.587,1,1.614)</scale></li>
-            <li><tick>136</tick><offset>(-0.0118,0,0.0163)</offset><angle>-44.43</angle><scale>(1.571,1,1.638)</scale></li>
-            <li><tick>140</tick><offset>(-0.0094,0,0.0184)</offset><angle>-58.26</angle><scale>(1.511,1,1.721)</scale></li>
-            <li><tick>144</tick><offset>(-0.007,0,0.0198)</offset><angle>-60.38</angle><scale>(1.5,1,1.735)</scale></li>
-            <li><tick>148</tick><offset>(-0.0048,0,0.0207)</offset><angle>-50.34</angle><scale>(1.548,1,1.67)</scale></li>
-            <li><tick>152</tick><offset>(-0.0025,0,0.0211)</offset><angle>-40.83</angle><scale>(1.582,1,1.622)</scale></li>
-            <li><tick>156</tick><offset>(-0.0003,0,0.0212)</offset><angle>-31.61</angle><scale>(1.597,1,1.599)</scale></li>
+            <li><tick>0</tick><offset>(-0.00006,0,0.00391)</offset><angle>-31.61</angle><scale>(1.597,1,1.599)</scale></li>
+            <li><tick>4</tick><offset>(0.00009,0,0.00391)</offset><angle>-24.34</angle><scale>(1.595,1,1.602)</scale></li>
+            <li><tick>8</tick><offset>(0.00024,0,0.00390)</offset><angle>-17</angle><scale>(1.581,1,1.624)</scale></li>
+            <li><tick>12</tick><offset>(0.00039,0,0.00389)</offset><angle>-9.46</angle><scale>(1.555,1,1.661)</scale></li>
+            <li><tick>16</tick><offset>(0.00055,0,0.00387)</offset><angle>-1.61</angle><scale>(1.519,1,1.709)</scale></li>
+            <li><tick>20</tick><offset>(0.00070,0,0.00384)</offset><angle>15.66</angle><scale>(1.431,1,1.82)</scale></li>
+            <li><tick>24</tick><offset>(0.00086,0,0.00381)</offset><angle>35.21</angle><scale>(1.348,1,1.913)</scale></li>
+            <li><tick>28</tick><offset>(0.00141,0,0.00364)</offset><angle>17.55</angle><scale>(1.421,1,1.831)</scale></li>
+            <li><tick>36</tick><offset>(0.00141,0,0.00364)</offset><angle>17.55</angle><scale>(1.421,1,1.831)</scale></li>
+            <li><tick>44</tick><offset>(0.00226,0,0.00319)</offset><angle>31.05</angle><scale>(1.363,1,1.897)</scale></li>
+            <li><tick>48</tick><offset>(0.00169,0,0.00352)</offset><angle>21.92</angle><scale>(1.401,1,1.855)</scale></li>
+            <li><tick>52</tick><offset>(0.00128,0,0.00369)</offset><angle>21.79</angle><scale>(1.401,1,1.854)</scale></li>
+            <li><tick>56</tick><offset>(0.00100,0,0.00378)</offset><angle>30.62</angle><scale>(1.364,1,1.895)</scale></li>
+            <li><tick>60</tick><offset>(0.00078,0,0.00383)</offset><angle>25.03</angle><scale>(1.387,1,1.871)</scale></li>
+            <li><tick>64</tick><offset>(0.00061,0,0.00386)</offset><angle>6.46</angle><scale>(1.478,1,1.763)</scale></li>
+            <li><tick>68</tick><offset>(0.00045,0,0.00388)</offset><angle>-6.46</angle><scale>(1.542,1,1.679)</scale></li>
+            <li><tick>72</tick><offset>(0.00028,0,0.00390)</offset><angle>-15.08</angle><scale>(1.575,1,1.632)</scale></li>
+            <li><tick>76</tick><offset>(0.00011,0,0.00390)</offset><angle>-23.4</angle><scale>(1.594,1,1.604)</scale></li>
+            <li><tick>80</tick><offset>(-0.00006,0,0.00391)</offset><angle>-31.62</angle><scale>(1.597,1,1.599)</scale></li>
+            <li><tick>84</tick><offset>(-0.00064,0,0.00385)</offset><angle>-44.59</angle><scale>(1.57,1,1.639)</scale></li>
+            <li><tick>88</tick><offset>(-0.00122,0,0.00371)</offset><angle>-58.32</angle><scale>(1.51,1,1.721)</scale></li>
+            <li><tick>92</tick><offset>(-0.00178,0,0.00348)</offset><angle>-58.26</angle><scale>(1.511,1,1.721)</scale></li>
+            <li><tick>96</tick><offset>(-0.00229,0,0.00316)</offset><angle>-44.43</angle><scale>(1.571,1,1.638)</scale></li>
+            <li><tick>100</tick><offset>(-0.00322,0,0.00220)</offset><angle>-52.33</angle><scale>(1.539,1,1.682)</scale></li>
+            <li><tick>104</tick><offset>(-0.00329,0,0.00211)</offset><angle>-62.19</angle><scale>(1.491,1,1.747)</scale></li>
+            <li><tick>108</tick><offset>(-0.00318,0,0.00226)</offset><angle>-48.24</angle><scale>(1.557,1,1.658)</scale></li>
+            <li><tick>112</tick><offset>(-0.00307,0,0.00242)</offset><angle>-35.22</angle><scale>(1.593,1,1.605)</scale></li>
+            <li><tick>116</tick><offset>(-0.00296,0,0.00255)</offset><angle>-30.26</angle><scale>(1.598,1,1.598)</scale></li>
+            <li><tick>128</tick><offset>(-0.00256,0,0.00295)</offset><angle>-38.7</angle><scale>(1.587,1,1.614)</scale></li>
+            <li><tick>136</tick><offset>(-0.00229,0,0.00316)</offset><angle>-44.43</angle><scale>(1.571,1,1.638)</scale></li>
+            <li><tick>140</tick><offset>(-0.00178,0,0.00348)</offset><angle>-58.26</angle><scale>(1.511,1,1.721)</scale></li>
+            <li><tick>144</tick><offset>(-0.00130,0,0.00368)</offset><angle>-60.38</angle><scale>(1.5,1,1.735)</scale></li>
+            <li><tick>148</tick><offset>(-0.00088,0,0.00381)</offset><angle>-50.34</angle><scale>(1.548,1,1.67)</scale></li>
+            <li><tick>152</tick><offset>(-0.00046,0,0.00388)</offset><angle>-40.83</angle><scale>(1.582,1,1.622)</scale></li>
+            <li><tick>156</tick><offset>(-0.00006,0,0.00391)</offset><angle>-31.61</angle><scale>(1.597,1,1.599)</scale></li>
           </keyframes>
         </value>
       </li>
@@ -1801,48 +1885,48 @@
         <key>Cosmos_Head</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4886, 0.6656)</pivot>
+          <pivot>(0.4890, 0.6699)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(-0.0039,0,0.0041)</offset><angle>28.87</angle><scale>(0.928,1,1.33)</scale></li>
-            <li><tick>4</tick><offset>(-0.0045,0,-0.0076)</offset><angle>34.27</angle><scale>(1.021,1,1.521)</scale></li>
-            <li><tick>8</tick><offset>(-0.0013,0,-0.019)</offset><angle>40.8</angle><scale>(1.062,1,1.827)</scale></li>
-            <li><tick>12</tick><offset>(0.0011,0,-0.0188)</offset><angle>29.74</angle><scale>(1.059,1,1.764)</scale></li>
-            <li><tick>16</tick><offset>(0.0033,0,-0.0187)</offset><angle>18.45</angle><scale>(1.068,1,1.671)</scale></li>
-            <li><tick>20</tick><offset>(0.017,0,-0.022)</offset><angle>6.98</angle><scale>(1.161,1,1.684)</scale></li>
-            <li><tick>24</tick><offset>(0.0337,0,-0.0175)</offset><angle>-6.53</angle><scale>(1.267,1,1.561)</scale></li>
-            <li><tick>28</tick><offset>(0.0373,0,-0.0101)</offset><angle>3.38</angle><scale>(1.114,1,1.71)</scale></li>
-            <li><tick>32</tick><offset>(0.0411,0,-0.0089)</offset><angle>12.7</angle><scale>(1.024,1,1.699)</scale></li>
-            <li><tick>36</tick><offset>(0.0449,0,-0.0075)</offset><angle>22.57</angle><scale>(0.92,1,1.687)</scale></li>
-            <li><tick>40</tick><offset>(0.0494,0,0.0011)</offset><angle>23.28</angle><scale>(0.842,1,1.615)</scale></li>
-            <li><tick>44</tick><offset>(0.0461,0,-0.0007)</offset><angle>23.89</angle><scale>(1.01,1,1.402)</scale></li>
-            <li><tick>48</tick><offset>(0.0465,0,-0.0004)</offset><angle>14.35</angle><scale>(0.927,1,1.638)</scale></li>
-            <li><tick>52</tick><offset>(0.0382,0,-0.0112)</offset><angle>6.03</angle><scale>(1.114,1,1.653)</scale></li>
-            <li><tick>56</tick><offset>(0.0351,0,-0.0156)</offset><angle>-2.22</angle><scale>(1.22,1,1.586)</scale></li>
-            <li><tick>60</tick><offset>(0.0259,0,-0.0212)</offset><angle>0.49</angle><scale>(1.215,1,1.65)</scale></li>
-            <li><tick>64</tick><offset>(0.0092,0,-0.0208)</offset><angle>12.93</angle><scale>(1.111,1,1.688)</scale></li>
-            <li><tick>68</tick><offset>(0.0017,0,-0.018)</offset><angle>24.01</angle><scale>(1.059,1,1.707)</scale></li>
-            <li><tick>72</tick><offset>(-0.0011,0,-0.0171)</offset><angle>34.91</angle><scale>(1.055,1,1.762)</scale></li>
-            <li><tick>76</tick><offset>(-0.0041,0,-0.0099)</offset><angle>36.04</angle><scale>(1.034,1,1.591)</scale></li>
-            <li><tick>80</tick><offset>(-0.0039,0,0.0041)</offset><angle>28.87</angle><scale>(0.928,1,1.33)</scale></li>
-            <li><tick>84</tick><offset>(-0.0185,0,-0.0015)</offset><angle>32.14</angle><scale>(1.082,1,1.641)</scale></li>
-            <li><tick>88</tick><offset>(-0.0302,0,0.0059)</offset><angle>36.49</angle><scale>(1.198,1,1.593)</scale></li>
-            <li><tick>92</tick><offset>(-0.0285,0,0.0137)</offset><angle>39.99</angle><scale>(1.194,1,1.556)</scale></li>
-            <li><tick>96</tick><offset>(-0.0227,0,0.0187)</offset><angle>43.12</angle><scale>(1.173,1,1.669)</scale></li>
-            <li><tick>100</tick><offset>(-0.0257,0,0.0241)</offset><angle>36.44</angle><scale>(1.099,1,1.546)</scale></li>
-            <li><tick>104</tick><offset>(-0.0293,0,0.032)</offset><angle>23.32</angle><scale>(0.916,1,1.459)</scale></li>
-            <li><tick>108</tick><offset>(-0.0309,0,0.0354)</offset><angle>7.22</angle><scale>(1.042,1,1.494)</scale></li>
-            <li><tick>112</tick><offset>(-0.0364,0,0.0366)</offset><angle>-7.99</angle><scale>(1.133,1,1.667)</scale></li>
-            <li><tick>116</tick><offset>(-0.0362,0,0.0364)</offset><angle>-9.05</angle><scale>(1.087,1,1.669)</scale></li>
-            <li><tick>120</tick><offset>(-0.0349,0,0.0359)</offset><angle>3.46</angle><scale>(0.856,1,1.705)</scale></li>
-            <li><tick>124</tick><offset>(-0.033,0,0.0297)</offset><angle>15.85</angle><scale>(0.836,1,1.803)</scale></li>
-            <li><tick>128</tick><offset>(-0.0298,0,0.0278)</offset><angle>28.38</angle><scale>(1.023,1,1.791)</scale></li>
-            <li><tick>132</tick><offset>(-0.0278,0,0.0232)</offset><angle>35.68</angle><scale>(1.114,1,1.777)</scale></li>
-            <li><tick>136</tick><offset>(-0.0251,0,0.0182)</offset><angle>43.12</angle><scale>(1.173,1,1.752)</scale></li>
-            <li><tick>140</tick><offset>(-0.0308,0,0.0134)</offset><angle>39.49</angle><scale>(1.19,1,1.616)</scale></li>
-            <li><tick>144</tick><offset>(-0.0335,0,0.0073)</offset><angle>35.72</angle><scale>(1.198,1,1.608)</scale></li>
-            <li><tick>148</tick><offset>(-0.0288,0,-0.0002)</offset><angle>30.84</angle><scale>(1.142,1,1.737)</scale></li>
-            <li><tick>152</tick><offset>(-0.0163,0,-0.0025)</offset><angle>28.55</angle><scale>(1.049,1,1.646)</scale></li>
-            <li><tick>156</tick><offset>(-0.0039,0,0.0041)</offset><angle>28.87</angle><scale>(0.928,1,1.33)</scale></li>
+            <li><tick>0</tick><offset>(-0.00202,0,0.00212)</offset><angle>28.87</angle><scale>(0.928,1,1.33)</scale></li>
+            <li><tick>4</tick><offset>(-0.00149,0,-0.00252)</offset><angle>34.27</angle><scale>(1.021,1,1.521)</scale></li>
+            <li><tick>8</tick><offset>(-0.00020,0,-0.00292)</offset><angle>40.8</angle><scale>(1.062,1,1.827)</scale></li>
+            <li><tick>12</tick><offset>(0.00017,0,-0.00292)</offset><angle>29.74</angle><scale>(1.059,1,1.764)</scale></li>
+            <li><tick>16</tick><offset>(0.00051,0,-0.00289)</offset><angle>18.45</angle><scale>(1.068,1,1.671)</scale></li>
+            <li><tick>20</tick><offset>(0.00179,0,-0.00232)</offset><angle>6.98</angle><scale>(1.161,1,1.684)</scale></li>
+            <li><tick>24</tick><offset>(0.00260,0,-0.00135)</offset><angle>-6.53</angle><scale>(1.267,1,1.561)</scale></li>
+            <li><tick>28</tick><offset>(0.00283,0,-0.00077)</offset><angle>3.38</angle><scale>(1.114,1,1.71)</scale></li>
+            <li><tick>32</tick><offset>(0.00286,0,-0.00062)</offset><angle>12.7</angle><scale>(1.024,1,1.699)</scale></li>
+            <li><tick>36</tick><offset>(0.00289,0,-0.00048)</offset><angle>22.57</angle><scale>(0.92,1,1.687)</scale></li>
+            <li><tick>40</tick><offset>(0.00293,0,0.00007)</offset><angle>23.28</angle><scale>(0.842,1,1.615)</scale></li>
+            <li><tick>44</tick><offset>(0.00293,0,-0.00004)</offset><angle>23.89</angle><scale>(1.01,1,1.402)</scale></li>
+            <li><tick>48</tick><offset>(0.00293,0,-0.00003)</offset><angle>14.35</angle><scale>(0.927,1,1.638)</scale></li>
+            <li><tick>52</tick><offset>(0.00281,0,-0.00082)</offset><angle>6.03</angle><scale>(1.114,1,1.653)</scale></li>
+            <li><tick>56</tick><offset>(0.00268,0,-0.00119)</offset><angle>-2.22</angle><scale>(1.22,1,1.586)</scale></li>
+            <li><tick>60</tick><offset>(0.00227,0,-0.00186)</offset><angle>0.49</angle><scale>(1.215,1,1.65)</scale></li>
+            <li><tick>64</tick><offset>(0.00119,0,-0.00268)</offset><angle>12.93</angle><scale>(1.111,1,1.688)</scale></li>
+            <li><tick>68</tick><offset>(0.00028,0,-0.00292)</offset><angle>24.01</angle><scale>(1.059,1,1.707)</scale></li>
+            <li><tick>72</tick><offset>(-0.00019,0,-0.00292)</offset><angle>34.91</angle><scale>(1.055,1,1.762)</scale></li>
+            <li><tick>76</tick><offset>(-0.00112,0,-0.00271)</offset><angle>36.04</angle><scale>(1.034,1,1.591)</scale></li>
+            <li><tick>80</tick><offset>(-0.00202,0,0.00212)</offset><angle>28.87</angle><scale>(0.928,1,1.33)</scale></li>
+            <li><tick>84</tick><offset>(-0.00292,0,-0.00024)</offset><angle>32.14</angle><scale>(1.082,1,1.641)</scale></li>
+            <li><tick>88</tick><offset>(-0.00288,0,0.00056)</offset><angle>36.49</angle><scale>(1.198,1,1.593)</scale></li>
+            <li><tick>92</tick><offset>(-0.00264,0,0.00127)</offset><angle>39.99</angle><scale>(1.194,1,1.556)</scale></li>
+            <li><tick>96</tick><offset>(-0.00226,0,0.00186)</offset><angle>43.12</angle><scale>(1.173,1,1.669)</scale></li>
+            <li><tick>100</tick><offset>(-0.00214,0,0.00200)</offset><angle>36.44</angle><scale>(1.099,1,1.546)</scale></li>
+            <li><tick>104</tick><offset>(-0.00198,0,0.00216)</offset><angle>23.32</angle><scale>(0.916,1,1.459)</scale></li>
+            <li><tick>108</tick><offset>(-0.00193,0,0.00221)</offset><angle>7.22</angle><scale>(1.042,1,1.494)</scale></li>
+            <li><tick>112</tick><offset>(-0.00207,0,0.00208)</offset><angle>-7.99</angle><scale>(1.133,1,1.667)</scale></li>
+            <li><tick>116</tick><offset>(-0.00207,0,0.00208)</offset><angle>-9.05</angle><scale>(1.087,1,1.669)</scale></li>
+            <li><tick>120</tick><offset>(-0.00204,0,0.00210)</offset><angle>3.46</angle><scale>(0.856,1,1.705)</scale></li>
+            <li><tick>124</tick><offset>(-0.00218,0,0.00196)</offset><angle>15.85</angle><scale>(0.836,1,1.803)</scale></li>
+            <li><tick>128</tick><offset>(-0.00214,0,0.00200)</offset><angle>28.38</angle><scale>(1.023,1,1.791)</scale></li>
+            <li><tick>132</tick><offset>(-0.00225,0,0.00188)</offset><angle>35.68</angle><scale>(1.114,1,1.777)</scale></li>
+            <li><tick>136</tick><offset>(-0.00237,0,0.00172)</offset><angle>43.12</angle><scale>(1.173,1,1.752)</scale></li>
+            <li><tick>140</tick><offset>(-0.00269,0,0.00117)</offset><angle>39.49</angle><scale>(1.19,1,1.616)</scale></li>
+            <li><tick>144</tick><offset>(-0.00286,0,0.00062)</offset><angle>35.72</angle><scale>(1.198,1,1.608)</scale></li>
+            <li><tick>148</tick><offset>(-0.00293,0,-0.00002)</offset><angle>30.84</angle><scale>(1.142,1,1.737)</scale></li>
+            <li><tick>152</tick><offset>(-0.00290,0,-0.00044)</offset><angle>28.55</angle><scale>(1.049,1,1.646)</scale></li>
+            <li><tick>156</tick><offset>(-0.00202,0,0.00212)</offset><angle>28.87</angle><scale>(0.928,1,1.33)</scale></li>
           </keyframes>
         </value>
       </li>

@@ -286,6 +286,9 @@ namespace LCAbnormalities.PunishingBird
                 return;
             }
 
+            if (parent is Pawn bird && !LCCombatAccuracy.RollDirectAttack(bird, target))
+                return;
+
             LCAbnormalitiesHelper.PlaySoundAt(PunishingBirdDefOf.LC_PunishingBird_Hit, parent);
             target.TakeDamage(new DamageInfo(LCAnomalyCore.Defs.DamageDefOf.LC_RedDamage, 2f, instigator: parent));
         }

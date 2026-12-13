@@ -21,26 +21,6 @@
           <flipOnWest>true</flipOnWest>
           <children>
 
-            <!-- Articulated Back Leg (behind body) -->
-            <li Class="LCAbnormalities.BigBird.PawnRenderNodeProperties_BigBirdPart">
-              <debugLabel>BackThigh</debugLabel>
-              <tagDef>BigBird_BackThigh</tagDef>
-              <role>BackThigh</role>
-              <texPath>Things/Pawn/BigBird/Parts/BackThigh</texPath>
-              <texPathLeft>Things/Pawn/BigBird/Parts/Left/BackThigh</texPathLeft>
-              <baseLayer>6.0</baseLayer>
-              <children>
-                <li Class="LCAbnormalities.BigBird.PawnRenderNodeProperties_BigBirdPart">
-                  <debugLabel>BackShinFoot</debugLabel>
-                  <tagDef>BigBird_BackShinFoot</tagDef>
-                  <role>BackShinFoot</role>
-                  <texPath>Things/Pawn/BigBird/Parts/BackShinFoot</texPath>
-                  <texPathLeft>Things/Pawn/BigBird/Parts/Left/BackShinFoot</texPathLeft>
-                  <baseLayer>6.5</baseLayer>
-                </li>
-              </children>
-            </li>
-
             <!-- Main Feathered Body (with 17 glowing eyeballs; swaps to Attract / Deadshot variants) -->
             <li Class="LCAbnormalities.BigBird.PawnRenderNodeProperties_BigBirdPart">
               <debugLabel>Body</debugLabel>
@@ -58,6 +38,26 @@
               </alternateTexPathsLeft>
               <baseLayer>10.0</baseLayer>
               <children>
+
+                <!-- Articulated Back Leg (behind body) -->
+                <li Class="LCAbnormalities.BigBird.PawnRenderNodeProperties_BigBirdPart">
+                  <debugLabel>BackThigh</debugLabel>
+                  <tagDef>BigBird_BackThigh</tagDef>
+                  <role>BackThigh</role>
+                  <texPath>Things/Pawn/BigBird/Parts/BackThigh</texPath>
+                  <texPathLeft>Things/Pawn/BigBird/Parts/Left/BackThigh</texPathLeft>
+                  <baseLayer>6.0</baseLayer>
+                  <children>
+                    <li Class="LCAbnormalities.BigBird.PawnRenderNodeProperties_BigBirdPart">
+                      <debugLabel>BackShinFoot</debugLabel>
+                      <tagDef>BigBird_BackShinFoot</tagDef>
+                      <role>BackShinFoot</role>
+                      <texPath>Things/Pawn/BigBird/Parts/BackShinFoot</texPath>
+                      <texPathLeft>Things/Pawn/BigBird/Parts/Left/BackShinFoot</texPathLeft>
+                      <baseLayer>6.5</baseLayer>
+                    </li>
+                  </children>
+                </li>
 
                 <!-- 17 Concentric Pupils (independently glances in Idle / Attract / Deadshot) -->
                 <li Class="LCAbnormalities.BigBird.PawnRenderNodeProperties_BigBirdPart">

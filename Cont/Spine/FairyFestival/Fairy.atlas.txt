@@ -1,187 +1,187 @@
 
 Fairy.png
-size: 1024,1024
+size: 1472,1856
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
 Arm1
   rotate: false
-  xy: 341, 2
-  size: 119, 71
-  orig: 119, 71
+  xy: 268, 1612
+  size: 256, 152
+  orig: 256, 152
   offset: 0, 0
   index: -1
 Arm_2
   rotate: true
-  xy: 972, 906
-  size: 116, 42
-  orig: 116, 42
+  xy: 1328, 524
+  size: 256, 92
+  orig: 256, 92
   offset: 0, 0
   index: -1
 Body
   rotate: true
-  xy: 522, 63
-  size: 99, 119
-  orig: 99, 119
+  xy: 4, 524
+  size: 424, 512
+  orig: 424, 512
   offset: 0, 0
   index: -1
 Leg1
   rotate: true
-  xy: 344, 75
-  size: 87, 176
-  orig: 87, 176
+  xy: 208, 1348
+  size: 252, 512
+  orig: 252, 512
   offset: 0, 0
   index: -1
 Leg2
   rotate: false
-  xy: 835, 22
-  size: 72, 173
-  orig: 72, 173
+  xy: 1244, 4
+  size: 212, 512
+  orig: 212, 512
   offset: 0, 0
   index: -1
 Sec_arm_1
   rotate: false
-  xy: 219, 6
-  size: 120, 72
-  orig: 120, 72
+  xy: 532, 1612
+  size: 256, 152
+  orig: 256, 152
   offset: 0, 0
   index: -1
 Sec_arm_2
   rotate: true
-  xy: 462, 5
-  size: 68, 58
-  orig: 68, 58
+  xy: 1092, 956
+  size: 256, 220
+  orig: 256, 220
   offset: 0, 0
   index: -1
 Shimmer/Shimmer1
   rotate: false
-  xy: 2, 552
-  size: 340, 470
-  orig: 340, 470
+  xy: 1044, 524
+  size: 276, 384
+  orig: 276, 384
   offset: 0, 0
   index: -1
 Shimmer/Shimmer2
   rotate: false
-  xy: 2, 80
-  size: 340, 470
-  orig: 340, 470
+  xy: 4, 956
+  size: 276, 384
+  orig: 276, 384
   offset: 0, 0
   index: -1
 Shimmer/Shimmer3
   rotate: false
-  xy: 344, 552
-  size: 340, 470
-  orig: 340, 470
+  xy: 288, 956
+  size: 276, 384
+  orig: 276, 384
   offset: 0, 0
   index: -1
 Tail
   rotate: true
-  xy: 2, 23
-  size: 55, 215
-  orig: 55, 215
+  xy: 796, 1612
+  size: 132, 512
+  orig: 132, 512
   offset: 0, 0
   index: -1
 Wing_1
   rotate: true
-  xy: 344, 164
-  size: 386, 303
-  orig: 386, 303
+  xy: 436, 4
+  size: 512, 400
+  orig: 512, 400
   offset: 0, 0
   index: -1
 Wing_2
   rotate: false
-  xy: 649, 197
-  size: 354, 247
-  orig: 354, 247
+  xy: 572, 956
+  size: 512, 356
+  orig: 512, 356
   offset: 0, 0
   index: -1
 Wing_back_1
   rotate: true
-  xy: 686, 680
-  size: 342, 284
-  orig: 342, 284
+  xy: 4, 4
+  size: 512, 424
+  orig: 512, 424
   offset: 0, 0
   index: -1
 Wing_back_2
   rotate: false
-  xy: 686, 446
-  size: 298, 232
-  orig: 298, 232
+  xy: 524, 524
+  size: 512, 400
+  orig: 512, 400
   offset: 0, 0
   index: -1
 antenna
   rotate: false
-  xy: 649, 508
-  size: 33, 42
-  orig: 33, 42
+  xy: 1320, 956
+  size: 100, 128
+  orig: 100, 128
   offset: 0, 0
   index: -1
 bang_1
   rotate: true
-  xy: 909, 11
-  size: 51, 52
-  orig: 51, 52
+  xy: 728, 1348
+  size: 252, 256
+  orig: 252, 256
   offset: 0, 0
   index: -1
 bang_2
   rotate: true
-  xy: 972, 849
-  size: 55, 42
-  orig: 55, 42
+  xy: 4, 1348
+  size: 256, 196
+  orig: 256, 196
   offset: 0, 0
   index: -1
 cc
   rotate: false
-  xy: 522, 9
-  size: 77, 52
-  orig: 77, 52
+  xy: 4, 1612
+  size: 256, 172
+  orig: 256, 172
   offset: 0, 0
   index: -1
 eye
   rotate: false
-  xy: 2, 6
-  size: 34, 15
-  orig: 34, 15
+  xy: 4, 1792
+  size: 128, 56
+  orig: 128, 56
   offset: 0, 0
   index: -1
 head
   rotate: true
-  xy: 909, 64
-  size: 131, 100
-  orig: 131, 100
+  xy: 844, 4
+  size: 512, 392
+  orig: 512, 392
   offset: 0, 0
   index: -1
 light
   rotate: false
-  xy: 649, 24
-  size: 184, 171
-  orig: 184, 171
+  xy: 992, 1348
+  size: 256, 236
+  orig: 256, 236
   offset: 0, 0
   index: -1
 mouth1
   rotate: false
-  xy: 601, 46
-  size: 16, 15
-  orig: 16, 15
+  xy: 1316, 1612
+  size: 128, 120
+  orig: 128, 120
   offset: 0, 0
   index: -1
 mouth2
   rotate: false
-  xy: 972, 832
-  size: 16, 15
-  orig: 16, 15
+  xy: 1256, 1348
+  size: 128, 120
+  orig: 128, 120
   offset: 0, 0
   index: -1
 
 Fairy2.png
-size: 128,128
+size: 320,256
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
 side_hair
   rotate: false
-  xy: 2, 2
-  size: 101, 88
-  orig: 101, 88
+  xy: 4, 4
+  size: 256, 224
+  orig: 256, 224
   offset: 0, 0
   index: -1

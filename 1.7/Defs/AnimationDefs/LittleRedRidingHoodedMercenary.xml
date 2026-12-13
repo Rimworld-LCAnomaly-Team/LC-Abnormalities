@@ -1266,7 +1266,7 @@
         <key>LittleRed_Torso</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5046, 0.5589)</pivot>
+          <pivot>(0.5029, 0.4170)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>20.05</angle></li>
             <li><tick>5</tick><angle>-31.06</angle></li>
@@ -2019,7 +2019,7 @@
         <key>LittleRed_Torso</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.5046, 0.5589)</pivot>
+          <pivot>(0.5029, 0.4170)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>11.66</angle></li>
             <li><tick>8</tick><angle>7.17</angle></li>

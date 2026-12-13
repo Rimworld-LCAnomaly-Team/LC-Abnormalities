@@ -13,9 +13,11 @@ using Verse.AI;
 
 namespace LCAbnormalities.LittleRedRidingHoodedMercenary
 {
-    public class LC_LittleRedPawn : LC_StandardEntityPawn, ILCMeleeAnimation
+    public class LC_LittleRedPawn : LC_StandardEntityPawn, ILCMeleeAnimation, ILCDirectRangedAttack
     {
         private bool facingLeft;
+
+        public float RangedAttackRange(Thing target) => Position.DistanceTo(target.Position) > 2.6f ? RedComp?.PropsRed.shotgunRange ?? 0f : 0f;
 
         public CompLittleRedRidingHoodedMercenary RedComp => EntityComp as CompLittleRedRidingHoodedMercenary;
 

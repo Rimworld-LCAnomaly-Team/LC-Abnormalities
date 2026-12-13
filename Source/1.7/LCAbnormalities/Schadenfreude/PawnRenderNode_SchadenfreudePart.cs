@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -6,7 +7,7 @@ using Verse;
 namespace LCAbnormalities.Schadenfreude
 {
     /// <summary>幸灾乐祸多部件骨骼渲染节点：支持锁孔眼自然眨眼/血红狂暴切换，以及铁盒/蛛腿/双电锯形态显隐。</summary>
-    public class PawnRenderNode_SchadenfreudePart : PawnRenderNode
+    public class PawnRenderNode_SchadenfreudePart : PawnRenderNode_CroppedPart
     {
         private readonly Dictionary<string, Graphic> cachedGraphics = new Dictionary<string, Graphic>();
 
@@ -27,16 +28,6 @@ namespace LCAbnormalities.Schadenfreude
         public static CompSchadenfreude GetSchadenComp(Pawn pawn)
         {
             return (pawn as LC_SchadenfreudePawn)?.SchadenComp ?? pawn?.TryGetComp<CompSchadenfreude>();
-        }
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            if (meshSet == null)
-            {
-                return null;
-            }
-
-            return meshSet.MeshAt(Rot4.South);
         }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)

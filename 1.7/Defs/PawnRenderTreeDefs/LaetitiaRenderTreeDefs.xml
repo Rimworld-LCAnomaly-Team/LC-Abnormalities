@@ -16,6 +16,7 @@
           <children>
             <!-- LegLeft -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_CroppedStillPart</nodeClass>
               <debugLabel>Laetitia_LegLeft</debugLabel>
               <tagDef>Laetitia_LegLeft</tagDef>
               <linkedBodyPartsGroup>Laetitia_LegLeft</linkedBodyPartsGroup>
@@ -32,6 +33,7 @@
             </li>
             <!-- LegRight -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_CroppedStillPart</nodeClass>
               <debugLabel>Laetitia_LegRight</debugLabel>
               <tagDef>Laetitia_LegRight</tagDef>
               <linkedBodyPartsGroup>Laetitia_LegRight</linkedBodyPartsGroup>
@@ -48,6 +50,7 @@
             </li>
             <!-- Skirt -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_CroppedStillPart</nodeClass>
               <debugLabel>Laetitia_Skirt</debugLabel>
               <tagDef>Laetitia_Skirt</tagDef>
               <linkedBodyPartsGroup>Laetitia_Skirt</linkedBodyPartsGroup>
@@ -64,6 +67,7 @@
             </li>
             <!-- ArmLeft -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_CroppedStillPart</nodeClass>
               <debugLabel>Laetitia_ArmLeft</debugLabel>
               <tagDef>Laetitia_ArmLeft</tagDef>
               <linkedBodyPartsGroup>Laetitia_ArmLeft</linkedBodyPartsGroup>
@@ -80,6 +84,7 @@
             </li>
             <!-- ArmRight -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_CroppedStillPart</nodeClass>
               <debugLabel>Laetitia_ArmRight</debugLabel>
               <tagDef>Laetitia_ArmRight</tagDef>
               <linkedBodyPartsGroup>Laetitia_ArmRight</linkedBodyPartsGroup>
@@ -96,6 +101,7 @@
             </li>
             <!-- Head (eyes are children so they follow head tilt without drifting) -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_CroppedStillPart</nodeClass>
               <debugLabel>Laetitia_Head</debugLabel>
               <tagDef>Laetitia_Head</tagDef>
               <linkedBodyPartsGroup>Laetitia_Head</linkedBodyPartsGroup>
@@ -112,6 +118,7 @@
               <children>
                 <!-- EyeLeft -->
                 <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+                  <nodeClass>LCAbnormalities.Shared.PawnRenderNode_CroppedStillPart</nodeClass>
                   <debugLabel>Laetitia_EyeLeft</debugLabel>
                   <tagDef>Laetitia_EyeLeft</tagDef>
                   <linkedBodyPartsGroup>Laetitia_EyeLeft</linkedBodyPartsGroup>
@@ -128,6 +135,7 @@
                 </li>
                 <!-- EyeRight -->
                 <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+                  <nodeClass>LCAbnormalities.Shared.PawnRenderNode_CroppedStillPart</nodeClass>
                   <debugLabel>Laetitia_EyeRight</debugLabel>
                   <tagDef>Laetitia_EyeRight</tagDef>
                   <linkedBodyPartsGroup>Laetitia_EyeRight</linkedBodyPartsGroup>
@@ -146,6 +154,7 @@
             </li>
             <!-- BodyUpper (collar bow overlaps chin, ruffles overlap sleeves, bodice overlaps skirt) -->
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_CroppedStillPart</nodeClass>
               <debugLabel>Laetitia_BodyUpper</debugLabel>
               <tagDef>Laetitia_BodyUpper</tagDef>
               <linkedBodyPartsGroup>Laetitia_BodyUpper</linkedBodyPartsGroup>

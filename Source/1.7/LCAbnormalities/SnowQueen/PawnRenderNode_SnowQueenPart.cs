@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using UnityEngine;
 using Verse;
@@ -7,7 +8,7 @@ namespace LCAbnormalities.SnowQueen
     /// <summary>
     /// 冰雪女皇 Spine 部件渲染节点：使用 1x1 标准化单位网格确保烘焙 UV 枢轴与关键帧旋转严格对齐。
     /// </summary>
-    public class PawnRenderNode_SnowQueenPart : PawnRenderNode
+    public class PawnRenderNode_SnowQueenPart : PawnRenderNode_CroppedPart
     {
         private Graphic cachedGraphic;
 
@@ -19,11 +20,6 @@ namespace LCAbnormalities.SnowQueen
         }
 
         public override bool FlipGraphic(PawnDrawParms parms) => false;
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            return meshSet?.MeshAt(Rot4.South);
-        }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)
         {

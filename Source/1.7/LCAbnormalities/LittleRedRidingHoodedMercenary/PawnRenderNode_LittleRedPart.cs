@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -10,20 +11,20 @@ namespace LCAbnormalities.LittleRedRidingHoodedMercenary
     /// 支持主线程预加载左右镜像贴图、冷静黑影兜帽 / 暴走猩红疤面切换、
     /// 收容时收起双武器与兜帽阴影显隐、以及飞镰掷出期间右手弯镰动态隐藏。
     /// </summary>
-    public class PawnRenderNode_LittleRedPart : PawnRenderNode
+    public class PawnRenderNode_LittleRedPart : PawnRenderNode_CroppedPart
     {
         private readonly Dictionary<string, Graphic> cachedGraphics = new Dictionary<string, Graphic>();
 
         public PawnRenderNodeProperties_LittleRedPart PartProps => Props as PawnRenderNodeProperties_LittleRedPart;
 
         public PawnRenderNode_LittleRedPart(Pawn pawn, PawnRenderNodeProperties props, PawnRenderTree tree)
-            : base(pawn, props, tree)
+            : base(pawn, props, tree, (props as PawnRenderNodeProperties_LittleRedPart)?.texPathLeft)
         {
         }
 
         public override bool FlipGraphic(PawnDrawParms parms) => false;
 
-        public bool ShouldUseLeftFacing(PawnDrawParms parms)
+        public override bool ShouldUseLeftFacing(PawnDrawParms parms)
         {
             if (parms.Portrait)
             {
@@ -41,11 +42,6 @@ namespace LCAbnormalities.LittleRedRidingHoodedMercenary
             }
 
             return parms.facing == Rot4.West;
-        }
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            return meshSet?.MeshAt(Rot4.South);
         }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)

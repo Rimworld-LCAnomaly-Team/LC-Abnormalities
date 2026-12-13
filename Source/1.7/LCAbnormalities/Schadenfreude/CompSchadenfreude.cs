@@ -417,8 +417,11 @@ namespace LCAbnormalities.Schadenfreude
             Vector3 toPos = target.DrawPos;
             float yaw = (toPos - fromPos).AngleFlat();
 
-            LCAbnormalitiesHelper.PlaySoundAt(SchadenfreudeDefOf.LC_Schadenfreude_Blood, target);
             SchadenfreudeVfxUtility.SpawnDrillThrust(self.Map, fromPos, toPos, lifeTicks: 18);
+            if (!LCCombatAccuracy.RollDirectAttack(self, target))
+                return;
+
+            LCAbnormalitiesHelper.PlaySoundAt(SchadenfreudeDefOf.LC_Schadenfreude_Blood, target);
             SchadenfreudeVfxUtility.SpawnBloodBurst(self.Map, toPos, yaw, scale: 1.15f, lifeTicks: 18);
             FleckMaker.ThrowMicroSparks(toPos, self.Map);
 

@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -6,7 +7,7 @@ using Verse;
 namespace LCAbnormalities.AllAroundHelper
 {
     /// <summary>小帮手多部件骨骼渲染节点：支持 Lv1/Lv2/Lv3 形态切换、面部红眼警报/宕机熄灭切换与高速锯盘自转。</summary>
-    public class PawnRenderNode_AllAroundHelperPart : PawnRenderNode
+    public class PawnRenderNode_AllAroundHelperPart : PawnRenderNode_CroppedPart
     {
         private readonly Dictionary<string, Graphic> cachedGraphics = new Dictionary<string, Graphic>();
 
@@ -27,16 +28,6 @@ namespace LCAbnormalities.AllAroundHelper
         public static CompAllAroundHelper GetHelperComp(Pawn pawn)
         {
             return (pawn as LC_AllAroundHelperPawn)?.HelperComp ?? pawn?.TryGetComp<CompAllAroundHelper>();
-        }
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            if (meshSet == null)
-            {
-                return null;
-            }
-
-            return meshSet.MeshAt(Rot4.South);
         }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)

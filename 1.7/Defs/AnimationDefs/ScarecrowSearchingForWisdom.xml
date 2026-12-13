@@ -319,7 +319,7 @@
         <key>Scarecrow_ArmFrontRake</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4897, 0.433)</pivot>
+          <pivot>(0.4883, 0.4297)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-0.06</angle></li>
             <li><tick>76</tick><angle>-12.79</angle></li>
@@ -639,7 +639,7 @@
         <key>Scarecrow_ArmFrontRake</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4897, 0.433)</pivot>
+          <pivot>(0.4883, 0.4297)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-16.79</angle></li>
             <li><tick>68</tick><angle>12.66</angle></li>
@@ -832,19 +832,19 @@
           <pivot>(0.5536, 0.4371)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-0.06</angle></li>
-            <li><tick>4</tick><offset>(0.0002,0,-0.035)</offset><angle>-20.53</angle><scale>(0.787,1,1.251)</scale></li>
-            <li><tick>8</tick><offset>(0.0002,0,-0.0444)</offset><angle>-18.26</angle><scale>(0.775,1,1.285)</scale></li>
-            <li><tick>12</tick><offset>(0.0002,0,-0.0485)</offset><angle>-16.47</angle><scale>(0.764,1,1.307)</scale></li>
-            <li><tick>16</tick><offset>(0.0002,0,-0.0476)</offset><angle>-15.09</angle><scale>(0.753,1,1.315)</scale></li>
-            <li><tick>20</tick><offset>(0.0002,0,-0.0427)</offset><angle>-14.06</angle><scale>(0.743,1,1.311)</scale></li>
-            <li><tick>24</tick><offset>(0.0002,0,-0.0352)</offset><angle>-13.34</angle><scale>(0.734,1,1.298)</scale></li>
-            <li><tick>28</tick><offset>(0.0002,0,-0.0434)</offset><angle>-177.05</angle><scale>(1.065,1,0.885)</scale></li>
-            <li><tick>32</tick><offset>(0.0003,0,-0.0338)</offset><angle>-177.49</angle><scale>(1.075,1,0.879)</scale></li>
-            <li><tick>36</tick><offset>(0.0003,0,-0.0136)</offset><angle>-178.26</angle><scale>(1.093,1,0.878)</scale></li>
-            <li><tick>40</tick><offset>(0.0002,0,-0.0229)</offset><angle>-176.77</angle><scale>(1.073,1,0.896)</scale></li>
-            <li><tick>44</tick><offset>(0.0001,0,-0.0278)</offset><angle>70.19</angle><scale>(0.759,1,1.258)</scale></li>
-            <li><tick>48</tick><offset>(0.0001,0,-0.0278)</offset><angle>9.29</angle><scale>(1.094,1,0.854)</scale></li>
-            <li><tick>52</tick><offset>(0.0001,0,-0.0278)</offset><angle>9.29</angle><scale>(1.094,1,0.854)</scale></li>
+            <li><tick>4</tick><offset>(0.00003,0,-0.00586)</offset><angle>-20.53</angle><scale>(0.787,1,1.251)</scale></li>
+            <li><tick>8</tick><offset>(0.00003,0,-0.00586)</offset><angle>-18.26</angle><scale>(0.775,1,1.285)</scale></li>
+            <li><tick>12</tick><offset>(0.00002,0,-0.00586)</offset><angle>-16.47</angle><scale>(0.764,1,1.307)</scale></li>
+            <li><tick>16</tick><offset>(0.00002,0,-0.00586)</offset><angle>-15.09</angle><scale>(0.753,1,1.315)</scale></li>
+            <li><tick>20</tick><offset>(0.00003,0,-0.00586)</offset><angle>-14.06</angle><scale>(0.743,1,1.311)</scale></li>
+            <li><tick>24</tick><offset>(0.00003,0,-0.00586)</offset><angle>-13.34</angle><scale>(0.734,1,1.298)</scale></li>
+            <li><tick>28</tick><offset>(0.00003,0,-0.00586)</offset><angle>-177.05</angle><scale>(1.065,1,0.885)</scale></li>
+            <li><tick>32</tick><offset>(0.00005,0,-0.00586)</offset><angle>-177.49</angle><scale>(1.075,1,0.879)</scale></li>
+            <li><tick>36</tick><offset>(0.00013,0,-0.00586)</offset><angle>-178.26</angle><scale>(1.093,1,0.878)</scale></li>
+            <li><tick>40</tick><offset>(0.00005,0,-0.00586)</offset><angle>-176.77</angle><scale>(1.073,1,0.896)</scale></li>
+            <li><tick>44</tick><offset>(0.00002,0,-0.00586)</offset><angle>70.19</angle><scale>(0.759,1,1.258)</scale></li>
+            <li><tick>48</tick><offset>(0.00002,0,-0.00586)</offset><angle>9.29</angle><scale>(1.094,1,0.854)</scale></li>
+            <li><tick>52</tick><offset>(0.00002,0,-0.00586)</offset><angle>9.29</angle><scale>(1.094,1,0.854)</scale></li>
           </keyframes>
         </value>
       </li>
@@ -937,17 +937,17 @@
         <key>Scarecrow_ArmFrontRake</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4897, 0.433)</pivot>
+          <pivot>(0.4883, 0.4297)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-0.06</angle></li>
             <li><tick>4</tick></li>
             <li><tick>8</tick><offset>(0,0,-0.0031)</offset><angle>-48.92</angle><scale>(0.967,1,1.028)</scale></li>
             <li><tick>12</tick><offset>(0,0,0.0029)</offset><angle>-46.3</angle><scale>(0.962,1,0.993)</scale></li>
-            <li><tick>16</tick><offset>(0.0001,0,-0.0068)</offset><angle>-40.07</angle><scale>(0.916,1,1.082)</scale></li>
-            <li><tick>20</tick><offset>(0.0003,0,-0.0645)</offset><angle>-27.73</angle><scale>(0.788,1,0.083)</scale></li>
-            <li><tick>24</tick><offset>(0.0003,0,-0.0662)</offset><angle>-22.5</angle><scale>(0.891,1,1.312)</scale></li>
-            <li><tick>28</tick><offset>(0.0001,0,-0.0082)</offset><angle>-14.17</angle><scale>(1.166,1,1.141)</scale></li>
-            <li><tick>32</tick><offset>(0,0,0.0048)</offset><angle>-0.43</angle><scale>(1.223,1,1.062)</scale></li>
+            <li><tick>16</tick><offset>(0.00005,0,-0.00352)</offset><angle>-40.07</angle><scale>(0.916,1,1.082)</scale></li>
+            <li><tick>20</tick><offset>(0.00002,0,-0.00352)</offset><angle>-27.73</angle><scale>(0.788,1,0.083)</scale></li>
+            <li><tick>24</tick><offset>(0.00002,0,-0.00352)</offset><angle>-22.5</angle><scale>(0.891,1,1.312)</scale></li>
+            <li><tick>28</tick><offset>(0.00004,0,-0.00352)</offset><angle>-14.17</angle><scale>(1.166,1,1.141)</scale></li>
+            <li><tick>32</tick><offset>(0.00000,0,0.00352)</offset><angle>-0.43</angle><scale>(1.223,1,1.062)</scale></li>
             <li><tick>36</tick><angle>13.63</angle><scale>(1.131,1,0.921)</scale></li>
             <li><tick>40</tick><angle>27.65</angle></li>
             <li><tick>48</tick><angle>55.67</angle></li>
@@ -1230,7 +1230,7 @@
         <key>Scarecrow_ArmFrontRake</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4897, 0.433)</pivot>
+          <pivot>(0.4883, 0.4297)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>8</tick><angle>-54.66</angle></li>
@@ -1380,14 +1380,14 @@
           <workerType>AnimationWorker_Keyframes</workerType>
           <pivot>(0.5536, 0.4371)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(0.0002,0,-0.035)</offset><angle>-20.54</angle><scale>(0.786,1,1.252)</scale></li>
-            <li><tick>4</tick><offset>(0.0001,0,-0.0319)</offset><angle>-12.14</angle><scale>(0.883,1,1.148)</scale></li>
-            <li><tick>8</tick><offset>(0.0001,0,-0.0286)</offset><angle>-4.72</angle><scale>(0.961,1,1.052)</scale></li>
-            <li><tick>12</tick><offset>(0.0001,0,-0.0251)</offset><angle>2.28</angle><scale>(1.018,1,0.975)</scale></li>
-            <li><tick>16</tick><offset>(0.0001,0,-0.0217)</offset><angle>9.23</angle><scale>(1.056,1,0.923)</scale></li>
-            <li><tick>20</tick><offset>(0.0001,0,-0.0184)</offset><angle>16.37</angle><scale>(1.074,1,0.9)</scale></li>
-            <li><tick>24</tick><offset>(0.0001,0,-0.0135)</offset><angle>24.19</angle><scale>(1.077,1,0.901)</scale></li>
-            <li><tick>28</tick><offset>(0,0,-0.0093)</offset><angle>32.59</angle><scale>(1.07,1,0.915)</scale></li>
+            <li><tick>0</tick><offset>(0.00003,0,-0.00586)</offset><angle>-20.54</angle><scale>(0.786,1,1.252)</scale></li>
+            <li><tick>4</tick><offset>(0.00002,0,-0.00586)</offset><angle>-12.14</angle><scale>(0.883,1,1.148)</scale></li>
+            <li><tick>8</tick><offset>(0.00002,0,-0.00586)</offset><angle>-4.72</angle><scale>(0.961,1,1.052)</scale></li>
+            <li><tick>12</tick><offset>(0.00002,0,-0.00586)</offset><angle>2.28</angle><scale>(1.018,1,0.975)</scale></li>
+            <li><tick>16</tick><offset>(0.00003,0,-0.00586)</offset><angle>9.23</angle><scale>(1.056,1,0.923)</scale></li>
+            <li><tick>20</tick><offset>(0.00003,0,-0.00586)</offset><angle>16.37</angle><scale>(1.074,1,0.9)</scale></li>
+            <li><tick>24</tick><offset>(0.00004,0,-0.00586)</offset><angle>24.19</angle><scale>(1.077,1,0.901)</scale></li>
+            <li><tick>28</tick><offset>(0.00000,0,-0.00586)</offset><angle>32.59</angle><scale>(1.07,1,0.915)</scale></li>
             <li><tick>32</tick><offset>(0,0,-0.0058)</offset><angle>34.14</angle><scale>(1.06,1,0.931)</scale></li>
             <li><tick>36</tick><offset>(0,0,-0.0031)</offset><angle>27.79</angle><scale>(1.046,1,0.949)</scale></li>
             <li><tick>40</tick><offset>(0,0,-0.0012)</offset><angle>20.62</angle><scale>(1.028,1,0.971)</scale></li>
@@ -1461,7 +1461,7 @@
         <key>Scarecrow_ArmFrontRake</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4897, 0.433)</pivot>
+          <pivot>(0.4883, 0.4297)</pivot>
           <keyframes>
             <li><tick>0</tick></li>
             <li><tick>28</tick><angle>19.02</angle></li>
@@ -1620,12 +1620,12 @@
             <li><tick>60</tick></li>
             <li><tick>64</tick><offset>(-0.0023,0,-0.0036)</offset><angle>-23.52</angle><scale>(0.975,1,1.026)</scale></li>
             <li><tick>68</tick><offset>(-0.0036,0,0.0029)</offset><angle>-49.15</angle><scale>(0.98,1,1.019)</scale></li>
-            <li><tick>72</tick><offset>(-0.0004,0,0.0123)</offset><angle>-72.59</angle><scale>(1.07,1,0.936)</scale></li>
-            <li><tick>92</tick><offset>(-0.0012,0,0.012)</offset><angle>-70.76</angle><scale>(1.061,1,0.945)</scale></li>
-            <li><tick>96</tick><offset>(-0.0001,0,0.0123)</offset><angle>-69.69</angle><scale>(1.068,1,0.938)</scale></li>
-            <li><tick>100</tick><offset>(0.001,0,0.0121)</offset><angle>-63.38</angle><scale>(1.066,1,0.94)</scale></li>
-            <li><tick>104</tick><offset>(0.001,0,0.0121)</offset><angle>-57.65</angle><scale>(1.059,1,0.947)</scale></li>
-            <li><tick>110</tick><offset>(0.001,0,0.0121)</offset><angle>-57.65</angle><scale>(1.059,1,0.947)</scale></li>
+            <li><tick>72</tick><offset>(-0.00019,0,0.00586)</offset><angle>-72.59</angle><scale>(1.07,1,0.936)</scale></li>
+            <li><tick>92</tick><offset>(-0.00058,0,0.00583)</offset><angle>-70.76</angle><scale>(1.061,1,0.945)</scale></li>
+            <li><tick>96</tick><offset>(-0.00005,0,0.00586)</offset><angle>-69.69</angle><scale>(1.068,1,0.938)</scale></li>
+            <li><tick>100</tick><offset>(0.00048,0,0.00584)</offset><angle>-63.38</angle><scale>(1.066,1,0.94)</scale></li>
+            <li><tick>104</tick><offset>(0.00048,0,0.00584)</offset><angle>-57.65</angle><scale>(1.059,1,0.947)</scale></li>
+            <li><tick>110</tick><offset>(0.00048,0,0.00584)</offset><angle>-57.65</angle><scale>(1.059,1,0.947)</scale></li>
           </keyframes>
         </value>
       </li>
@@ -1707,17 +1707,17 @@
         <key>Scarecrow_ArmFrontRake</key>
         <value>
           <workerType>AnimationWorker_Keyframes</workerType>
-          <pivot>(0.4897, 0.433)</pivot>
+          <pivot>(0.4883, 0.4297)</pivot>
           <keyframes>
             <li><tick>0</tick><angle>-0.06</angle></li>
             <li><tick>60</tick></li>
-            <li><tick>64</tick><offset>(0.0025,0,-0.0059)</offset><angle>-1.41</angle><scale>(0.989,1,1.01)</scale></li>
-            <li><tick>68</tick><offset>(0.0004,0,0.0079)</offset><angle>-3.15</angle><scale>(1.006,1,0.994)</scale></li>
-            <li><tick>72</tick><offset>(-0.0106,0,0.0169)</offset><angle>-5.3</angle><scale>(0.96,1,1.034)</scale></li>
-            <li><tick>92</tick><offset>(-0.0118,0,0.0146)</offset><angle>10.41</angle><scale>(0.956,1,1.039)</scale></li>
-            <li><tick>96</tick><offset>(-0.0112,0,0.016)</offset><angle>13.56</angle><scale>(0.965,1,1.031)</scale></li>
-            <li><tick>104</tick><offset>(-0.0105,0,0.0172)</offset><angle>3.55</angle><scale>(0.962,1,1.032)</scale></li>
-            <li><tick>110</tick><offset>(-0.0105,0,0.0172)</offset><angle>3.55</angle><scale>(0.962,1,1.032)</scale></li>
+            <li><tick>64</tick><offset>(0.00137,0,-0.00324)</offset><angle>-1.41</angle><scale>(0.989,1,1.01)</scale></li>
+            <li><tick>68</tick><offset>(0.00018,0,0.00351)</offset><angle>-3.15</angle><scale>(1.006,1,0.994)</scale></li>
+            <li><tick>72</tick><offset>(-0.00187,0,0.00298)</offset><angle>-5.3</angle><scale>(0.96,1,1.034)</scale></li>
+            <li><tick>92</tick><offset>(-0.00221,0,0.00273)</offset><angle>10.41</angle><scale>(0.956,1,1.039)</scale></li>
+            <li><tick>96</tick><offset>(-0.00202,0,0.00288)</offset><angle>13.56</angle><scale>(0.965,1,1.031)</scale></li>
+            <li><tick>104</tick><offset>(-0.00183,0,0.00300)</offset><angle>3.55</angle><scale>(0.962,1,1.032)</scale></li>
+            <li><tick>110</tick><offset>(-0.00183,0,0.00300)</offset><angle>3.55</angle><scale>(0.962,1,1.032)</scale></li>
           </keyframes>
         </value>
       </li>

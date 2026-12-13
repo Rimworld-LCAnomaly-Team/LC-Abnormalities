@@ -73,11 +73,12 @@
             </li>
             <li Class="LCAnomalyCore.Render.PawnRenderNodeProperties_StillState">
               <nodeClass>LCAbnormalities.Shared.PawnRenderNode_FrontFacingPart</nodeClass>
+              <!-- 躯体沿用 AnimalPart 的倾斜网格，前景的下颚、眼组和足部需要留出高度。 -->
               <debugLabel>Bone3</debugLabel>
               <tagDef>Bone3</tagDef>
               <texPath>Things/Pawn/LaetitiaMonster/Attachments/mouth</texPath>
               <useRottenColor>true</useRottenColor>
-              <baseLayer>7</baseLayer>
+              <baseLayer>12</baseLayer>
               <offset>0,0</offset>
               <drawSize>2.5,2.5</drawSize>
             </li>
@@ -87,7 +88,7 @@
               <tagDef>Bone2</tagDef>
               <texPath>Things/Pawn/LaetitiaMonster/Attachments/eyes</texPath>
               <useRottenColor>true</useRottenColor>
-              <baseLayer>8</baseLayer>
+              <baseLayer>13</baseLayer>
               <offset>0,0</offset>
               <drawSize>2.5,2.5</drawSize>
             </li>
@@ -97,7 +98,7 @@
               <tagDef>r5_1</tagDef>
               <texPath>Things/Pawn/LaetitiaMonster/Attachments/r5_1</texPath>
               <useRottenColor>true</useRottenColor>
-              <baseLayer>9</baseLayer>
+              <baseLayer>14</baseLayer>
               <offset>0,0</offset>
               <drawSize>2.5,2.5</drawSize>
               <children>
@@ -107,7 +108,7 @@
                   <tagDef>r5_2</tagDef>
                   <texPath>Things/Pawn/LaetitiaMonster/Attachments/r5_2</texPath>
                   <useRottenColor>true</useRottenColor>
-                  <baseLayer>10</baseLayer>
+                  <baseLayer>15</baseLayer>
                   <offset>0,0</offset>
                   <drawSize>1,1</drawSize>
                 </li>
@@ -119,7 +120,7 @@
               <tagDef>r2_1</tagDef>
               <texPath>Things/Pawn/LaetitiaMonster/Attachments/r2_1</texPath>
               <useRottenColor>true</useRottenColor>
-              <baseLayer>11</baseLayer>
+              <baseLayer>16</baseLayer>
               <offset>0,0</offset>
               <drawSize>2.5,2.5</drawSize>
               <children>
@@ -129,7 +130,7 @@
                   <tagDef>r2_2</tagDef>
                   <texPath>Things/Pawn/LaetitiaMonster/Attachments/r2_2</texPath>
                   <useRottenColor>true</useRottenColor>
-                  <baseLayer>12</baseLayer>
+                  <baseLayer>17</baseLayer>
                   <offset>0,0</offset>
                   <drawSize>1,1</drawSize>
                 </li>
@@ -141,7 +142,7 @@
               <tagDef>r1_1</tagDef>
               <texPath>Things/Pawn/LaetitiaMonster/Attachments/r1_1</texPath>
               <useRottenColor>true</useRottenColor>
-              <baseLayer>13</baseLayer>
+              <baseLayer>18</baseLayer>
               <offset>0,0</offset>
               <drawSize>2.5,2.5</drawSize>
               <children>
@@ -151,7 +152,7 @@
                   <tagDef>r1_2</tagDef>
                   <texPath>Things/Pawn/LaetitiaMonster/Attachments/r1_2</texPath>
                   <useRottenColor>true</useRottenColor>
-                  <baseLayer>14</baseLayer>
+                  <baseLayer>19</baseLayer>
                   <offset>0,0</offset>
                   <drawSize>1,1</drawSize>
                 </li>

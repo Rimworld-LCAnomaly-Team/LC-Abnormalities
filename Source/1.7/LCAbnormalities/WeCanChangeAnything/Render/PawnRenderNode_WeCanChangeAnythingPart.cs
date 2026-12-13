@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -9,7 +10,7 @@ namespace LCAbnormalities.WeCanChangeAnything
     /// 我们可以改变一切多部件骨骼渲染节点：
     /// 支持开合门、四连铰链伸缩、三阶段递增摇晃、门缝递进血渍、像素笑眼/红心闪烁与处决后的染血内腔展示。
     /// </summary>
-    public class PawnRenderNode_WeCanChangeAnythingPart : PawnRenderNode
+    public class PawnRenderNode_WeCanChangeAnythingPart : PawnRenderNode_CroppedPart
     {
         private readonly Dictionary<string, Graphic> cachedGraphics = new Dictionary<string, Graphic>();
 
@@ -30,16 +31,6 @@ namespace LCAbnormalities.WeCanChangeAnything
         public static bool IsHeldOnPlatform(Pawn pawn)
         {
             return GetIronComp(pawn)?.HeldUnit != null;
-        }
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            if (meshSet == null)
-            {
-                return null;
-            }
-
-            return meshSet.MeshAt(Rot4.South);
         }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)

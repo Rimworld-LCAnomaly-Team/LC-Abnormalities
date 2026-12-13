@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -11,14 +12,14 @@ namespace LCAbnormalities.VoidDream
     /// 2) 变身瞬间：5 帧手绘羊毛云爆发遮掩绵羊→公鸡切换；
     /// 3) 公鸡形态：双腿交替步态、垂落羊头与黑丝眼尾摆动、长颈四瞳游弋、主眼眨眼/警觉切换与张喙啼鸣。
     /// </summary>
-    public class PawnRenderNode_VoidDreamPart : PawnRenderNode
+    public class PawnRenderNode_VoidDreamPart : PawnRenderNode_CroppedPart
     {
         private readonly Dictionary<string, Graphic> cachedGraphics = new Dictionary<string, Graphic>();
 
         public PawnRenderNodeProperties_VoidDreamPart PartProps => Props as PawnRenderNodeProperties_VoidDreamPart;
 
         public PawnRenderNode_VoidDreamPart(Pawn pawn, PawnRenderNodeProperties props, PawnRenderTree tree)
-            : base(pawn, props, tree)
+            : base(pawn, props, tree, (props as PawnRenderNodeProperties_VoidDreamPart)?.texPathLeft)
         {
         }
 
@@ -35,7 +36,7 @@ namespace LCAbnormalities.VoidDream
             return (pawn as LC_VoidDreamPawn)?.DreamComp ?? pawn?.TryGetComp<CompVoidDream>();
         }
 
-        public bool ShouldUseLeftFacing(PawnDrawParms parms)
+        public override bool ShouldUseLeftFacing(PawnDrawParms parms)
         {
             PawnRenderNodeProperties_VoidDreamPart partProps = PartProps;
             if (partProps == null || !partProps.flipOnWest)
@@ -64,16 +65,6 @@ namespace LCAbnormalities.VoidDream
             }
 
             return false;
-        }
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            if (meshSet == null)
-            {
-                return null;
-            }
-
-            return meshSet.MeshAt(Rot4.South);
         }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)

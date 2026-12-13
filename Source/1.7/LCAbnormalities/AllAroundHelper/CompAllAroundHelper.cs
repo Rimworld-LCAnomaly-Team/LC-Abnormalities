@@ -44,6 +44,9 @@ namespace LCAbnormalities.AllAroundHelper
 
         internal bool IsSpinning => IsDashing || (parent as LC_AllAroundHelperPawn)?.IsMeleeSpinning == true;
 
+        internal const float RotorStartProgress = 0.68f;
+        internal bool ShowChargeRotor => IsCharging && ChargeProgress >= RotorStartProgress;
+
         public IntVec3 DashTargetCell => dashTargetCell;
 
         public float ChargeProgress
@@ -172,7 +175,11 @@ namespace LCAbnormalities.AllAroundHelper
             if (chargeTicksLeft > 0)
             {
                 pawn.pather?.StopDead();
+                bool rotorWasVisible = ShowChargeRotor;
                 chargeTicksLeft--;
+                // 蓄力过程中动画和朝向都可能不变。只在锯盘出现时刷新一次绘制列表。
+                if (!rotorWasVisible && ShowChargeRotor && pawn.Drawer?.renderer?.renderTree?.rootNode is { } root)
+                    root.requestRecache = true;
                 if (activeTelegraph == null || activeTelegraph.Destroyed || activeTelegraph.Map != pawn.Map)
                 {
                     activeTelegraph = AllAroundHelperVfxUtility.SpawnChargeTelegraph(pawn, dashTargetCell);

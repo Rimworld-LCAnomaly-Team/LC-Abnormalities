@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using NothingThere.Comp;
 using NothingThere.Things;
@@ -8,7 +9,7 @@ using Verse;
 namespace NothingThere.Render
 {
     /// <summary>一无所有分段骨骼渲染节点：支持状态切换、独立左向贴图与动态伪装立绘。</summary>
-    public class PawnRenderNode_NothingTherePart : PawnRenderNode
+    public class PawnRenderNode_NothingTherePart : PawnRenderNode_CroppedPart
     {
         private Graphic cachedGraphic;
         private Graphic cachedGraphicLeft;
@@ -16,14 +17,14 @@ namespace NothingThere.Render
         public PawnRenderNodeProperties_NothingTherePart PartProps => Props as PawnRenderNodeProperties_NothingTherePart;
 
         public PawnRenderNode_NothingTherePart(Pawn pawn, PawnRenderNodeProperties props, PawnRenderTree tree)
-            : base(pawn, props, tree)
+            : base(pawn, props, tree, (props as PawnRenderNodeProperties_NothingTherePart)?.texPathLeft)
         {
         }
 
         /// <summary>禁用引擎默认的 West 网格反转，避免与人形 MeshSet 的西向翻转双重抵消。</summary>
         public override bool FlipGraphic(PawnDrawParms parms) => false;
 
-        public bool ShouldUseLeftFacing(PawnDrawParms parms)
+        public override bool ShouldUseLeftFacing(PawnDrawParms parms)
         {
             PawnRenderNodeProperties_NothingTherePart partProps = PartProps;
             if (partProps == null || !partProps.flipOnWest)
@@ -62,7 +63,7 @@ namespace NothingThere.Render
                 && parms.facing == Rot4.West && parms.pawn is LC_NothingTherePawn pawn
                 && pawn.SelfEntityComp is { CurrentForm: NothingThereForm.Form1_Disguised, CachedDisguiseMaterial: null })
                 return MeshPool.GridPlaneFlip(mesh);
-            return mesh;
+            return base.GetMesh(parms);
         }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)

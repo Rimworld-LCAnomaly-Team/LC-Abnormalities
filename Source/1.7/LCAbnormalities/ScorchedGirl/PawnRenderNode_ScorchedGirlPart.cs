@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -6,7 +7,7 @@ using Verse;
 namespace LCAbnormalities.ScorchedGirl
 {
     /// <summary>焦化少女分段骨骼渲染节点：预加载全部蜡笔帧、表情贴图及左向镜像变体，确保多线程渲染安全。</summary>
-    public class PawnRenderNode_ScorchedGirlPart : PawnRenderNode
+    public class PawnRenderNode_ScorchedGirlPart : PawnRenderNode_CroppedPart
     {
         private readonly Dictionary<string, Graphic> cachedGraphics = new Dictionary<string, Graphic>();
 
@@ -14,14 +15,14 @@ namespace LCAbnormalities.ScorchedGirl
             Props as PawnRenderNodeProperties_ScorchedGirlPart;
 
         public PawnRenderNode_ScorchedGirlPart(Pawn pawn, PawnRenderNodeProperties props, PawnRenderTree tree)
-            : base(pawn, props, tree)
+            : base(pawn, props, tree, (props as PawnRenderNodeProperties_ScorchedGirlPart)?.texPathLeft)
         {
         }
 
         /// <summary>禁用引擎默认的 West 网格反转，由独立左向镜像贴图与枢轴/旋转镜像统一处理。</summary>
         public override bool FlipGraphic(PawnDrawParms parms) => false;
 
-        public bool ShouldUseLeftFacing(PawnDrawParms parms)
+        public override bool ShouldUseLeftFacing(PawnDrawParms parms)
         {
             PawnRenderNodeProperties_ScorchedGirlPart partProps = PartProps;
             if (partProps == null || !partProps.flipOnWest)
@@ -50,16 +51,6 @@ namespace LCAbnormalities.ScorchedGirl
             }
 
             return false;
-        }
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            if (meshSet == null)
-            {
-                return null;
-            }
-
-            return meshSet.MeshAt(Rot4.South);
         }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)

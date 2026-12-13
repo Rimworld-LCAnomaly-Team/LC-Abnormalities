@@ -72,6 +72,12 @@
                   <baseLayer>30</baseLayer>
                   <children>
                     <li Class="LCAbnormalities.ScarecrowSearchingForWisdom.PawnRenderNodeProperties_ScarecrowPart">
+                      <debugLabel>SC_Gut5</debugLabel>
+                      <role>Scarecrow_LegFrontUpper</role>
+                      <texPath>Things/Pawn/ScarecrowSearchingForWisdom/Parts/SC_Gut5</texPath>
+                      <baseLayer>31.2</baseLayer>
+                    </li>
+                    <li Class="LCAbnormalities.ScarecrowSearchingForWisdom.PawnRenderNodeProperties_ScarecrowPart">
                       <debugLabel>Scarecrow_LegFrontLower</debugLabel>
                       <tagDef>Scarecrow_LegFrontLower</tagDef>
                       <role>Scarecrow_LegFrontLower</role>
@@ -110,12 +116,6 @@
                       <role>Scarecrow_Torso</role>
                       <texPath>Things/Pawn/ScarecrowSearchingForWisdom/Parts/SC_Gut4</texPath>
                       <baseLayer>33.6</baseLayer>
-                    </li>
-                    <li Class="LCAbnormalities.ScarecrowSearchingForWisdom.PawnRenderNodeProperties_ScarecrowPart">
-                      <debugLabel>SC_Gut5</debugLabel>
-                      <role>Scarecrow_Torso</role>
-                      <texPath>Things/Pawn/ScarecrowSearchingForWisdom/Parts/SC_Gut5</texPath>
-                      <baseLayer>31.2</baseLayer>
                     </li>
                     <li Class="LCAbnormalities.ScarecrowSearchingForWisdom.PawnRenderNodeProperties_ScarecrowPart">
                       <debugLabel>Scarecrow_ArmBackUpper</debugLabel>

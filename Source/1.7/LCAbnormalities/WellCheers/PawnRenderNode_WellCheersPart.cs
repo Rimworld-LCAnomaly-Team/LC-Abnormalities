@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -6,7 +7,7 @@ using Verse;
 namespace LCAbnormalities.WellCheers
 {
     /// <summary>韦尔奇乐牌汽水多部件渲染节点：使用 1x1 归一化网格以与 512x512 UV 枢轴严格对齐，并在主线程预热三色贴图。</summary>
-    public class PawnRenderNode_WellCheersPart : PawnRenderNode
+    public class PawnRenderNode_WellCheersPart : PawnRenderNode_CroppedPart
     {
         private Graphic cachedStatic;
         private Graphic cachedPurple;
@@ -21,16 +22,6 @@ namespace LCAbnormalities.WellCheers
         }
 
         public override bool FlipGraphic(PawnDrawParms parms) => false;
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            if (meshSet == null)
-            {
-                return null;
-            }
-
-            return meshSet.MeshAt(Rot4.South);
-        }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)
         {

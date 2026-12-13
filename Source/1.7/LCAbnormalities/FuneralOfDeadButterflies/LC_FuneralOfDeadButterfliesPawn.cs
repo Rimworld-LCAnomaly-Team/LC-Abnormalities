@@ -3,6 +3,7 @@ using LCAbnormalities.Shared;
 using LCAnomalyCore.Comp;
 using LCAnomalyCore.Comp.Pawns;
 using LCAnomalyCore.Util;
+using LCAnomalyCore.Interface;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -12,9 +13,11 @@ using Verse.Sound;
 namespace LCAbnormalities.FuneralOfDeadButterflies
 {
     /// <summary>亡蝶葬仪实体 Pawn：管理多姿态动画状态切换与水平朝向锁定。</summary>
-    public class LC_FuneralOfDeadButterfliesPawn : LC_StandardEntityPawn
+    public class LC_FuneralOfDeadButterfliesPawn : LC_StandardEntityPawn, ILCDirectRangedAttack
     {
         private bool facingWest;
+
+        public float RangedAttackRange(Thing target) => FuneralComp?.PropsFuneral.salvoRange ?? 0f;
 
         public CompFuneralOfDeadButterflies FuneralComp => EntityComp as CompFuneralOfDeadButterflies;
 

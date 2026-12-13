@@ -30,14 +30,14 @@
           <workerType>AnimationWorker_Keyframes</workerType>
           <pivot>(0.4654, 0.6382)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(0,0,0)</offset></li>
-            <li><tick>45</tick><offset>(0,0,0)</offset></li>
-            <li><tick>65</tick><offset>(0.011,0,0.004)</offset></li>
-            <li><tick>115</tick><offset>(0.011,0,0.004)</offset></li>
-            <li><tick>135</tick><offset>(-0.010,0,-0.003)</offset></li>
-            <li><tick>185</tick><offset>(-0.010,0,-0.003)</offset></li>
-            <li><tick>210</tick><offset>(0,0,0)</offset></li>
-            <li><tick>240</tick><offset>(0,0,0)</offset></li>
+            <li><tick>0</tick><offset>(0.0000,0,0.0000)</offset></li>
+            <li><tick>45</tick><offset>(0.0000,0,0.0000)</offset></li>
+            <li><tick>65</tick><offset>(0.0041,0,0.0015)</offset></li>
+            <li><tick>115</tick><offset>(0.0041,0,0.0015)</offset></li>
+            <li><tick>135</tick><offset>(-0.0042,0,-0.0013)</offset></li>
+            <li><tick>185</tick><offset>(-0.0042,0,-0.0013)</offset></li>
+            <li><tick>210</tick><offset>(0.0000,0,0.0000)</offset></li>
+            <li><tick>240</tick><offset>(0.0000,0,0.0000)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -162,9 +162,9 @@
           <workerType>AnimationWorker_Keyframes</workerType>
           <pivot>(0.4654, 0.6382)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(0.006,0,-0.002)</offset></li>
-            <li><tick>90</tick><offset>(0.014,0,-0.006)</offset></li>
-            <li><tick>180</tick><offset>(0.006,0,-0.002)</offset></li>
+            <li><tick>0</tick><offset>(0.0042,0,-0.0014)</offset></li>
+            <li><tick>90</tick><offset>(0.0040,0,-0.0017)</offset></li>
+            <li><tick>180</tick><offset>(0.0042,0,-0.0014)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -489,11 +489,11 @@
           <workerType>AnimationWorker_Keyframes</workerType>
           <pivot>(0.4654, 0.6382)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(0,0,0)</offset></li>
-            <li><tick>30</tick><offset>(0.014,0,0.006)</offset></li>
-            <li><tick>60</tick><offset>(0.016,0,-0.004)</offset></li>
-            <li><tick>90</tick><offset>(0.010,0,0.004)</offset></li>
-            <li><tick>120</tick><offset>(0,0,0)</offset></li>
+            <li><tick>0</tick><offset>(0.0000,0,0.0000)</offset></li>
+            <li><tick>30</tick><offset>(0.0040,0,0.0017)</offset></li>
+            <li><tick>60</tick><offset>(0.0043,0,-0.0011)</offset></li>
+            <li><tick>90</tick><offset>(0.0041,0,0.0016)</offset></li>
+            <li><tick>120</tick><offset>(0.0000,0,0.0000)</offset></li>
           </keyframes>
         </value>
       </li>
@@ -587,11 +587,11 @@
           <workerType>AnimationWorker_Keyframes</workerType>
           <pivot>(0.4654, 0.6382)</pivot>
           <keyframes>
-            <li><tick>0</tick><offset>(0,0,0)</offset></li>
-            <li><tick>22</tick><offset>(0.015,0,-0.006)</offset></li>
-            <li><tick>62</tick><offset>(0.018,0,-0.010)</offset></li>
-            <li><tick>95</tick><offset>(0.008,0,-0.004)</offset></li>
-            <li><tick>120</tick><offset>(0,0,0)</offset></li>
+            <li><tick>0</tick><offset>(0.0000,0,0.0000)</offset></li>
+            <li><tick>22</tick><offset>(0.0041,0,-0.0016)</offset></li>
+            <li><tick>62</tick><offset>(0.0038,0,-0.0021)</offset></li>
+            <li><tick>95</tick><offset>(0.0039,0,-0.0020)</offset></li>
+            <li><tick>120</tick><offset>(0.0000,0,0.0000)</offset></li>
           </keyframes>
         </value>
       </li>

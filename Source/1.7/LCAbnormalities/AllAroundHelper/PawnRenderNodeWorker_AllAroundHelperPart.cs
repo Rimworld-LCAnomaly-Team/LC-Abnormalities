@@ -32,7 +32,6 @@ namespace LCAbnormalities.AllAroundHelper
             bool breached = !parms.Portrait && comp != null && comp.Escaped;
             bool isAgitatedLv2 = !parms.Portrait && !breached && comp != null && comp.QliphothCountCurrent <= 1;
             bool isSpinning = breached && comp.IsSpinning;
-            bool isHighCharge = breached && comp.IsCharging && comp.ChargeProgress >= 0.68f;
 
             switch (partProps.role)
             {
@@ -60,7 +59,7 @@ namespace LCAbnormalities.AllAroundHelper
                     return breached;
 
                 case AllAroundHelperRenderRole.SawRotor:
-                    return isSpinning || isHighCharge;
+                    return isSpinning || (breached && comp.ShowChargeRotor);
 
                 default:
                     return true;
@@ -163,7 +162,7 @@ namespace LCAbnormalities.AllAroundHelper
                 CompAllAroundHelper comp = PawnRenderNode_AllAroundHelperPart.GetHelperComp(parms.pawn);
                 float rotorScale = (comp != null && comp.IsSpinning)
                     ? 1.16f
-                    : Mathf.Lerp(0.65f, 1.05f, comp != null ? Mathf.InverseLerp(0.68f, 1.0f, comp.ChargeProgress) : 0.5f);
+                    : Mathf.Lerp(0.65f, 1.05f, comp != null ? Mathf.InverseLerp(CompAllAroundHelper.RotorStartProgress, 1.0f, comp.ChargeProgress) : 0.5f);
                 scale.x *= rotorScale;
                 scale.z *= rotorScale;
             }

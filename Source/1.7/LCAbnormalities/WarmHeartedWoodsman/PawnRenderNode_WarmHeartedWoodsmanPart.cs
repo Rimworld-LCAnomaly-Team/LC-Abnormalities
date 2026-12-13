@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -5,14 +6,14 @@ using Verse;
 
 namespace LCAbnormalities.WarmHeartedWoodsman
 {
-    public class PawnRenderNode_WarmHeartedWoodsmanPart : PawnRenderNode
+    public class PawnRenderNode_WarmHeartedWoodsmanPart : PawnRenderNode_CroppedPart
     {
         private readonly Dictionary<string, Graphic> cachedGraphics = new Dictionary<string, Graphic>();
 
         public PawnRenderNodeProperties_WarmHeartedWoodsmanPart PartProps => Props as PawnRenderNodeProperties_WarmHeartedWoodsmanPart;
 
         public PawnRenderNode_WarmHeartedWoodsmanPart(Pawn pawn, PawnRenderNodeProperties props, PawnRenderTree tree)
-            : base(pawn, props, tree)
+            : base(pawn, props, tree, mirror: true)
         {
         }
 
@@ -38,14 +39,6 @@ namespace LCAbnormalities.WarmHeartedWoodsman
         {
             if (PartProps != null && PartProps.IsGroupRoot) return null;
             return MeshPool.GetMeshSetForSize(1f, 1f);
-        }
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            if (PartProps != null && PartProps.IsGroupRoot) return null;
-            if (meshSet == null) return null;
-            Mesh mesh = meshSet.MeshAt(Rot4.South);
-            return ShouldFlipHorizontal(parms) ? MeshPool.GridPlaneFlip(mesh) : mesh;
         }
 
         public Graphic GetCachedGraphic(string path)

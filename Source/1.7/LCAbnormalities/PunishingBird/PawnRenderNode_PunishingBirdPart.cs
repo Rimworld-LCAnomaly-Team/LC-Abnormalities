@@ -1,3 +1,4 @@
+using LCAbnormalities.Shared;
 using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
@@ -6,14 +7,14 @@ using Verse;
 namespace LCAbnormalities.PunishingBird
 {
     /// <summary>惩戒鸟多部件渲染节点：支持主线程预加载多帧翅膀、表情、红体暴怒态与独立左向贴图。</summary>
-    public class PawnRenderNode_PunishingBirdPart : PawnRenderNode
+    public class PawnRenderNode_PunishingBirdPart : PawnRenderNode_CroppedPart
     {
         private readonly Dictionary<string, Graphic> cachedGraphics = new Dictionary<string, Graphic>();
 
         public PawnRenderNodeProperties_PunishingBirdPart PartProps => Props as PawnRenderNodeProperties_PunishingBirdPart;
 
         public PawnRenderNode_PunishingBirdPart(Pawn pawn, PawnRenderNodeProperties props, PawnRenderTree tree)
-            : base(pawn, props, tree)
+            : base(pawn, props, tree, (props as PawnRenderNodeProperties_PunishingBirdPart)?.texPathLeft)
         {
         }
 
@@ -30,7 +31,7 @@ namespace LCAbnormalities.PunishingBird
             return (pawn as LC_PunishingBirdPawn)?.BirdComp?.IsEnraged == true;
         }
 
-        public bool ShouldUseLeftFacing(PawnDrawParms parms)
+        public override bool ShouldUseLeftFacing(PawnDrawParms parms)
         {
             PawnRenderNodeProperties_PunishingBirdPart partProps = PartProps;
             if (partProps == null || !partProps.flipOnWest)
@@ -59,16 +60,6 @@ namespace LCAbnormalities.PunishingBird
             }
 
             return false;
-        }
-
-        public override Mesh GetMesh(PawnDrawParms parms)
-        {
-            if (meshSet == null)
-            {
-                return null;
-            }
-
-            return meshSet.MeshAt(Rot4.South);
         }
 
         public override GraphicMeshSet MeshSetFor(Pawn pawn)

@@ -6,10 +6,10 @@
     <label>Ppodae (Dissolving)</label>
     <selectable>false</selectable>
     <tickerType>Normal</tickerType>
-    <drawerType>RealtimeOnly</drawerType>
+    <drawerType>None</drawerType>
     <altitudeLayer>Pawn</altitudeLayer>
     <thingClass>LCAbnormalities.Ppodae.DyingPpodae</thingClass>
-    <drawOffscreen>true</drawOffscreen>
+    <drawOffscreen>false</drawOffscreen>
     <modExtensions>
       <li Class="LCAbnormalities.Shared.EggReturnExtension">
         <eggDef>PpodaeEgg</eggDef>
@@ -23,10 +23,10 @@
     <label>Warm-Hearted Woodsman (Dissolving)</label>
     <selectable>false</selectable>
     <tickerType>Normal</tickerType>
-    <drawerType>RealtimeOnly</drawerType>
+    <drawerType>None</drawerType>
     <altitudeLayer>Pawn</altitudeLayer>
     <thingClass>LCAbnormalities.WarmHeartedWoodsman.DyingWarmHeartedWoodsman</thingClass>
-    <drawOffscreen>true</drawOffscreen>
+    <drawOffscreen>false</drawOffscreen>
     <modExtensions>
       <li Class="LCAbnormalities.Shared.EggReturnExtension">
         <eggDef>WarmHeartedWoodsmanEgg</eggDef>
@@ -40,10 +40,10 @@
     <label>Fragment of the Universe (Dissolving)</label>
     <selectable>false</selectable>
     <tickerType>Normal</tickerType>
-    <drawerType>RealtimeOnly</drawerType>
+    <drawerType>None</drawerType>
     <altitudeLayer>Pawn</altitudeLayer>
     <thingClass>LCAbnormalities.FragmentOfTheUniverse.DyingFragmentOfTheUniverse</thingClass>
-    <drawOffscreen>true</drawOffscreen>
+    <drawOffscreen>false</drawOffscreen>
     <modExtensions>
       <li Class="LCAbnormalities.Shared.EggReturnExtension">
         <eggDef>FragmentOfTheUniverseEgg</eggDef>
@@ -57,10 +57,10 @@
     <label>Scarecrow Searching for Wisdom (Dissolving)</label>
     <selectable>false</selectable>
     <tickerType>Normal</tickerType>
-    <drawerType>RealtimeOnly</drawerType>
+    <drawerType>None</drawerType>
     <altitudeLayer>Pawn</altitudeLayer>
     <thingClass>LCAbnormalities.ScarecrowSearchingForWisdom.DyingScarecrowSearchingForWisdom</thingClass>
-    <drawOffscreen>true</drawOffscreen>
+    <drawOffscreen>false</drawOffscreen>
     <modExtensions>
       <li Class="LCAbnormalities.Shared.EggReturnExtension">
         <eggDef>ScarecrowSearchingForWisdomEgg</eggDef>

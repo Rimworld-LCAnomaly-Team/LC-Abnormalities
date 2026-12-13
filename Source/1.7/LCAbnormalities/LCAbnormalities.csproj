@@ -216,6 +216,11 @@
     <Compile Include="Shared\PawnRenderNodeProperties_DynamicEntity.cs" />
     <Compile Include="Shared\PawnRenderNode_DynamicEntity.cs" />
     <Compile Include="Shared\PawnRenderNode_FrontFacingPart.cs" />
+    <Compile Include="Shared\AbnormalityPartMesh.cs" />
+    <Compile Include="Shared\PawnRenderNode_CroppedPart.cs" />
+    <Compile Include="Shared\PawnRenderNode_CroppedStillPart.cs" />
+    <Compile Include="Shared\PawnRenderNode_CroppedSpasticPart.cs" />
+    <EmbeddedResource Include="Shared\PartRegions.tsv" LogicalName="LCAbnormalities.PartRegions.tsv" />
     <Compile Include="Shared\PawnRenderNodeWorker_DynamicEntity.cs" />
     <Compile Include="Shared\EggReturnExtension.cs" />
     <Compile Include="Shared\DyingAbnormality.cs" />

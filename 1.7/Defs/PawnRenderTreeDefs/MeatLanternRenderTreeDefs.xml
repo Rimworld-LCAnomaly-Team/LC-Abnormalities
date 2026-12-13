@@ -16,6 +16,7 @@
           <nodeClass>PawnRenderNode_AnimalPart</nodeClass>
           <children>
             <li Class="PawnRenderNodeProperties_Spastic">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_CroppedSpasticPart</nodeClass>
               <debugLabel>LanternT</debugLabel>
               <linkedBodyPartsGroup>TopLantern</linkedBodyPartsGroup>
               <texPath>Things/Pawn/MeatLantern/Lantern/Attachments/MeatLantern_Contained_TopLantern</texPath>
@@ -56,6 +57,7 @@
           <nodeClass>PawnRenderNode_AnimalPart</nodeClass>
           <children>
             <li Class="PawnRenderNodeProperties_Spastic">
+              <nodeClass>LCAbnormalities.Shared.PawnRenderNode_CroppedSpasticPart</nodeClass>
               <debugLabel>LanternT</debugLabel>
               <linkedBodyPartsGroup>TopLantern</linkedBodyPartsGroup>
               <texPath>Things/Pawn/MeatLantern/Lantern/Attachments/MeatLantern_Escaped_TopLantern</texPath>

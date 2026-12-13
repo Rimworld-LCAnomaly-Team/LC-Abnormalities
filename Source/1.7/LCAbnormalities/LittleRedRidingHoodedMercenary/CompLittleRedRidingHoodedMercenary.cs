@@ -6,6 +6,7 @@ using LCAnomalyCore.DamageWorker;
 using LCAnomalyCore.Interface;
 using LCAnomalyCore.Render.Weapon;
 using LCAnomalyCore.Util;
+using LCAnomalyCore.Damage;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -657,6 +658,9 @@ namespace LCAbnormalities.LittleRedRidingHoodedMercenary
 
             if (primary != null && !primary.Dead && !primary.Destroyed && primary.Spawned && primary.Position.DistanceTo(self.Position) <= reach)
             {
+                // 普通镰击连同溅射只判一次，冲刺和重击沿用技能判定。
+                if (actionState == LittleRedActionState.AttackAxe && !LCCombatAccuracy.RollDirectAttack(self, primary))
+                    return;
                 primary.TakeDamage(new DamageInfo(
                     LCAnomalyCore.Defs.DamageDefOf.LC_RedDamage,
                     damage,
@@ -754,6 +758,10 @@ namespace LCAbnormalities.LittleRedRidingHoodedMercenary
                 return;
             }
 
+            LocalTargetInfo destination = LCCombatAccuracy.ResolveDirectShot(self, target);
+            if (!destination.IsValid)
+                return;
+            bool onTarget = destination.Thing == target;
             if (LittleRedDefOf.Bullet_EgoWeapon_LittleRedRidingHoodedMercenary != null)
             {
                 int pellets = heavyBlast ? 2 : 1;
@@ -761,10 +769,11 @@ namespace LCAbnormalities.LittleRedRidingHoodedMercenary
                 {
                     Projectile proj = (Projectile)GenSpawn.Spawn(LittleRedDefOf.Bullet_EgoWeapon_LittleRedRidingHoodedMercenary, self.Position, map);
                     Vector3 jitter = i == 0 ? Vector3.zero : new Vector3(Rand.Range(-0.18f, 0.18f), 0f, Rand.Range(-0.18f, 0.18f));
-                    proj.Launch(self, muzzlePos + jitter, target, target, ProjectileHitFlags.IntendedTarget);
+                    proj.Launch(self, muzzlePos + jitter, destination, target,
+                        onTarget ? ProjectileHitFlags.IntendedTarget : ProjectileHitFlags.NonTargetWorld);
                 }
             }
-            else
+            else if (onTarget)
             {
                 target.TakeDamage(new DamageInfo(
                     LCAnomalyCore.Defs.DamageDefOf.LC_RedDamage,
