@@ -1261,7 +1261,6 @@ namespace NothingThere.Comp
         public override string CompInspectStringExtra()
         {
             StringBuilder sb = new StringBuilder();
-            sb.Append("LC_NothingThere_Biosignature".Translate()).Append(": ").Append(BiosignatureName);
 
             string formKey = currentForm switch
             {
@@ -1270,7 +1269,7 @@ namespace NothingThere.Comp
                 NothingThereForm.Form3_TrueForm => "LC_NothingThere_Inspect_Form3",
                 _ => HasDisguise ? "LC_NothingThere_Inspect_ContainedDisguised" : "LC_NothingThere_Inspect_Contained"
             };
-            sb.AppendLine().Append(formKey.Translate());
+            sb.Append(formKey.Translate());
 
             string resistStr = currentForm switch
             {

@@ -48,7 +48,6 @@ namespace Laetitia.Effect
 
             //生成蛋，销毁自己
             //Thing thing = ThingMaker.MakeThing(Def.ThingDefOf.LaetitiaEgg);
-            //thing.TryGetComp<CompBiosignatureOwner>().biosignature = bioSignature;
             //GenSpawn.Spawn(thing, base.PositionHeld, base.MapHeld);
             Destroy();
         }

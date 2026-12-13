@@ -15,8 +15,7 @@ namespace Laetitia.Effect
         {
             var comp = targetPawn.TryGetComp<CompLaetitia>();
 
-            //传递生物特征，播放effecter特效，记录动画播放完的时间
-            bioSignature = comp.biosignature;
+            //播放effecter特效，记录动画播放完的时间
             suppressEgg = comp.suppressEggOnDeath;
 
             LCAnomalyCore.Util.AbnormalityUtility.Burst(Position, Map, 2f);
@@ -52,7 +51,6 @@ namespace Laetitia.Effect
             if (!suppressEgg)
             {
     Thing thing = ThingMaker.MakeThing(Def.ThingDefOf.LaetitiaEgg);
-                LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(thing, bioSignature);
                 LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(thing, PositionHeld, MapHeld);
             }
             Destroy();

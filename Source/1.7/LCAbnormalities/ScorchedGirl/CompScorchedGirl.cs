@@ -260,7 +260,6 @@ namespace LCAbnormalities.ScorchedGirl
             Map map = parent.MapHeld;
             IntVec3 pos = parent.PositionHeld;
             Vector3 drawPos = parent.Spawned ? parent.DrawPos : pos.ToVector3Shifted();
-            int sig = biosignature;
 
             if (map != null && pos.InBounds(map))
             {
@@ -289,7 +288,7 @@ namespace LCAbnormalities.ScorchedGirl
                     historical: false);
             }
 
-            LCAbnormalitiesHelper.ReturnEntityToEgg((Pawn)parent, ScorchedGirlDefOf.ScorchedGirlEgg, sig);
+            LCAbnormalitiesHelper.ReturnEntityToEgg((Pawn)parent, ScorchedGirlDefOf.ScorchedGirlEgg);
         }
 
         public override void Notify_Killed(Map prevMap, DamageInfo? dinfo = null)

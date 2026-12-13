@@ -48,7 +48,7 @@
         <activatingStringPending>smashing Scorched Girl egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -111,7 +111,7 @@
         <activatingStringPending>smashing Der Freischütz egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -174,7 +174,7 @@
         <activatingStringPending>smashing Funeral egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -237,7 +237,7 @@
         <activatingStringPending>smashing Snow Queen egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>

@@ -15,7 +15,6 @@ namespace NothingThere.Effect
             CompNothingThere comp = targetPawn?.TryGetComp<CompNothingThere>();
             if (comp != null)
             {
-                bioSignature = comp.biosignature;
                 suppressEgg = comp.suppressEggOnDeath;
             }
 
@@ -52,7 +51,6 @@ namespace NothingThere.Effect
                 if (!suppressEgg)
                 {
     Thing egg = ThingMaker.MakeThing(Def.ThingDefOf.NothingThereEgg);
-                    LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(egg, bioSignature);
                     LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(egg, PositionHeld, MapHeld);
                 }
             }

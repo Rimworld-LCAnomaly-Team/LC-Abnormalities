@@ -59,7 +59,7 @@
         <activatingStringPending>smashing Portrait of Another World egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -133,7 +133,7 @@
         <activatingStringPending>smashing Flesh Idol egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -207,7 +207,7 @@
         <activatingStringPending>smashing We Can Change Anything egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -281,7 +281,7 @@
         <activatingStringPending>smashing Old Belief and Promise egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -355,7 +355,7 @@
         <activatingStringPending>smashing Heart of Aspiration egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -429,7 +429,7 @@
         <activatingStringPending>smashing Crazed Researcher's Notes egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -503,7 +503,7 @@
         <activatingStringPending>smashing Backward Clock egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>

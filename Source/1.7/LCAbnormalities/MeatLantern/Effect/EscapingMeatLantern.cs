@@ -22,14 +22,6 @@ namespace MeatLantern.Effect
 
         public void InitWithEscaping(Pawn targetPawn)
         {
-            this.isEscaping = true;
-            var comp = targetPawn?.TryGetComp<CompMeatLantern>();
-            if (comp != null)
-            {
-                //传递生物特征
-                bioSignature = comp.biosignature;
-            }
-
             //销毁未出逃提灯
             if (targetPawn != null && !targetPawn.Destroyed)
             {
@@ -88,11 +80,6 @@ namespace MeatLantern.Effect
                 if (compMeatLantern != null)
                 {
                     compMeatLantern.SetState(MeatLanternState.Wait);
-                    if (isEscaping)
-                    {
-                        //传递生物特征
-                        compMeatLantern.biosignature = bioSignature;
-                    }
                 }
             }
 

@@ -513,7 +513,7 @@ namespace LCAbnormalities.VoidDream
 
                 if (VoidDreamDefOf.VoidDreamEgg != null)
                 {
-                    LCAbnormalitiesHelper.ReturnEntityToEgg(p, VoidDreamDefOf.VoidDreamEgg, biosignature);
+                    LCAbnormalitiesHelper.ReturnEntityToEgg(p, VoidDreamDefOf.VoidDreamEgg);
                 }
             }
         }

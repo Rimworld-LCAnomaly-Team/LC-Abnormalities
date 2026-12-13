@@ -367,7 +367,7 @@ namespace LCAbnormalities.PunishingBird
                         MessageTypeDefOf.NeutralEvent,
                         historical: false);
                 }
-                LCAbnormalitiesHelper.ReturnEntityToEgg(p, PunishingBirdDefOf.PunishingBirdEgg, biosignature);
+                LCAbnormalitiesHelper.ReturnEntityToEgg(p, PunishingBirdDefOf.PunishingBirdEgg);
             }
         }
 

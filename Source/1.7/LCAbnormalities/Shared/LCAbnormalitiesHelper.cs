@@ -136,7 +136,7 @@ namespace LCAbnormalities.Shared
             return best;
         }
 
-        public static void ReturnEntityToEgg(Pawn entity, ThingDef eggDef, int bioSignature)
+        public static void ReturnEntityToEgg(Pawn entity, ThingDef eggDef)
         {
             if (entity == null || entity.Destroyed)
             {
@@ -159,7 +159,6 @@ namespace LCAbnormalities.Shared
             if (eggDef != null && map != null && pos.InBounds(map))
             {
                 Thing egg = ThingMaker.MakeThing(eggDef);
-                AbnormalityUtility.TransferSignature(egg, bioSignature);
                 LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(egg, pos, map);
             }
 

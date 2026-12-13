@@ -16,8 +16,6 @@ namespace OneSin.Effect
             var comp = targetPawn?.TryGetComp<CompOneSin>();
             if (comp != null)
             {
-                //传递生物特征
-                bioSignature = comp.biosignature;
                 suppressEgg = comp.suppressEggOnDeath;
             }
 
@@ -66,7 +64,6 @@ namespace OneSin.Effect
                 if (!suppressEgg)
                 {
     Thing thing = ThingMaker.MakeThing(Def.ThingDefOf.OneSinEgg);
-                    LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(thing, bioSignature);
                     LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(thing, PositionHeld, MapHeld);
                 }
             }

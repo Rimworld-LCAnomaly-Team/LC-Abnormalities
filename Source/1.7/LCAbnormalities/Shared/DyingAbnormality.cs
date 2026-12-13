@@ -17,7 +17,6 @@ namespace LCAbnormalities.Shared
             CompAbnormality comp = targetPawn?.TryGetComp<CompAbnormality>();
             if (comp != null)
             {
-                bioSignature = comp.biosignature;
                 suppressEgg = comp.suppressEggOnDeath;
             }
 
@@ -49,7 +48,6 @@ namespace LCAbnormalities.Shared
             if (!suppressEgg && ext?.eggDef != null && MapHeld != null && PositionHeld.InBounds(MapHeld))
             {
                 Thing egg = ThingMaker.MakeThing(ext.eggDef);
-                AbnormalityUtility.TransferSignature(egg, bioSignature);
                 LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(egg, PositionHeld, MapHeld);
             }
 

@@ -79,7 +79,7 @@
         <activatingStringPending>smashing meat lantern egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>

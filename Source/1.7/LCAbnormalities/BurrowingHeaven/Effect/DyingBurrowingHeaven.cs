@@ -15,8 +15,6 @@ namespace BurrowingHeaven.Effect
             var comp = targetPawn?.TryGetComp<CompBurrowingHeaven>();
             if (comp != null)
             {
-                //传递生物特征
-                bioSignature = comp.biosignature;
                 suppressEgg = comp.suppressEggOnDeath;
             }
 
@@ -64,7 +62,6 @@ namespace BurrowingHeaven.Effect
                 if (!suppressEgg)
                 {
     Thing thing = ThingMaker.MakeThing(Def.ThingDefOf.BurrowingHeavenEgg);
-                    LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(thing, bioSignature);
                     LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(thing, PositionHeld, MapHeld);
                 }
             }

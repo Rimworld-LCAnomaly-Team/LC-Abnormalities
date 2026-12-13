@@ -790,7 +790,7 @@ namespace BurrowingHeaven.Comp
                     : "LC_BurrowingHeaven_SightStatusWatched".Translate())
                 : "LC_BurrowingHeaven_SightStatusIdle".Translate();
 
-            string result = "LC_BurrowingHeaven_Biosignature".Translate() + ": " + BiosignatureName + "\n" + status;
+            string result = status;
             if (hangingHeads != null && hangingHeads.Count > 0)
             {
                 string names = string.Join(", ", hangingHeads.Where(h => h != null).Select(h => h.victimName));

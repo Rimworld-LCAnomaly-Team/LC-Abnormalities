@@ -22,7 +22,6 @@ namespace LCAbnormalities.Schadenfreude
             CompAbnormality comp = targetPawn?.TryGetComp<CompAbnormality>();
             if (comp != null)
             {
-                bioSignature = comp.biosignature;
                 suppressEgg = comp.suppressEggOnDeath;
             }
 
@@ -125,7 +124,6 @@ namespace LCAbnormalities.Schadenfreude
                 if (!suppressEgg)
                 {
     Thing egg = ThingMaker.MakeThing(ext.eggDef);
-                    AbnormalityUtility.TransferSignature(egg, bioSignature);
                     LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(egg, PositionHeld, MapHeld);
                 }
             }

@@ -15,8 +15,6 @@ namespace MeatLantern.Effect
             var comp = targetPawn?.TryGetComp<CompMeatLantern>();
             if (comp != null)
             {
-                //传递生物特征
-                bioSignature = comp.biosignature;
                 suppressEgg = comp.suppressEggOnDeath;
             }
 
@@ -62,7 +60,6 @@ namespace MeatLantern.Effect
             if (!suppressEgg && base.MapHeld != null && base.PositionHeld.InBounds(base.MapHeld))
             {
                 Thing thing = ThingMaker.MakeThing(Def.ThingDefOf.MeatLanternEgg);
-                LCAnomalyCore.Util.AbnormalityUtility.TransferSignature(thing, bioSignature);
                 LCAnomalyCore.Util.AbnormalityUtility.TryPlaceReturnedEgg(thing, PositionHeld, MapHeld);
             }
             Destroy();

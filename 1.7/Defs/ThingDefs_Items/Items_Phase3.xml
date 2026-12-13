@@ -48,7 +48,7 @@
         <activatingStringPending>smashing All-Around Helper egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -111,7 +111,7 @@
         <activatingStringPending>smashing Judgement Bird egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -174,7 +174,7 @@
         <activatingStringPending>smashing Big Bird egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -237,7 +237,7 @@
         <activatingStringPending>smashing Little Red Riding Hooded Mercenary egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -300,7 +300,7 @@
         <activatingStringPending>smashing Schadenfreude egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>

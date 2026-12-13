@@ -180,7 +180,7 @@ namespace LCAbnormalities.BackwardClock
                     ThingDef eggDef = lcAbn?.Props?.dyingFxDef?.GetModExtension<EggReturnExtension>()?.eggDef;
                     if (eggDef != null)
                     {
-                        LCAbnormalitiesHelper.ReturnEntityToEgg(p, eggDef, lcAbn.biosignature);
+                        LCAbnormalitiesHelper.ReturnEntityToEgg(p, eggDef);
                     }
                     else
                     {

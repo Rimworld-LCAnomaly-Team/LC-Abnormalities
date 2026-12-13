@@ -58,7 +58,7 @@
         <activatingStringPending>smashing Fairy Festival egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -131,7 +131,7 @@
         <activatingStringPending>smashing WellCheers egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -204,7 +204,7 @@
         <activatingStringPending>smashing Punishing Bird egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>
@@ -277,7 +277,7 @@
         <activatingStringPending>smashing Void Dream egg</activatingStringPending>
         <guiLabelString>Choose who should do this</guiLabelString>
         <showMustBeActivatedByColonist>false</showMustBeActivatedByColonist>
-        <shouldTransferBioSignature>true</shouldTransferBioSignature>
+        <resetStudyCooldown>true</resetStudyCooldown>
         <targetingParameters>
           <canTargetBuildings>false</canTargetBuildings>
           <canTargetAnimals>false</canTargetAnimals>

@@ -23,7 +23,6 @@
   <LC_NothingThere_SkinStolenLabel>Nothing There Flayed an Employee</LC_NothingThere_SkinStolenLabel>
   <LC_NothingThere_SkinStolenText>{0} was violently flayed inside Nothing There's containment unit, and the Abnormality is now roaming the facility wearing their skin!</LC_NothingThere_SkinStolenText>
 
-  <LC_NothingThere_Biosignature>Biosignature</LC_NothingThere_Biosignature>
   <LC_NothingThere_Inspect_Contained>Phase: Contained Shell</LC_NothingThere_Inspect_Contained>
   <LC_NothingThere_Inspect_ContainedDisguised>Phase: Contained (Wearing Stolen Skin)</LC_NothingThere_Inspect_ContainedDisguised>
   <LC_NothingThere_Inspect_Form1>Phase: Form I - Stolen Skin Disguise</LC_NothingThere_Inspect_Form1>

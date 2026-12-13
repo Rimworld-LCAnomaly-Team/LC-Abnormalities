@@ -201,7 +201,7 @@ namespace LCAbnormalities.Ppodae
         {
             if (parent is Pawn self && !self.Destroyed)
             {
-                LCAbnormalitiesHelper.ReturnEntityToEgg(self, PpodaeDefOf.PpodaeEgg, biosignature);
+                LCAbnormalitiesHelper.ReturnEntityToEgg(self, PpodaeDefOf.PpodaeEgg);
             }
         }
 

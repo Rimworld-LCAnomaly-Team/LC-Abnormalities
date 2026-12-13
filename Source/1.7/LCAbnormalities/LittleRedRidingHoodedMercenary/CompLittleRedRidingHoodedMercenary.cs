@@ -298,7 +298,7 @@ namespace LCAbnormalities.LittleRedRidingHoodedMercenary
                 }
             }
 
-            LCAbnormalitiesHelper.ReturnEntityToEgg(pawn, LittleRedDefOf.LittleRedRidingHoodedMercenaryEgg, biosignature);
+            LCAbnormalitiesHelper.ReturnEntityToEgg(pawn, LittleRedDefOf.LittleRedRidingHoodedMercenaryEgg);
             return true;
         }
 

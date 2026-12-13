@@ -229,14 +229,10 @@ namespace MeatLantern.Comp
 
         public override string CompInspectStringExtra()
         {
-            TaggedString taggedString = "LC_MeatLantern_Biosignature".Translate() + ": " + BiosignatureName;
-            if (DebugSettings.showHiddenInfo)
-            {
-                taggedString += "\nState: " + meatLanternState;
-                taggedString += "\nEatDuration：" + Props.eatCooldownTick;
-                taggedString += "\nReadyToEat：" + (Find.TickManager.TicksGame >= nextEat);
-            }
-
+            if (!DebugSettings.showHiddenInfo) return null;
+            string taggedString = "State: " + meatLanternState;
+            taggedString += "\nEatDuration：" + Props.eatCooldownTick;
+            taggedString += "\nReadyToEat：" + (Find.TickManager.TicksGame >= nextEat);
             return taggedString;
         }
 
